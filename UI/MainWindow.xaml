@@ -23,6 +23,7 @@
             <MenuItem Header="_Tools">
                 <MenuItem Header="_Parts Editor..." Click="PartsEditor_Click"/>
                 <MenuItem Header="_Queue Settings..." Click="QueueSettings_Click"/>
+                <MenuItem Header="_Transporter Settings..." Click="TransporterSettings_Click"/>
                 <MenuItem Header="_JSON Editor..." Click="JsonEditor_Click"/>
                 <MenuItem Header="_Layout Editor..." Click="LayoutEditor_Click"/>
                 <Separator/>

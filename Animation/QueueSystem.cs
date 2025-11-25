@@ -10,6 +10,7 @@ using System.Windows.Threading;
 using QueueAnimation.Core;
 using QueueAnimation.Configuration;
 using QueueAnimation.Layout;
+using QueueAnimation.Transport;
 
 namespace QueueAnimation.Animation
 {
@@ -28,6 +29,7 @@ namespace QueueAnimation.Animation
         private ViewConfig _viewConfig = null!;
         private Dictionary<string, Color> _categoryColors = new();
         private LayoutManager? _layoutManager;
+        private TransporterManager? _transporterManager;
         
         public ObservableCollection<QueueStatistics> QueueStats { get; } = new();
         public SystemStatistics SystemStats { get; } = new();
@@ -50,6 +52,10 @@ namespace QueueAnimation.Animation
                 foreach (var queue in _serviceQueues)
                 {
                     queue.SpeedMultiplier = value;
+                }
+                if (_transporterManager != null)
+                {
+                    _transporterManager.SpeedMultiplier = value;
                 }
             }
         }
@@ -136,6 +142,26 @@ namespace QueueAnimation.Animation
                 _layoutManager = null;
             }
             
+            // Initialize transporter manager if enabled
+            Logger.Info($"LoadConfig: Transporters config null={config.Transporters == null}");
+            if (config.Transporters != null)
+            {
+                Logger.Info($"LoadConfig: Transporters.Enabled={config.Transporters.Enabled}, Count={config.Transporters.Transporters.Count}");
+            }
+            
+            if (config.Transporters != null && config.Transporters.Enabled)
+            {
+                _transporterManager = new TransporterManager(_canvas, config.Transporters, _layoutManager);
+                _transporterManager.SpeedMultiplier = _animationSpeedMultiplier;
+                _transporterManager.StatusChanged += () => StatusChanged?.Invoke();
+                Logger.Info($"Transporter system enabled with {config.Transporters.Transporters.Count} transporters");
+            }
+            else
+            {
+                _transporterManager = null;
+                Logger.Info("Transporter system disabled or not configured");
+            }
+            
             // Parse category colors
             _categoryColors.Clear();
             foreach (var cat in config.JobCategories)
@@ -178,6 +204,69 @@ namespace QueueAnimation.Animation
 
         public IEnumerable<string> GetCategories() => _config.JobCategories.Select(c => c.Name);
 
+        /// <summary>
+        /// Check if a job's category requires transporter for movement
+        /// </summary>
+        private bool JobRequiresTransporter(Job job)
+        {
+            if (_transporterManager == null || !_transporterManager.IsEnabled)
+            {
+                return false;
+            }
+            
+            var category = _config.JobCategories.FirstOrDefault(c => c.Name == job.Category);
+            bool requires = category?.RequiresTransporter ?? false;
+            
+            if (requires)
+            {
+                Logger.Info($"Job {job.Id} ({job.Category}) requires transporter");
+            }
+            
+            return requires;
+        }
+
+        /// <summary>
+        /// Get position for a node (input, exit, or queue id)
+        /// </summary>
+        private Point GetNodePosition(string nodeId)
+        {
+            if (_layoutManager != null && _layoutManager.IsEnabled)
+            {
+                if (nodeId == "input")
+                {
+                    var inputPos = _layoutManager.GetInputBufferPosition();
+                    return new Point(inputPos.X + (inputPos.Width ?? 100) / 2, inputPos.Y + (inputPos.Height ?? 50) / 2);
+                }
+                else if (nodeId == "exit")
+                {
+                    var exitPos = _layoutManager.GetExitPoint();
+                    if (exitPos != null)
+                        return new Point(exitPos.X, exitPos.Y);
+                    return new Point(800, 400);
+                }
+                else if (int.TryParse(nodeId, out int queueId))
+                {
+                    var queuePos = _layoutManager.GetQueuePosition(queueId);
+                    if (queuePos != null)
+                        return new Point(queuePos.X, queuePos.Y);
+                    return new Point(400, 200 + queueId * 100);
+                }
+            }
+            
+            // Fallback for non-layout mode - use calculated positions
+            if (nodeId == "input")
+                return new Point(200, 50);
+            else if (nodeId == "exit")
+                return new Point(800, 400);
+            else if (int.TryParse(nodeId, out int qId))
+            {
+                // Calculate queue position based on index (similar to InitializeVerticalLayout)
+                return new Point(400, 150 + qId * 120);
+            }
+            
+            return new Point(400, 300);
+        }
+
         public void Initialize()
         {
             Logger.Info("Initializing QueueSystem...");
@@ -199,6 +288,9 @@ namespace QueueAnimation.Animation
             {
                 InitializeVerticalLayout();
             }
+
+            // Initialize transporters
+            _transporterManager?.Initialize();
 
             Logger.Info($"Initialized with {_config.Queues.Count} queues");
             StatusChanged?.Invoke();
@@ -470,6 +562,8 @@ namespace QueueAnimation.Animation
             {
                 queue.Stop();
             }
+            
+            _transporterManager?.Reset();
         }
 
         public void Pause()
@@ -486,6 +580,8 @@ namespace QueueAnimation.Animation
             {
                 queue.Pause();
             }
+            
+            _transporterManager?.Pause();
         }
 
         public void Resume()
@@ -505,6 +601,8 @@ namespace QueueAnimation.Animation
             {
                 queue.Resume();
             }
+            
+            _transporterManager?.Resume();
             
             ScheduleNextEntry();
             ScheduleJobGeneration();
@@ -625,8 +723,41 @@ namespace QueueAnimation.Animation
                 
                 Logger.Debug($"Job {job.Id} ({job.Category}) -> Queue {selectedQueue.QueueId}");
                 
+                // Check if job requires transporter
+                if (JobRequiresTransporter(job))
+                {
+                    var pickupPos = GetNodePosition("input");
+                    var dropoffPos = GetNodePosition(selectedQueue.QueueId.ToString());
+                    
+                    // Position job at pickup point initially
+                    Canvas.SetLeft(job.Container, pickupPos.X - _circleRadius);
+                    Canvas.SetTop(job.Container, pickupPos.Y - _circleRadius);
+                    
+                    _transporterManager!.RequestTransport(
+                        job,
+                        "input",
+                        selectedQueue.QueueId.ToString(),
+                        pickupPos,
+                        dropoffPos,
+                        onPickedUp: () =>
+                        {
+                            Logger.Debug($"Job {job.Id} picked up by transporter");
+                        },
+                        onDelivered: () =>
+                        {
+                            Logger.Debug($"Job {job.Id} delivered to Queue {selectedQueue.QueueId}");
+                            selectedQueue.AcceptJobAtPosition(job, () =>
+                            {
+                                StatusChanged?.Invoke();
+                            });
+                            ScheduleNextEntry();
+                        });
+                    
+                    // Schedule next entry immediately (don't wait for transport)
+                    ScheduleNextEntry();
+                }
                 // Use path animation if layout is enabled
-                if (_layoutManager != null && _layoutManager.IsEnabled)
+                else if (_layoutManager != null && _layoutManager.IsEnabled)
                 {
                     // Calculate animation duration based on path length
                     double pathLength = _layoutManager.GetPathLength("input", selectedQueue.QueueId.ToString());
@@ -703,8 +834,32 @@ namespace QueueAnimation.Animation
                     sourceQueue.Statistics.JobsRerouted++;
                     SystemStats.TotalReroutes++;
                     
+                    // Check if job requires transporter
+                    if (JobRequiresTransporter(job))
+                    {
+                        var pickupPos = GetNodePosition(sourceQueue.QueueId.ToString());
+                        var dropoffPos = GetNodePosition(targetQueue.QueueId.ToString());
+                        
+                        _transporterManager!.RequestTransport(
+                            job,
+                            sourceQueue.QueueId.ToString(),
+                            targetQueue.QueueId.ToString(),
+                            pickupPos,
+                            dropoffPos,
+                            onPickedUp: () =>
+                            {
+                                Logger.Debug($"Job {job.Id} picked up for transfer to Queue {nextQueueId}");
+                            },
+                            onDelivered: () =>
+                            {
+                                Logger.Debug($"Job {job.Id} delivered to Queue {nextQueueId}");
+                                targetQueue.AcceptJobAtPosition(job);
+                                StatusChanged?.Invoke();
+                            });
+                        return;
+                    }
                     // Use path animation if layout is enabled
-                    if (_layoutManager != null && _layoutManager.IsEnabled)
+                    else if (_layoutManager != null && _layoutManager.IsEnabled)
                     {
                         double pathLength = _layoutManager.GetPathLength(
                             sourceQueue.QueueId.ToString(), targetQueue.QueueId.ToString());
@@ -730,6 +885,33 @@ namespace QueueAnimation.Animation
             
             // Job exits system
             Logger.Debug($"Job {job.Id} ({job.Category}) completed after {job.TimesServiced} services");
+            
+            // Check if job requires transporter for exit
+            if (JobRequiresTransporter(job))
+            {
+                var pickupPos = GetNodePosition(sourceQueue.QueueId.ToString());
+                var dropoffPos = GetNodePosition("exit");
+                
+                _transporterManager!.RequestTransport(
+                    job,
+                    sourceQueue.QueueId.ToString(),
+                    "exit",
+                    pickupPos,
+                    dropoffPos,
+                    onPickedUp: () =>
+                    {
+                        Logger.Debug($"Job {job.Id} picked up for exit");
+                    },
+                    onDelivered: () =>
+                    {
+                        Logger.Debug($"Job {job.Id} delivered to exit");
+                        _canvas.Children.Remove(job.Container);
+                        SystemStats.TotalJobsCompleted++;
+                        SystemStats.JobsInSystem--;
+                        StatusChanged?.Invoke();
+                    });
+                return;
+            }
             
             // Animate to exit point if layout is enabled
             if (_layoutManager != null && _layoutManager.IsEnabled)

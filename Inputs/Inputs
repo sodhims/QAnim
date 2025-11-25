@@ -9,7 +9,7 @@
   "Queues": [
     {
       "Id": 0,
-      "Name": "Assembly ",
+      "Name": "Assembly Station",
       "Capacity": 10,
       "NumberOfServers": 2,
       "Discipline": "FCFS",
@@ -73,7 +73,7 @@
         "1": {
           "Type": "Exponential",
           "Param1": 3000,
-          "Param2": 4000,
+          "Param2": 0,
           "Param3": 0
         },
         "2": {
@@ -83,7 +83,9 @@
           "Param3": 0
         }
       },
-      "QueueSetupTimes": {}
+      "QueueSetupTimes": {},
+      "RequiresTransporter": true,
+      "AllowedTransporterIds": []
     },
     {
       "Name": "TypeB",
@@ -115,7 +117,7 @@
         "0": {
           "Type": "Constant",
           "Param1": 1500,
-          "Param2": 4000,
+          "Param2": 0,
           "Param3": 0
         },
         "1": {
@@ -127,11 +129,13 @@
         "2": {
           "Type": "Exponential",
           "Param1": 2000,
-          "Param2": 4000,
+          "Param2": 0,
           "Param3": 0
         }
       },
-      "QueueSetupTimes": {}
+      "QueueSetupTimes": {},
+      "RequiresTransporter": false,
+      "AllowedTransporterIds": []
     },
     {
       "Name": "TypeC",
@@ -156,8 +160,29 @@
           "-1": 1
         }
       },
-      "QueueServiceTimes": {},
-      "QueueSetupTimes": {}
+      "QueueServiceTimes": {
+        "0": {
+          "Type": "Uniform",
+          "Param1": 1500,
+          "Param2": 3500,
+          "Param3": 0
+        },
+        "1": {
+          "Type": "Uniform",
+          "Param1": 2000,
+          "Param2": 4000,
+          "Param3": 0
+        },
+        "2": {
+          "Type": "Uniform",
+          "Param1": 1000,
+          "Param2": 3000,
+          "Param3": 0
+        }
+      },
+      "QueueSetupTimes": {},
+      "RequiresTransporter": false,
+      "AllowedTransporterIds": []
     }
   ],
   "Dashboard": {
@@ -168,5 +193,29 @@
     "ShowUtilization": true,
     "ShowThroughput": true,
     "ShowQueueLength": true
+  },
+  "Transporters": {
+    "Enabled": true,
+    "Transporters": [
+      {
+        "Id": 0,
+        "Name": "AGV-1",
+        "HomeX": 100,
+        "HomeY": 100,
+        "Speed": 100,
+        "Capacity": 1,
+        "Mode": "OnDemand",
+        "Color": "#808080",
+        "Width": 32,
+        "Height": 32,
+        "RovingPath": [],
+        "ServiceableNodes": [],
+        "Enabled": true
+      }
+    ],
+    "DefaultSpeed": 100,
+    "LoadUnloadTimeMs": 500,
+    "ShowTransporterPaths": true,
+    "TransporterPathColor": "#FFD700"
   }
 }

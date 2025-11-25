@@ -48,7 +48,7 @@ namespace QueueAnimation.UI
                 string keyPressed = e.Key == System.Windows.Input.Key.F5 ? "F5" : "Ctrl+R";
                 Logger.Info($"=== KEYBOARD SHORTCUT PRESSED: {keyPressed} ===");
                 Logger.Info($"Calling ReloadConfigButton_Click...");
-                ReloadConfigButton_Click(null, null);
+                ReloadConfigButton_Click(this, new RoutedEventArgs());
                 e.Handled = true;
                 Logger.Info($"After ReloadConfigButton_Click");
             }
@@ -56,7 +56,7 @@ namespace QueueAnimation.UI
             else if (e.Key == System.Windows.Input.Key.F1)
             {
                 Logger.Info("Keyboard shortcut pressed: F1");
-                Documentation_Click(null, null);
+                Documentation_Click(this, new RoutedEventArgs());
                 e.Handled = true;
             }
         }
@@ -673,7 +673,7 @@ namespace QueueAnimation.UI
                 
                 if (result == true)
                 {
-                    ConfigManager.SaveSimulationConfig(_simConfig, _inputsFolder);
+                    ConfigManager.SaveSimulationConfig(_simConfig);
                     Logger.Info("Queue settings saved");
                     MessageBox.Show("Queue settings saved. Press Ctrl+R to reload and apply changes.", 
                         "Settings Saved", MessageBoxButton.OK, MessageBoxImage.Information);
@@ -682,6 +682,29 @@ namespace QueueAnimation.UI
             catch (Exception ex)
             {
                 Logger.UIError("Queue Settings error", ex);
+                MessageBox.Show($"Error: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void TransporterSettings_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                var dialog = new TransporterSettingsWindow(_simConfig.Transporters);
+                dialog.Owner = this;
+                var result = dialog.ShowDialog();
+                
+                if (result == true)
+                {
+                    ConfigManager.SaveSimulationConfig(_simConfig);
+                    Logger.Info("Transporter settings saved");
+                    MessageBox.Show("Transporter settings saved. Press Ctrl+R to reload and apply changes.", 
+                        "Settings Saved", MessageBoxButton.OK, MessageBoxImage.Information);
+                }
+            }
+            catch (Exception ex)
+            {
+                Logger.UIError("Transporter Settings error", ex);
                 MessageBox.Show($"Error: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }

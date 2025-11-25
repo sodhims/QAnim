@@ -78,6 +78,7 @@
                                 <RowDefinition Height="Auto"/>
                                 <RowDefinition Height="Auto"/>
                                 <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
                             </Grid.RowDefinitions>
                             
                             <TextBlock Text="Name:" Grid.Row="0" VerticalAlignment="Center" Margin="0,5"/>
@@ -120,6 +121,13 @@
                                 <TextBox x:Name="ExpectedProcTimeTextBox" Width="100" 
                                          TextChanged="PartProperty_Changed"/>
                                 <TextBlock Text="ms (for Critical Ratio, 0 = auto)" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                            </StackPanel>
+                            
+                            <TextBlock Text="Requires Transporter:" Grid.Row="6" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="6" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <CheckBox x:Name="RequiresTransporterCheckBox" 
+                                          Checked="RequiresTransporter_Changed" Unchecked="RequiresTransporter_Changed"/>
+                                <TextBlock Text="Jobs wait for transporter pickup" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
                             </StackPanel>
                         </Grid>
                         

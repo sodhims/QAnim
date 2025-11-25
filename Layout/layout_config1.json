@@ -1,0 +1,38 @@
+{
+  "Enabled": true,
+  "Scale": 1,
+  "ShowPaths": true,
+  "PathColor": "#6688CC",
+  "PathThickness": 2.074766355140187,
+  "InputBuffer": {
+    "X": 50,
+    "Y": 50,
+    "Width": 180,
+    "Height": 35
+  },
+  "ExitPoint": {
+    "X": 650,
+    "Y": 300
+  },
+  "QueuePositions": {
+    "0": {
+      "X": 200,
+      "Y": 150,
+      "Width": 100,
+      "Height": 30
+    },
+    "1": {
+      "X": 400,
+      "Y": 150,
+      "Width": 100,
+      "Height": 30
+    },
+    "2": {
+      "X": 340,
+      "Y": 350,
+      "Width": 100,
+      "Height": 30
+    }
+  },
+  "Paths": []
+}

@@ -53,7 +53,8 @@ namespace QueueAnimation.UI
                     SpawnProbability = category.SpawnProbability,
                     Priority = category.Priority,
                     DueDate = category.DueDate,
-                    ExpectedProcessingTime = category.ExpectedProcessingTime
+                    ExpectedProcessingTime = category.ExpectedProcessingTime,
+                    RequiresTransporter = category.RequiresTransporter
                 };
                 
                 // Load service times for each queue
@@ -174,7 +175,8 @@ namespace QueueAnimation.UI
                     SpawnProbability = part.SpawnProbability,
                     Priority = part.Priority,
                     DueDate = part.DueDate,
-                    ExpectedProcessingTime = part.ExpectedProcessingTime
+                    ExpectedProcessingTime = part.ExpectedProcessingTime,
+                    RequiresTransporter = part.RequiresTransporter
                 };
                 
                 // Save service times
@@ -252,6 +254,7 @@ namespace QueueAnimation.UI
                 PriorityTextBox.Text = _selectedPart.Priority.ToString();
                 DueDateTextBox.Text = _selectedPart.DueDate.ToString();
                 ExpectedProcTimeTextBox.Text = _selectedPart.ExpectedProcessingTime.ToString();
+                RequiresTransporterCheckBox.IsChecked = _selectedPart.RequiresTransporter;
                 
                 ServiceTimesGrid.ItemsSource = _selectedPart.ServiceTimes;
                 SetupTimesGrid.ItemsSource = _selectedPart.SetupTimes;
@@ -506,6 +509,13 @@ namespace QueueAnimation.UI
             _selectedPart.Color = PartColorTextBox.Text;
             UpdateColorPreview();
             PartsListBox.Items.Refresh();
+            MarkDirty();
+        }
+
+        private void RequiresTransporter_Changed(object sender, RoutedEventArgs e)
+        {
+            if (_isLoading || _selectedPart == null) return;
+            _selectedPart.RequiresTransporter = RequiresTransporterCheckBox.IsChecked ?? false;
             MarkDirty();
         }
 
@@ -856,6 +866,13 @@ namespace QueueAnimation.UI
         {
             get => _expectedProcessingTime;
             set { _expectedProcessingTime = value; OnPropertyChanged(); }
+        }
+
+        private bool _requiresTransporter = false;
+        public bool RequiresTransporter
+        {
+            get => _requiresTransporter;
+            set { _requiresTransporter = value; OnPropertyChanged(); }
         }
 
         public Brush ColorBrush

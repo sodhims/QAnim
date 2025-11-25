@@ -49,15 +49,43 @@
         "2": 0.1
       },
       "RoutingProbabilities": {
-        "0": { "1": 0.2, "2": 0.1, "-1": 0.7 },
-        "1": { "0": 0.1, "2": 0.15, "-1": 0.75 },
-        "2": { "-1": 1.0 }
+        "0": {
+          "1": 0.2,
+          "2": 0.1,
+          "-1": 0.7
+        },
+        "1": {
+          "0": 0.1,
+          "2": 0.15,
+          "-1": 0.75
+        },
+        "2": {
+          "-1": 1
+        }
       },
       "QueueServiceTimes": {
-        "0": { "Type": "Normal", "Param1": 2000, "Param2": 500 },
-        "1": { "Type": "Exponential", "Param1": 3000 },
-        "2": { "Type": "Uniform", "Param1": 1000, "Param2": 2500 }
-      }
+        "0": {
+          "Type": "Normal",
+          "Param1": 2000,
+          "Param2": 500,
+          "Param3": 0
+        },
+        "1": {
+          "Type": "Exponential",
+          "Param1": 3000,
+          "Param2": 0,
+          "Param3": 0
+        },
+        "2": {
+          "Type": "Uniform",
+          "Param1": 1000,
+          "Param2": 2500,
+          "Param3": 0
+        }
+      },
+      "QueueSetupTimes": {},
+      "RequiresTransporter": true,
+      "AllowedTransporterIds": []
     },
     {
       "Name": "TypeB",
@@ -72,15 +100,42 @@
         "2": 0.3
       },
       "RoutingProbabilities": {
-        "0": { "1": 0.3, "-1": 0.7 },
-        "1": { "2": 0.25, "-1": 0.75 },
-        "2": { "0": 0.1, "-1": 0.9 }
+        "0": {
+          "1": 0.3,
+          "-1": 0.7
+        },
+        "1": {
+          "2": 0.25,
+          "-1": 0.75
+        },
+        "2": {
+          "0": 0.1,
+          "-1": 0.9
+        }
       },
       "QueueServiceTimes": {
-        "0": { "Type": "Constant", "Param1": 1500 },
-        "1": { "Type": "Normal", "Param1": 2500, "Param2": 800 },
-        "2": { "Type": "Exponential", "Param1": 2000 }
-      }
+        "0": {
+          "Type": "Constant",
+          "Param1": 1500,
+          "Param2": 0,
+          "Param3": 0
+        },
+        "1": {
+          "Type": "Normal",
+          "Param1": 2500,
+          "Param2": 800,
+          "Param3": 0
+        },
+        "2": {
+          "Type": "Exponential",
+          "Param1": 2000,
+          "Param2": 0,
+          "Param3": 0
+        }
+      },
+      "QueueSetupTimes": {},
+      "RequiresTransporter": false,
+      "AllowedTransporterIds": []
     },
     {
       "Name": "TypeC",
@@ -95,15 +150,72 @@
         "2": 0.34
       },
       "RoutingProbabilities": {
-        "0": { "-1": 1.0 },
-        "1": { "-1": 1.0 },
-        "2": { "-1": 1.0 }
-      }
+        "0": {
+          "-1": 1
+        },
+        "1": {
+          "-1": 1
+        },
+        "2": {
+          "-1": 1
+        }
+      },
+      "QueueServiceTimes": {
+        "0": {
+          "Type": "Uniform",
+          "Param1": 1500,
+          "Param2": 3500,
+          "Param3": 0
+        },
+        "1": {
+          "Type": "Uniform",
+          "Param1": 2000,
+          "Param2": 4000,
+          "Param3": 0
+        },
+        "2": {
+          "Type": "Uniform",
+          "Param1": 1000,
+          "Param2": 3000,
+          "Param3": 0
+        }
+      },
+      "QueueSetupTimes": {},
+      "RequiresTransporter": false,
+      "AllowedTransporterIds": []
     }
   ],
   "Dashboard": {
     "Enabled": true,
     "ServerUrl": "http://localhost:5000",
-    "RefreshIntervalMs": 1000
+    "RefreshIntervalMs": 1000,
+    "ShowWaitTime": true,
+    "ShowUtilization": true,
+    "ShowThroughput": true,
+    "ShowQueueLength": true
+  },
+  "Transporters": {
+    "Enabled": true,
+    "Transporters": [
+      {
+        "Id": 0,
+        "Name": "AGV-1",
+        "HomeX": 100,
+        "HomeY": 100,
+        "Speed": 100,
+        "Capacity": 1,
+        "Mode": "OnDemand",
+        "Color": "#808080",
+        "Width": 32,
+        "Height": 32,
+        "RovingPath": [],
+        "ServiceableNodes": [],
+        "Enabled": true
+      }
+    ],
+    "DefaultSpeed": 100,
+    "LoadUnloadTimeMs": 500,
+    "ShowTransporterPaths": true,
+    "TransporterPathColor": "#FFD700"
   }
 }

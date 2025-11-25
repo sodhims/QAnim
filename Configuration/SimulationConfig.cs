@@ -8,6 +8,7 @@ namespace QueueAnimation.Configuration
         public List<QueueConfig> Queues { get; set; } = new();
         public List<JobCategoryConfig> JobCategories { get; set; } = new();
         public DashboardConfig Dashboard { get; set; } = new();
+        public TransporterSystemConfig Transporters { get; set; } = new();
     }
 
     public class SystemConfig
@@ -119,6 +120,19 @@ namespace QueueAnimation.Configuration
         /// Key: Queue ID, Value: Distribution config
         /// </summary>
         public Dictionary<int, DistributionConfig> QueueSetupTimes { get; set; } = new();
+        
+        /// <summary>
+        /// Whether this part type requires a transporter for movement between nodes.
+        /// If false, jobs move directly (instant animation).
+        /// If true, jobs wait for transporter pickup.
+        /// </summary>
+        public bool RequiresTransporter { get; set; } = false;
+        
+        /// <summary>
+        /// Optional: Specific transporter IDs that can carry this part type.
+        /// Empty list = any transporter can carry it.
+        /// </summary>
+        public List<int> AllowedTransporterIds { get; set; } = new();
     }
 
     /// <summary>
@@ -250,5 +264,132 @@ namespace QueueAnimation.Configuration
     {
         public double X { get; set; }
         public double Y { get; set; }
+    }
+
+    /// <summary>
+    /// Configuration for the transporter system
+    /// </summary>
+    public class TransporterSystemConfig
+    {
+        /// <summary>
+        /// Whether the transporter system is enabled
+        /// </summary>
+        public bool Enabled { get; set; } = false;
+
+        /// <summary>
+        /// List of transporter configurations
+        /// </summary>
+        public List<TransporterConfig> Transporters { get; set; } = new();
+
+        /// <summary>
+        /// Default speed in pixels per second for all transporters
+        /// </summary>
+        public double DefaultSpeed { get; set; } = 100.0;
+
+        /// <summary>
+        /// Time in ms for loading/unloading a job
+        /// </summary>
+        public int LoadUnloadTimeMs { get; set; } = 500;
+
+        /// <summary>
+        /// Whether to show transporter paths on canvas
+        /// </summary>
+        public bool ShowTransporterPaths { get; set; } = true;
+
+        /// <summary>
+        /// Color for transporter path lines
+        /// </summary>
+        public string TransporterPathColor { get; set; } = "#FFD700";
+    }
+
+    /// <summary>
+    /// Configuration for an individual transporter/AGV
+    /// </summary>
+    public class TransporterConfig
+    {
+        /// <summary>
+        /// Unique identifier for this transporter
+        /// </summary>
+        public int Id { get; set; }
+
+        /// <summary>
+        /// Display name for this transporter
+        /// </summary>
+        public string Name { get; set; } = "";
+
+        /// <summary>
+        /// Home X position (where transporter starts and returns to)
+        /// </summary>
+        public double HomeX { get; set; } = 50;
+
+        /// <summary>
+        /// Home Y position
+        /// </summary>
+        public double HomeY { get; set; } = 50;
+
+        /// <summary>
+        /// Movement speed in pixels per second
+        /// </summary>
+        public double Speed { get; set; } = 100.0;
+
+        /// <summary>
+        /// Maximum number of jobs this transporter can carry at once
+        /// </summary>
+        public int Capacity { get; set; } = 1;
+
+        /// <summary>
+        /// Movement mode: OnDemand, Homing, or Roving
+        /// </summary>
+        public string Mode { get; set; } = "OnDemand";
+
+        /// <summary>
+        /// Visual color for this transporter (hex format)
+        /// </summary>
+        public string Color { get; set; } = "#808080";
+
+        /// <summary>
+        /// Width of transporter visual in pixels
+        /// </summary>
+        public double Width { get; set; } = 32;
+
+        /// <summary>
+        /// Height of transporter visual in pixels
+        /// </summary>
+        public double Height { get; set; } = 32;
+
+        /// <summary>
+        /// Waypoints for Roving mode - transporter follows this loop continuously
+        /// </summary>
+        public List<TransporterWaypoint> RovingPath { get; set; } = new();
+
+        /// <summary>
+        /// Nodes this transporter can service (empty = all nodes)
+        /// Format: "input", "exit", or queue ID as string
+        /// </summary>
+        public List<string> ServiceableNodes { get; set; } = new();
+
+        /// <summary>
+        /// Whether this transporter is currently enabled
+        /// </summary>
+        public bool Enabled { get; set; } = true;
+    }
+
+    /// <summary>
+    /// A waypoint in a transporter's roving path
+    /// </summary>
+    public class TransporterWaypoint
+    {
+        public double X { get; set; }
+        public double Y { get; set; }
+        
+        /// <summary>
+        /// Optional dwell time at this waypoint in ms
+        /// </summary>
+        public int DwellTimeMs { get; set; } = 0;
+
+        /// <summary>
+        /// Optional node ID to check for pickups/dropoffs at this waypoint
+        /// </summary>
+        public string? NodeId { get; set; }
     }
 }

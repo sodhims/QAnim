@@ -1,0 +1,151 @@
+{
+  "System": {
+    "InputBufferSize": 50,
+    "MinJobGenerationDelay": 400,
+    "MaxJobGenerationDelay": 800,
+    "MinEntryDelay": 300,
+    "MaxEntryDelay": 600
+  },
+  "Queues": [
+    {
+      "Id": 0,
+      "Name": "Assembly Station",
+      "Capacity": 8,
+      "NumberOfServers": 2,
+      "Discipline": "FCFS",
+      "MinServiceTime": 2000,
+      "MaxServiceTime": 4000
+    },
+    {
+      "Id": 1,
+      "Name": "Quality Check",
+      "Capacity": 5,
+      "NumberOfServers": 1,
+      "Discipline": "FCFS",
+      "MinServiceTime": 1500,
+      "MaxServiceTime": 2500
+    },
+    {
+      "Id": 2,
+      "Name": "Packaging",
+      "Capacity": 6,
+      "NumberOfServers": 1,
+      "Discipline": "FCFS",
+      "MinServiceTime": 1000,
+      "MaxServiceTime": 2000
+    }
+  ],
+  "JobCategories": [
+    {
+      "Name": "Heavy Part",
+      "Color": "#FF4444",
+      "SpawnProbability": 0.4,
+      "Priority": 2,
+      "RequiresTransporter": true,
+      "AllowedTransporterIds": [0, 1],
+      "InitialQueueProbabilities": {
+        "0": 1.0
+      },
+      "RoutingProbabilities": {
+        "0": { "1": 0.9, "-1": 0.1 },
+        "1": { "2": 0.8, "-1": 0.2 },
+        "2": { "-1": 1.0 }
+      },
+      "QueueServiceTimes": {
+        "0": { "Type": "Normal", "Param1": 3000, "Param2": 500 },
+        "1": { "Type": "Uniform", "Param1": 1500, "Param2": 2500 },
+        "2": { "Type": "Exponential", "Param1": 1500 }
+      }
+    },
+    {
+      "Name": "Light Part",
+      "Color": "#44FF44",
+      "SpawnProbability": 0.6,
+      "Priority": 1,
+      "RequiresTransporter": false,
+      "InitialQueueProbabilities": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "RoutingProbabilities": {
+        "0": { "1": 0.7, "2": 0.2, "-1": 0.1 },
+        "1": { "2": 0.9, "-1": 0.1 },
+        "2": { "-1": 1.0 }
+      },
+      "QueueServiceTimes": {
+        "0": { "Type": "Uniform", "Param1": 1500, "Param2": 2500 },
+        "1": { "Type": "Constant", "Param1": 1000 },
+        "2": { "Type": "Uniform", "Param1": 800, "Param2": 1200 }
+      }
+    }
+  ],
+  "Transporters": {
+    "Enabled": true,
+    "DefaultSpeed": 120.0,
+    "LoadUnloadTimeMs": 400,
+    "ShowTransporterPaths": true,
+    "TransporterPathColor": "#FFD700",
+    "Transporters": [
+      {
+        "Id": 0,
+        "Name": "AGV-1",
+        "HomeX": 50,
+        "HomeY": 100,
+        "Speed": 150.0,
+        "Capacity": 2,
+        "Mode": "Homing",
+        "Color": "#4169E1",
+        "Width": 35,
+        "Height": 25,
+        "Enabled": true,
+        "ServiceableNodes": [],
+        "RovingPath": []
+      },
+      {
+        "Id": 1,
+        "Name": "AGV-2",
+        "HomeX": 50,
+        "HomeY": 200,
+        "Speed": 100.0,
+        "Capacity": 1,
+        "Mode": "Roving",
+        "Color": "#228B22",
+        "Width": 30,
+        "Height": 20,
+        "Enabled": true,
+        "ServiceableNodes": ["input", "0", "1", "exit"],
+        "RovingPath": [
+          { "X": 150, "Y": 200, "DwellTimeMs": 500, "NodeId": "0" },
+          { "X": 300, "Y": 200, "DwellTimeMs": 500, "NodeId": "1" },
+          { "X": 450, "Y": 200, "DwellTimeMs": 0 },
+          { "X": 450, "Y": 100, "DwellTimeMs": 500, "NodeId": "exit" },
+          { "X": 150, "Y": 100, "DwellTimeMs": 500, "NodeId": "input" }
+        ]
+      },
+      {
+        "Id": 2,
+        "Name": "AGV-3",
+        "HomeX": 50,
+        "HomeY": 300,
+        "Speed": 80.0,
+        "Capacity": 3,
+        "Mode": "OnDemand",
+        "Color": "#8B0000",
+        "Width": 40,
+        "Height": 30,
+        "Enabled": true,
+        "ServiceableNodes": ["1", "2", "exit"],
+        "RovingPath": []
+      }
+    ]
+  },
+  "Dashboard": {
+    "Enabled": true,
+    "ServerUrl": "http://localhost:5000",
+    "RefreshIntervalMs": 1000,
+    "ShowWaitTime": true,
+    "ShowUtilization": true,
+    "ShowThroughput": true,
+    "ShowQueueLength": true
+  }
+}
