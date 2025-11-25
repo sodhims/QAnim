@@ -1,0 +1,5 @@
+[2025-11-24 22:33:04.060] [INFO] UI logger initialized
+[2025-11-24 22:33:04.141] [INFO] Config watcher started on C:\Users\sodhi\source\repos\QAnim\QAnim\Inputs
+[2025-11-24 22:36:01.809] [INFO] Launching Layout Editor: C:\Users\sodhi\source\repos\LayoutEditor\bin\Release\net8.0-windows\LayoutEditor.exe
+[2025-11-24 22:36:01.866] [INFO] Saved Layout Editor path for future use
+[2025-11-24 22:36:01.867] [INFO] Config file changed: view_config.json

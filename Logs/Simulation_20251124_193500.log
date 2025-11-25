@@ -1,0 +1,13 @@
+[2025-11-24 19:35:00.784] [INFO] Simulation logger initialized
+[2025-11-24 19:35:00.785] [INFO] Application started
+[2025-11-24 19:35:00.815] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 19:35:00.817] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 19:35:00.821] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:35:00.821] [INFO] Initializing QueueSystem...
+[2025-11-24 19:35:00.825] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 19:35:00.825] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 19:35:00.867] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 19:35:00.867] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 19:35:00.867] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 19:35:00.867] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 19:35:00.870] [INFO] Initialized with 3 queues

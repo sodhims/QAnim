@@ -1,0 +1,18 @@
+[2025-11-24 14:31:48.004] [INFO] Simulation logger initialized
+[2025-11-24 14:31:48.005] [INFO] Application started
+[2025-11-24 14:31:48.034] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 14:31:48.036] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 14:31:48.040] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 14:31:48.040] [INFO] Initializing QueueSystem...
+[2025-11-24 14:31:48.042] [INFO] Initialized with 3 queues
+[2025-11-24 14:32:05.527] [INFO] Reload config button clicked
+[2025-11-24 14:32:05.528] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 14:32:05.533] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 14:32:05.533] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 14:32:05.534] [INFO] Resetting...
+[2025-11-24 14:32:05.535] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 14:32:05.536] [INFO] Initializing QueueSystem...
+[2025-11-24 14:32:05.541] [INFO] Initialized with 3 queues
+[2025-11-24 14:32:09.626] [INFO] Application closing
+[2025-11-24 14:32:09.626] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 14:32:09.630] [INFO] Saved view config to Inputs\view_config.json

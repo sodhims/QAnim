@@ -1,0 +1,89 @@
+{
+  "System": {
+    "InputBufferSize": 50,
+    "MinJobGenerationDelay": 300,
+    "MaxJobGenerationDelay": 700,
+    "MinEntryDelay": 400,
+    "MaxEntryDelay": 900
+  },
+  "Queues": [
+    {
+      "Id": 0,
+      "Name": "Queue A",
+      "Capacity": 6,
+      "MinServiceTime": 1500,
+      "MaxServiceTime": 3000
+    },
+    {
+      "Id": 1,
+      "Name": "Queue B",
+      "Capacity": 5,
+      "MinServiceTime": 2000,
+      "MaxServiceTime": 3500
+    },
+    {
+      "Id": 2,
+      "Name": "Queue C",
+      "Capacity": 5,
+      "MinServiceTime": 1800,
+      "MaxServiceTime": 3200
+    },
+    {
+      "Id": 3,
+      "Name": "Queue D",
+      "Capacity": 4,
+      "MinServiceTime": 1200,
+      "MaxServiceTime": 2500
+    }
+  ],
+  "JobCategories": [
+    {
+      "Name": "TypeA",
+      "Color": "#FF4444",
+      "SpawnProbability": 0.5,
+      "InitialQueueProbabilities": {
+        "0": 0.6,
+        "1": 0.2,
+        "2": 0.2
+      },
+      "RoutingProbabilities": {
+        "0": { "1": 0.3, "2": 0.2, "-1": 0.5 },
+        "1": { "3": 0.4, "-1": 0.6 },
+        "2": { "3": 0.3, "-1": 0.7 },
+        "3": { "-1": 1.0 }
+      }
+    },
+    {
+      "Name": "TypeB",
+      "Color": "#44FF44",
+      "SpawnProbability": 0.3,
+      "InitialQueueProbabilities": {
+        "0": 0.3,
+        "1": 0.4,
+        "2": 0.3
+      },
+      "RoutingProbabilities": {
+        "0": { "1": 0.2, "-1": 0.8 },
+        "1": { "3": 0.5, "-1": 0.5 },
+        "2": { "3": 0.4, "-1": 0.6 },
+        "3": { "-1": 1.0 }
+      }
+    },
+    {
+      "Name": "TypeC",
+      "Color": "#4444FF",
+      "SpawnProbability": 0.2,
+      "InitialQueueProbabilities": {
+        "0": 0.2,
+        "1": 0.3,
+        "2": 0.5
+      },
+      "RoutingProbabilities": {
+        "0": { "2": 0.4, "-1": 0.6 },
+        "1": { "-1": 1.0 },
+        "2": { "3": 0.6, "-1": 0.4 },
+        "3": { "-1": 1.0 }
+      }
+    }
+  ]
+}

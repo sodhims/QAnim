@@ -1,0 +1,51 @@
+[2025-11-24 12:00:08.768] [INFO] UI logger initialized
+[2025-11-24 12:00:08.857] [INFO] Config watcher started on c:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 12:00:15.012] [INFO] Opening Layout Editor
+[2025-11-24 12:00:15.077] [ERROR] Layout Editor crashed: Object reference not set to an instance of an object.
+   at QueueAnimation.UI.LayoutEditorWindow.RedrawCanvas() in c:\Users\sodhi\source\repos\QAnim\UI\LayoutEditorWindow.xaml.cs:line 102
+   at QueueAnimation.UI.LayoutEditorWindow.ShowPaths_Changed(Object sender, RoutedEventArgs e) in c:\Users\sodhi\source\repos\QAnim\UI\LayoutEditorWindow.xaml.cs:line 689
+   at System.Windows.EventRoute.InvokeHandlersImpl(Object source, RoutedEventArgs args, Boolean reRaised)
+   at System.Windows.UIElement.RaiseEventImpl(DependencyObject sender, RoutedEventArgs args)
+   at System.Windows.Controls.Primitives.ToggleButton.OnChecked(RoutedEventArgs e)
+   at System.Windows.Controls.Primitives.ToggleButton.OnIsCheckedChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+   at System.Windows.DependencyObject.OnPropertyChanged(DependencyPropertyChangedEventArgs e)
+   at System.Windows.FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)
+   at System.Windows.DependencyObject.NotifyPropertyChange(DependencyPropertyChangedEventArgs args)
+   at System.Windows.DependencyObject.UpdateEffectiveValue(EntryIndex entryIndex, DependencyProperty dp, PropertyMetadata metadata, EffectiveValueEntry oldEntry, EffectiveValueEntry& newEntry, Boolean coerceWithDeferredReference, Boolean coerceWithCurrentValue, OperationType operationType)
+   at System.Windows.DependencyObject.SetValueCommon(DependencyProperty dp, Object value, PropertyMetadata metadata, Boolean coerceWithDeferredReference, Boolean coerceWithCurrentValue, OperationType operationType, Boolean isInternal)
+   at System.Windows.DependencyObject.SetValue(DependencyProperty dp, Object value)
+   at System.Windows.Baml2006.WpfMemberInvoker.SetValue(Object instance, Object value)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.SetValue(Object inst, XamlMember property, Object value)
+   at System.Xaml.XamlObjectWriter.Logic_ApplyPropertyValue(ObjectWriterContext ctx, XamlMember prop, Object value, Boolean onParent)
+   at System.Xaml.XamlObjectWriter.Logic_DoAssignmentToParentProperty(ObjectWriterContext ctx)
+   at System.Xaml.XamlObjectWriter.WriteEndMember()
+   at System.Windows.Markup.WpfXamlLoader.TransformNodes(XamlReader xamlReader, XamlObjectWriter xamlWriter, Boolean onlyLoadOneNode, Boolean skipJournaledProperties, Boolean shouldPassLineNumberInfo, IXamlLineInfo xamlLineInfo, IXamlLineInfoConsumer xamlLineInfoConsumer, XamlContextStack`1 stack, IStyleConnector styleConnector)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at QueueAnimation.UI.LayoutEditorWindow.InitializeComponent() in c:\Users\sodhi\source\repos\QAnim\UI\LayoutEditorWindow.xaml:line 1
+   at QueueAnimation.UI.LayoutEditorWindow..ctor(String inputsFolder, SimulationConfig simConfig) in c:\Users\sodhi\source\repos\QAnim\UI\LayoutEditorWindow.xaml.cs:line 46
+   at QueueAnimation.UI.MainWindow.LayoutEditor_Click(Object sender, RoutedEventArgs e) in c:\Users\sodhi\source\repos\QAnim\UI\MainWindow.xaml.cs:line 347
+[2025-11-24 12:00:50.099] [INFO] Opening JSON Editor
+[2025-11-24 12:00:50.099] [INFO] JsonEditorWindow constructor starting
+[2025-11-24 12:00:50.118] [INFO] Inputs folder: c:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 12:00:50.119] [INFO] JsonEditorWindow constructor completed
+[2025-11-24 12:00:50.193] [INFO] JsonEditorWindow loaded, loading default file
+[2025-11-24 12:00:50.193] [INFO] LoadFile: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:00:50.201] [INFO] File loaded successfully: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:00:56.526] [INFO] SaveFile: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:00:56.528] [INFO] File saved: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:00:56.537] [INFO] Config file changed: simulation_config.json
+[2025-11-24 12:00:57.540] [INFO] JSON Editor closed
+[2025-11-24 12:01:30.164] [INFO] Opening JSON Editor
+[2025-11-24 12:01:30.164] [INFO] JsonEditorWindow constructor starting
+[2025-11-24 12:01:30.166] [INFO] Inputs folder: c:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 12:01:30.166] [INFO] JsonEditorWindow constructor completed
+[2025-11-24 12:01:30.208] [INFO] JsonEditorWindow loaded, loading default file
+[2025-11-24 12:01:30.208] [INFO] LoadFile: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:01:30.212] [INFO] File loaded successfully: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:01:35.743] [INFO] SaveFile: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:01:35.744] [INFO] Config file changed: simulation_config.json
+[2025-11-24 12:01:35.745] [INFO] File saved: c:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 12:01:37.022] [INFO] JSON Editor closed

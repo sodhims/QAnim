@@ -1,0 +1,42 @@
+[2025-11-24 22:33:04.059] [INFO] Simulation logger initialized
+[2025-11-24 22:33:04.060] [INFO] Application started
+[2025-11-24 22:33:04.098] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:33:04.099] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:33:04.099] [INFO] Loaded config with queues:
+[2025-11-24 22:33:04.100] [INFO]   Queue 0: 'Assembly Station' (2 servers, FCFS)
+[2025-11-24 22:33:04.100] [INFO]   Queue 1: 'Inspection Area' (3 servers, FCFS)
+[2025-11-24 22:33:04.100] [INFO]   Queue 2: 'Packaging Line' (1 servers, FCFS)
+[2025-11-24 22:33:04.107] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:33:04.107] [INFO] Initializing QueueSystem...
+[2025-11-24 22:33:04.110] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:33:04.110] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:33:04.110] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:33:04.111] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:33:04.111] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:33:04.111] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:33:04.112] [INFO] Initialized with 3 queues
+[2025-11-24 22:33:04.139] [INFO] Dashboard server started at http://localhost:5000
+[2025-11-24 22:33:04.139] [INFO] Dashboard enabled at http://localhost:5000
+[2025-11-24 22:33:06.668] [INFO] Load layout button clicked
+[2025-11-24 22:33:09.207] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:33:09.211] [INFO] Layout enabled with scale 1
+[2025-11-24 22:33:09.211] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:33:09.211] [INFO] Resetting...
+[2025-11-24 22:33:09.211] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:33:09.212] [INFO] Initializing QueueSystem...
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:33:09.214] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:33:09.216] [INFO] Creating queue 0 with name: 'Assembly Station'
+[2025-11-24 22:33:09.216] [INFO] Creating queue 1 with name: 'Inspection Area'
+[2025-11-24 22:33:09.216] [INFO] Creating queue 2 with name: 'Packaging Line'
+[2025-11-24 22:33:09.217] [INFO] Initialized with 3 queues
+[2025-11-24 22:33:09.217] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:36:01.866] [INFO] Saved view config to Inputs\view_config.json
+[2025-11-24 22:36:36.606] [INFO] Application closing
+[2025-11-24 22:36:36.606] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:36:36.610] [INFO] Dashboard server stopped
+[2025-11-24 22:36:36.611] [INFO] Saved view config to Inputs\view_config.json

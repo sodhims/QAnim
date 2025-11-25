@@ -1,0 +1,2294 @@
+[2025-11-24 19:05:40.311] [INFO] Simulation logger initialized
+[2025-11-24 19:05:40.312] [INFO] Application started
+[2025-11-24 19:05:40.343] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 19:05:40.350] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 19:05:40.357] [INFO] Layout enabled with scale 1
+[2025-11-24 19:05:40.359] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:05:40.359] [INFO] Initializing QueueSystem...
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:05:40.362] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:05:40.369] [INFO] Initialized with 3 queues
+[2025-11-24 19:05:45.524] [INFO] Start button clicked
+[2025-11-24 19:05:45.525] [INFO] Starting simulation...
+[2025-11-24 19:05:45.629] [DEBUG] Job 1 (TypeB) -> Queue 1
+[2025-11-24 19:05:45.689] [DEBUG] Job 2 (TypeB) -> Queue 0
+[2025-11-24 19:05:45.709] [DEBUG] Job 3 (TypeC) -> Queue 1
+[2025-11-24 19:05:45.743] [ERROR] Job 4 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:45.776] [ERROR] Job 5 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:45.795] [DEBUG] Queue 1: Starting service for Job 1 (TypeB), time=2623ms
+[2025-11-24 19:05:45.802] [DEBUG] Job 6 (TypeC) -> Queue 0
+[2025-11-24 19:05:45.893] [DEBUG] Queue 1: Job 1 (TypeB) completed service #1
+[2025-11-24 19:05:45.897] [INFO] Job 1 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:45.900] [DEBUG] Queue 0: Starting service for Job 2 (TypeB), time=1500ms
+[2025-11-24 19:05:45.911] [ERROR] Job 7 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:45.926] [DEBUG] Queue 1: Starting service for Job 3 (TypeC), time=2077ms
+[2025-11-24 19:05:45.930] [DEBUG] Queue 0: Job 2 (TypeB) completed service #1
+[2025-11-24 19:05:45.930] [DEBUG] Job 2 (TypeB) completed after 1 services
+[2025-11-24 19:05:45.942] [ERROR] Job 8 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:45.960] [DEBUG] Queue 1: Job 3 (TypeC) completed service #1
+[2025-11-24 19:05:45.960] [DEBUG] Job 3 (TypeC) completed after 1 services
+[2025-11-24 19:05:45.976] [DEBUG] Job 9 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.009] [DEBUG] Job 10 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.023] [DEBUG] Queue 0: Starting service for Job 6 (TypeC), time=2260ms
+[2025-11-24 19:05:46.044] [DEBUG] Job 11 (TypeB) -> Queue 1
+[2025-11-24 19:05:46.091] [DEBUG] Queue 2: Starting service for Job 1 (TypeB), time=619ms
+[2025-11-24 19:05:46.099] [DEBUG] Queue 0: Job 6 (TypeC) completed service #1
+[2025-11-24 19:05:46.099] [DEBUG] Job 6 (TypeC) completed after 1 services
+[2025-11-24 19:05:46.103] [ERROR] Job 12 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:46.113] [DEBUG] Queue 2: Job 1 (TypeB) completed service #2
+[2025-11-24 19:05:46.113] [DEBUG] Job 1 (TypeB) completed after 2 services
+[2025-11-24 19:05:46.142] [DEBUG] Job 13 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.175] [DEBUG] Job 14 (TypeC) -> Queue 1
+[2025-11-24 19:05:46.189] [DEBUG] Queue 0: Starting service for Job 9 (TypeA), time=1654ms
+[2025-11-24 19:05:46.220] [ERROR] Job 15 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:46.222] [DEBUG] Queue 1: Starting service for Job 10 (TypeA), time=567ms
+[2025-11-24 19:05:46.230] [DEBUG] Queue 0: Job 9 (TypeA) completed service #1
+[2025-11-24 19:05:46.230] [ERROR] Job 9 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:46.240] [ERROR] Job 16 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:46.244] [DEBUG] Queue 1: Job 10 (TypeA) completed service #1
+[2025-11-24 19:05:46.244] [DEBUG] Job 10 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.256] [DEBUG] Queue 1: Starting service for Job 11 (TypeB), time=1846ms
+[2025-11-24 19:05:46.274] [ERROR] Job 17 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:46.291] [DEBUG] Queue 1: Job 11 (TypeB) completed service #1
+[2025-11-24 19:05:46.291] [DEBUG] Job 11 (TypeB) completed after 1 services
+[2025-11-24 19:05:46.319] [DEBUG] Job 18 (TypeB) -> Queue 1
+[2025-11-24 19:05:46.378] [DEBUG] Queue 1: Starting service for Job 13 (TypeA), time=7323ms
+[2025-11-24 19:05:46.395] [DEBUG] Job 19 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.461] [DEBUG] Job 20 (TypeB) -> Queue 1
+[2025-11-24 19:05:46.491] [DEBUG] Queue 1: Job 13 (TypeA) completed service #1
+[2025-11-24 19:05:46.491] [ERROR] Job 13 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:46.492] [DEBUG] Queue 1: Starting service for Job 14 (TypeC), time=2829ms
+[2025-11-24 19:05:46.498] [DEBUG] Job 21 (TypeC) -> Queue 1
+[2025-11-24 19:05:46.521] [DEBUG] Job 22 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.543] [DEBUG] Queue 1: Job 14 (TypeC) completed service #1
+[2025-11-24 19:05:46.544] [DEBUG] Job 14 (TypeC) completed after 1 services
+[2025-11-24 19:05:46.544] [DEBUG] Queue 1: Starting service for Job 18 (TypeB), time=2066ms
+[2025-11-24 19:05:46.555] [DEBUG] Job 23 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.569] [DEBUG] Queue 1: Job 18 (TypeB) completed service #1
+[2025-11-24 19:05:46.569] [DEBUG] Job 18 (TypeB) completed after 1 services
+[2025-11-24 19:05:46.590] [DEBUG] Job 24 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.617] [DEBUG] Job 25 (TypeB) -> Queue 0
+[2025-11-24 19:05:46.623] [DEBUG] Queue 0: Starting service for Job 19 (TypeA), time=1061ms
+[2025-11-24 19:05:46.650] [DEBUG] Job 26 (TypeB) -> Queue 1
+[2025-11-24 19:05:46.657] [DEBUG] Queue 0: Job 19 (TypeA) completed service #1
+[2025-11-24 19:05:46.657] [DEBUG] Job 19 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.672] [DEBUG] Queue 1: Starting service for Job 20 (TypeB), time=3711ms
+[2025-11-24 19:05:46.678] [DEBUG] Job 27 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.712] [DEBUG] Job 28 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.724] [DEBUG] Queue 1: Job 20 (TypeB) completed service #1
+[2025-11-24 19:05:46.724] [DEBUG] Job 20 (TypeB) completed after 1 services
+[2025-11-24 19:05:46.724] [DEBUG] Queue 1: Starting service for Job 21 (TypeC), time=2151ms
+[2025-11-24 19:05:46.740] [DEBUG] Queue 0: Starting service for Job 22 (TypeA), time=1368ms
+[2025-11-24 19:05:46.743] [DEBUG] Job 29 (TypeA) -> Queue 0
+[2025-11-24 19:05:46.758] [DEBUG] Queue 1: Job 21 (TypeC) completed service #1
+[2025-11-24 19:05:46.758] [DEBUG] Job 21 (TypeC) completed after 1 services
+[2025-11-24 19:05:46.805] [DEBUG] Queue 1: Starting service for Job 24 (TypeA), time=3649ms
+[2025-11-24 19:05:46.808] [DEBUG] Queue 0: Job 22 (TypeA) completed service #1
+[2025-11-24 19:05:46.808] [DEBUG] Job 22 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.808] [DEBUG] Queue 0: Starting service for Job 23 (TypeA), time=1464ms
+[2025-11-24 19:05:46.819] [DEBUG] Job 30 (TypeC) -> Queue 1
+[2025-11-24 19:05:46.838] [DEBUG] Queue 0: Job 23 (TypeA) completed service #1
+[2025-11-24 19:05:46.838] [DEBUG] Job 23 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.839] [DEBUG] Queue 0: Starting service for Job 25 (TypeB), time=1500ms
+[2025-11-24 19:05:46.856] [DEBUG] Job 31 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.872] [DEBUG] Queue 1: Job 24 (TypeA) completed service #1
+[2025-11-24 19:05:46.872] [DEBUG] Job 24 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.872] [DEBUG] Queue 1: Starting service for Job 26 (TypeB), time=2753ms
+[2025-11-24 19:05:46.875] [DEBUG] Queue 0: Job 25 (TypeB) completed service #1
+[2025-11-24 19:05:46.875] [DEBUG] Job 25 (TypeB) completed after 1 services
+[2025-11-24 19:05:46.886] [DEBUG] Job 32 (TypeB) -> Queue 0
+[2025-11-24 19:05:46.916] [DEBUG] Queue 1: Job 26 (TypeB) completed service #1
+[2025-11-24 19:05:46.916] [DEBUG] Job 26 (TypeB) completed after 1 services
+[2025-11-24 19:05:46.917] [DEBUG] Queue 1: Starting service for Job 27 (TypeA), time=6532ms
+[2025-11-24 19:05:46.919] [ERROR] Job 33 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:46.923] [DEBUG] Queue 0: Starting service for Job 28 (TypeA), time=1466ms
+[2025-11-24 19:05:46.949] [DEBUG] Job 34 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.949] [DEBUG] Queue 0: Job 28 (TypeA) completed service #1
+[2025-11-24 19:05:46.949] [DEBUG] Job 28 (TypeA) completed after 1 services
+[2025-11-24 19:05:46.954] [DEBUG] Queue 0: Starting service for Job 29 (TypeA), time=2677ms
+[2025-11-24 19:05:46.974] [DEBUG] Job 35 (TypeA) -> Queue 1
+[2025-11-24 19:05:46.989] [DEBUG] Queue 0: Job 29 (TypeA) completed service #1
+[2025-11-24 19:05:46.989] [ERROR] Job 29 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:47.023] [DEBUG] Queue 1: Job 27 (TypeA) completed service #1
+[2025-11-24 19:05:47.023] [INFO] Job 27 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:05:47.024] [DEBUG] Queue 1: Starting service for Job 30 (TypeC), time=3493ms
+[2025-11-24 19:05:47.027] [DEBUG] Job 36 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.056] [ERROR] Job 37 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.087] [DEBUG] Queue 0: Starting service for Job 32 (TypeB), time=1500ms
+[2025-11-24 19:05:47.091] [DEBUG] Queue 1: Job 30 (TypeC) completed service #1
+[2025-11-24 19:05:47.091] [DEBUG] Job 30 (TypeC) completed after 1 services
+[2025-11-24 19:05:47.091] [DEBUG] Queue 1: Starting service for Job 31 (TypeA), time=229ms
+[2025-11-24 19:05:47.094] [DEBUG] Job 38 (TypeB) -> Queue 1
+[2025-11-24 19:05:47.122] [DEBUG] Queue 0: Job 32 (TypeB) completed service #1
+[2025-11-24 19:05:47.122] [DEBUG] Job 32 (TypeB) completed after 1 services
+[2025-11-24 19:05:47.125] [DEBUG] Queue 1: Job 31 (TypeA) completed service #1
+[2025-11-24 19:05:47.125] [DEBUG] Job 31 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.128] [DEBUG] Job 39 (TypeB) -> Queue 0
+[2025-11-24 19:05:47.152] [DEBUG] Job 40 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.153] [DEBUG] Queue 1: Starting service for Job 34 (TypeA), time=12645ms
+[2025-11-24 19:05:47.185] [ERROR] Job 41 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.216] [ERROR] Job 42 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.237] [DEBUG] Queue 2: Starting service for Job 27 (TypeA), time=1113ms
+[2025-11-24 19:05:47.237] [DEBUG] Queue 0: Starting service for Job 36 (TypeA), time=1169ms
+[2025-11-24 19:05:47.240] [DEBUG] Job 43 (TypeA) -> Queue 1
+[2025-11-24 19:05:47.256] [DEBUG] Queue 2: Job 27 (TypeA) completed service #2
+[2025-11-24 19:05:47.256] [DEBUG] Job 27 (TypeA) completed after 2 services
+[2025-11-24 19:05:47.259] [DEBUG] Queue 0: Job 36 (TypeA) completed service #1
+[2025-11-24 19:05:47.259] [DEBUG] Job 36 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.289] [DEBUG] Job 44 (TypeC) -> Queue 1
+[2025-11-24 19:05:47.321] [DEBUG] Job 45 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.336] [DEBUG] Queue 0: Starting service for Job 39 (TypeB), time=1500ms
+[2025-11-24 19:05:47.355] [DEBUG] Queue 1: Job 34 (TypeA) completed service #1
+[2025-11-24 19:05:47.355] [DEBUG] Job 34 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.355] [DEBUG] Queue 1: Starting service for Job 35 (TypeA), time=4206ms
+[2025-11-24 19:05:47.359] [DEBUG] Job 46 (TypeB) -> Queue 1
+[2025-11-24 19:05:47.372] [DEBUG] Queue 0: Job 39 (TypeB) completed service #1
+[2025-11-24 19:05:47.372] [DEBUG] Job 39 (TypeB) completed after 1 services
+[2025-11-24 19:05:47.373] [DEBUG] Queue 0: Starting service for Job 40 (TypeA), time=1806ms
+[2025-11-24 19:05:47.387] [ERROR] Job 47 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.396] [DEBUG] Queue 0: Job 40 (TypeA) completed service #1
+[2025-11-24 19:05:47.396] [DEBUG] Job 40 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.421] [DEBUG] Queue 1: Job 35 (TypeA) completed service #1
+[2025-11-24 19:05:47.421] [INFO] Job 35 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:05:47.421] [DEBUG] Queue 1: Starting service for Job 38 (TypeB), time=2463ms
+[2025-11-24 19:05:47.425] [DEBUG] Job 48 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.453] [DEBUG] Job 49 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.487] [DEBUG] Queue 1: Job 38 (TypeB) completed service #1
+[2025-11-24 19:05:47.487] [INFO] Job 38 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:47.487] [DEBUG] Queue 1: Starting service for Job 43 (TypeA), time=207ms
+[2025-11-24 19:05:47.491] [DEBUG] Job 50 (TypeC) -> Queue 0
+[2025-11-24 19:05:47.521] [DEBUG] Queue 1: Job 43 (TypeA) completed service #1
+[2025-11-24 19:05:47.522] [DEBUG] Job 43 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.522] [DEBUG] Queue 1: Starting service for Job 44 (TypeC), time=3254ms
+[2025-11-24 19:05:47.524] [ERROR] Job 51 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.536] [DEBUG] Queue 0: Starting service for Job 45 (TypeA), time=1538ms
+[2025-11-24 19:05:47.556] [DEBUG] Job 52 (TypeA) -> Queue 1
+[2025-11-24 19:05:47.573] [DEBUG] Queue 0: Job 45 (TypeA) completed service #1
+[2025-11-24 19:05:47.573] [ERROR] Job 45 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:47.589] [DEBUG] Queue 1: Job 44 (TypeC) completed service #1
+[2025-11-24 19:05:47.589] [DEBUG] Job 44 (TypeC) completed after 1 services
+[2025-11-24 19:05:47.589] [DEBUG] Queue 1: Starting service for Job 46 (TypeB), time=4614ms
+[2025-11-24 19:05:47.593] [DEBUG] Job 53 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.616] [DEBUG] Job 54 (TypeA) -> Queue 1
+[2025-11-24 19:05:47.636] [DEBUG] Queue 2: Starting service for Job 35 (TypeA), time=1613ms
+[2025-11-24 19:05:47.637] [DEBUG] Queue 0: Starting service for Job 48 (TypeA), time=1719ms
+[2025-11-24 19:05:47.654] [DEBUG] Job 55 (TypeA) -> Queue 0
+[2025-11-24 19:05:47.673] [DEBUG] Queue 1: Job 46 (TypeB) completed service #1
+[2025-11-24 19:05:47.673] [INFO] Job 46 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:47.676] [DEBUG] Queue 2: Job 35 (TypeA) completed service #2
+[2025-11-24 19:05:47.676] [DEBUG] Job 35 (TypeA) completed after 2 services
+[2025-11-24 19:05:47.678] [DEBUG] Queue 0: Job 48 (TypeA) completed service #1
+[2025-11-24 19:05:47.678] [DEBUG] Job 48 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.678] [DEBUG] Queue 0: Starting service for Job 49 (TypeA), time=1721ms
+[2025-11-24 19:05:47.681] [DEBUG] Job 56 (TypeA) -> Queue 1
+[2025-11-24 19:05:47.702] [DEBUG] Queue 2: Starting service for Job 38 (TypeB), time=3421ms
+[2025-11-24 19:05:47.719] [DEBUG] Queue 0: Job 49 (TypeA) completed service #1
+[2025-11-24 19:05:47.719] [DEBUG] Job 49 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.720] [DEBUG] Queue 0: Starting service for Job 50 (TypeC), time=3064ms
+[2025-11-24 19:05:47.727] [DEBUG] Job 57 (TypeB) -> Queue 0
+[2025-11-24 19:05:47.754] [DEBUG] Queue 2: Job 38 (TypeB) completed service #2
+[2025-11-24 19:05:47.754] [DEBUG] Job 38 (TypeB) completed after 2 services
+[2025-11-24 19:05:47.757] [DEBUG] Queue 0: Job 50 (TypeC) completed service #1
+[2025-11-24 19:05:47.757] [DEBUG] Job 50 (TypeC) completed after 1 services
+[2025-11-24 19:05:47.760] [DEBUG] Job 58 (TypeB) -> Queue 1
+[2025-11-24 19:05:47.768] [DEBUG] Queue 1: Starting service for Job 52 (TypeA), time=7088ms
+[2025-11-24 19:05:47.786] [ERROR] Job 59 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.817] [DEBUG] Queue 0: Starting service for Job 53 (TypeA), time=2202ms
+[2025-11-24 19:05:47.822] [ERROR] Job 60 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.852] [DEBUG] Job 61 (TypeC) -> Queue 0
+[2025-11-24 19:05:47.863] [DEBUG] Queue 1: Job 52 (TypeA) completed service #1
+[2025-11-24 19:05:47.863] [ERROR] Job 52 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:47.863] [DEBUG] Queue 1: Starting service for Job 54 (TypeA), time=2070ms
+[2025-11-24 19:05:47.872] [DEBUG] Queue 0: Job 53 (TypeA) completed service #1
+[2025-11-24 19:05:47.872] [DEBUG] Job 53 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.873] [DEBUG] Queue 0: Starting service for Job 55 (TypeA), time=1783ms
+[2025-11-24 19:05:47.885] [DEBUG] Queue 2: Starting service for Job 46 (TypeB), time=1704ms
+[2025-11-24 19:05:47.904] [DEBUG] Queue 1: Job 54 (TypeA) completed service #1
+[2025-11-24 19:05:47.904] [DEBUG] Job 54 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.905] [DEBUG] Queue 1: Starting service for Job 56 (TypeA), time=619ms
+[2025-11-24 19:05:47.909] [DEBUG] Job 62 (TypeB) -> Queue 0
+[2025-11-24 19:05:47.909] [DEBUG] Queue 0: Job 55 (TypeA) completed service #1
+[2025-11-24 19:05:47.909] [ERROR] Job 55 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:05:47.917] [DEBUG] Queue 2: Job 46 (TypeB) completed service #2
+[2025-11-24 19:05:47.956] [DEBUG] Job 46 (TypeB) completed after 2 services
+[2025-11-24 19:05:47.957] [DEBUG] Queue 0: Starting service for Job 57 (TypeB), time=1500ms
+[2025-11-24 19:05:47.985] [DEBUG] Queue 1: Job 56 (TypeA) completed service #1
+[2025-11-24 19:05:47.985] [DEBUG] Job 56 (TypeA) completed after 1 services
+[2025-11-24 19:05:47.985] [DEBUG] Queue 1: Starting service for Job 58 (TypeB), time=3547ms
+[2025-11-24 19:05:47.987] [ERROR] Job 63 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:47.991] [DEBUG] Queue 0: Job 57 (TypeB) completed service #1
+[2025-11-24 19:05:47.991] [ERROR] Job 57 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:48.022] [ERROR] Job 64 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.053] [DEBUG] Queue 1: Job 58 (TypeB) completed service #1
+[2025-11-24 19:05:48.053] [INFO] Job 58 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:48.057] [DEBUG] Job 65 (TypeA) -> Queue 1
+[2025-11-24 19:05:48.070] [DEBUG] Queue 0: Starting service for Job 61 (TypeC), time=3041ms
+[2025-11-24 19:05:48.086] [DEBUG] Job 66 (TypeB) -> Queue 1
+[2025-11-24 19:05:48.117] [DEBUG] Queue 0: Job 61 (TypeC) completed service #1
+[2025-11-24 19:05:48.117] [DEBUG] Job 61 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.121] [DEBUG] Queue 0: Starting service for Job 62 (TypeB), time=1500ms
+[2025-11-24 19:05:48.125] [DEBUG] Job 67 (TypeA) -> Queue 1
+[2025-11-24 19:05:48.148] [DEBUG] Queue 0: Job 62 (TypeB) completed service #1
+[2025-11-24 19:05:48.148] [ERROR] Job 62 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:48.156] [DEBUG] Job 68 (TypeB) -> Queue 1
+[2025-11-24 19:05:48.180] [DEBUG] Job 69 (TypeC) -> Queue 0
+[2025-11-24 19:05:48.212] [DEBUG] Job 70 (TypeA) -> Queue 1
+[2025-11-24 19:05:48.243] [DEBUG] Job 71 (TypeA) -> Queue 0
+[2025-11-24 19:05:48.269] [DEBUG] Queue 2: Starting service for Job 58 (TypeB), time=1748ms
+[2025-11-24 19:05:48.269] [DEBUG] Queue 1: Starting service for Job 65 (TypeA), time=7830ms
+[2025-11-24 19:05:48.273] [ERROR] Job 72 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.289] [DEBUG] Queue 2: Job 58 (TypeB) completed service #2
+[2025-11-24 19:05:48.289] [DEBUG] Job 58 (TypeB) completed after 2 services
+[2025-11-24 19:05:48.305] [DEBUG] Job 73 (TypeA) -> Queue 1
+[2025-11-24 19:05:48.353] [DEBUG] Job 74 (TypeC) -> Queue 0
+[2025-11-24 19:05:48.384] [DEBUG] Queue 1: Job 65 (TypeA) completed service #1
+[2025-11-24 19:05:48.384] [DEBUG] Job 65 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.385] [DEBUG] Queue 1: Starting service for Job 66 (TypeB), time=2445ms
+[2025-11-24 19:05:48.389] [DEBUG] Job 75 (TypeA) -> Queue 1
+[2025-11-24 19:05:48.416] [DEBUG] Queue 0: Starting service for Job 69 (TypeC), time=3184ms
+[2025-11-24 19:05:48.421] [DEBUG] Job 76 (TypeC) -> Queue 1
+[2025-11-24 19:05:48.432] [DEBUG] Queue 1: Job 66 (TypeB) completed service #1
+[2025-11-24 19:05:48.432] [DEBUG] Job 66 (TypeB) completed after 1 services
+[2025-11-24 19:05:48.432] [DEBUG] Queue 1: Starting service for Job 67 (TypeA), time=987ms
+[2025-11-24 19:05:48.449] [DEBUG] Job 77 (TypeA) -> Queue 0
+[2025-11-24 19:05:48.464] [DEBUG] Queue 0: Job 69 (TypeC) completed service #1
+[2025-11-24 19:05:48.464] [DEBUG] Job 69 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.464] [DEBUG] Queue 0: Starting service for Job 71 (TypeA), time=2177ms
+[2025-11-24 19:05:48.468] [DEBUG] Queue 1: Job 67 (TypeA) completed service #1
+[2025-11-24 19:05:48.468] [INFO] Job 67 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:05:48.468] [DEBUG] Queue 1: Starting service for Job 68 (TypeB), time=2868ms
+[2025-11-24 19:05:48.474] [DEBUG] Job 78 (TypeA) -> Queue 0
+[2025-11-24 19:05:48.504] [DEBUG] Queue 0: Job 71 (TypeA) completed service #1
+[2025-11-24 19:05:48.504] [DEBUG] Job 71 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.507] [DEBUG] Queue 1: Job 68 (TypeB) completed service #1
+[2025-11-24 19:05:48.507] [DEBUG] Job 68 (TypeB) completed after 1 services
+[2025-11-24 19:05:48.507] [DEBUG] Queue 1: Starting service for Job 70 (TypeA), time=4819ms
+[2025-11-24 19:05:48.509] [ERROR] Job 79 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.536] [ERROR] Job 80 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.567] [DEBUG] Queue 0: Starting service for Job 74 (TypeC), time=1855ms
+[2025-11-24 19:05:48.570] [DEBUG] Job 81 (TypeA) -> Queue 0
+[2025-11-24 19:05:48.591] [DEBUG] Queue 1: Job 70 (TypeA) completed service #1
+[2025-11-24 19:05:48.591] [DEBUG] Job 70 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.591] [DEBUG] Queue 1: Starting service for Job 73 (TypeA), time=2255ms
+[2025-11-24 19:05:48.609] [DEBUG] Queue 0: Job 74 (TypeC) completed service #1
+[2025-11-24 19:05:48.610] [DEBUG] Job 74 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.614] [DEBUG] Job 82 (TypeB) -> Queue 1
+[2025-11-24 19:05:48.636] [DEBUG] Queue 1: Job 73 (TypeA) completed service #1
+[2025-11-24 19:05:48.636] [DEBUG] Job 73 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.636] [DEBUG] Queue 1: Starting service for Job 75 (TypeA), time=1901ms
+[2025-11-24 19:05:48.651] [DEBUG] Queue 0: Starting service for Job 77 (TypeA), time=2425ms
+[2025-11-24 19:05:48.655] [ERROR] Job 83 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.661] [DEBUG] Queue 1: Job 75 (TypeA) completed service #1
+[2025-11-24 19:05:48.661] [DEBUG] Job 75 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.661] [DEBUG] Queue 1: Starting service for Job 76 (TypeC), time=2347ms
+[2025-11-24 19:05:48.683] [DEBUG] Queue 2: Starting service for Job 67 (TypeA), time=1260ms
+[2025-11-24 19:05:48.701] [DEBUG] Queue 0: Job 77 (TypeA) completed service #1
+[2025-11-24 19:05:48.701] [DEBUG] Job 77 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.701] [DEBUG] Queue 0: Starting service for Job 78 (TypeA), time=2269ms
+[2025-11-24 19:05:48.704] [DEBUG] Job 84 (TypeC) -> Queue 1
+[2025-11-24 19:05:48.718] [DEBUG] Queue 1: Job 76 (TypeC) completed service #1
+[2025-11-24 19:05:48.718] [DEBUG] Job 76 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.721] [DEBUG] Queue 2: Job 67 (TypeA) completed service #2
+[2025-11-24 19:05:48.721] [DEBUG] Job 67 (TypeA) completed after 2 services
+[2025-11-24 19:05:48.724] [DEBUG] Job 85 (TypeC) -> Queue 0
+[2025-11-24 19:05:48.749] [DEBUG] Queue 0: Job 78 (TypeA) completed service #1
+[2025-11-24 19:05:48.749] [ERROR] Job 78 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:48.763] [ERROR] Job 86 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.782] [DEBUG] Queue 0: Starting service for Job 81 (TypeA), time=2107ms
+[2025-11-24 19:05:48.788] [ERROR] Job 87 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.805] [DEBUG] Queue 0: Job 81 (TypeA) completed service #1
+[2025-11-24 19:05:48.805] [DEBUG] Job 81 (TypeA) completed after 1 services
+[2025-11-24 19:05:48.815] [DEBUG] Queue 1: Starting service for Job 82 (TypeB), time=602ms
+[2025-11-24 19:05:48.820] [DEBUG] Job 88 (TypeA) -> Queue 0
+[2025-11-24 19:05:48.851] [DEBUG] Queue 1: Job 82 (TypeB) completed service #1
+[2025-11-24 19:05:48.851] [DEBUG] Job 82 (TypeB) completed after 1 services
+[2025-11-24 19:05:48.869] [DEBUG] Job 89 (TypeC) -> Queue 0
+[2025-11-24 19:05:48.900] [DEBUG] Queue 1: Starting service for Job 84 (TypeC), time=3826ms
+[2025-11-24 19:05:48.903] [ERROR] Job 90 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:48.916] [DEBUG] Queue 0: Starting service for Job 85 (TypeC), time=2711ms
+[2025-11-24 19:05:48.934] [DEBUG] Job 91 (TypeB) -> Queue 1
+[2025-11-24 19:05:48.968] [DEBUG] Queue 1: Job 84 (TypeC) completed service #1
+[2025-11-24 19:05:48.968] [DEBUG] Job 84 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.972] [DEBUG] Queue 0: Job 85 (TypeC) completed service #1
+[2025-11-24 19:05:48.972] [DEBUG] Job 85 (TypeC) completed after 1 services
+[2025-11-24 19:05:48.975] [ERROR] Job 92 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:49.013] [ERROR] Job 93 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:49.035] [ERROR] Job 94 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:49.049] [DEBUG] Queue 0: Starting service for Job 88 (TypeA), time=1788ms
+[2025-11-24 19:05:49.070] [DEBUG] Job 95 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.070] [DEBUG] Queue 0: Job 88 (TypeA) completed service #1
+[2025-11-24 19:05:49.070] [DEBUG] Job 88 (TypeA) completed after 1 services
+[2025-11-24 19:05:49.107] [DEBUG] Queue 0: Starting service for Job 89 (TypeC), time=2314ms
+[2025-11-24 19:05:49.116] [DEBUG] Job 96 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.151] [DEBUG] Queue 1: Starting service for Job 91 (TypeB), time=1756ms
+[2025-11-24 19:05:49.155] [DEBUG] Queue 0: Job 89 (TypeC) completed service #1
+[2025-11-24 19:05:49.155] [DEBUG] Job 89 (TypeC) completed after 1 services
+[2025-11-24 19:05:49.160] [DEBUG] Job 97 (TypeA) -> Queue 1
+[2025-11-24 19:05:49.187] [DEBUG] Queue 1: Job 91 (TypeB) completed service #1
+[2025-11-24 19:05:49.187] [DEBUG] Job 91 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.196] [DEBUG] Job 98 (TypeC) -> Queue 0
+[2025-11-24 19:05:49.233] [DEBUG] Job 99 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.264] [DEBUG] Job 100 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.281] [DEBUG] Queue 0: Starting service for Job 95 (TypeA), time=2030ms
+[2025-11-24 19:05:49.287] [DEBUG] Job 101 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.338] [DEBUG] Queue 0: Job 95 (TypeA) completed service #1
+[2025-11-24 19:05:49.338] [DEBUG] Job 95 (TypeA) completed after 1 services
+[2025-11-24 19:05:49.348] [DEBUG] Queue 1: Starting service for Job 96 (TypeB), time=812ms
+[2025-11-24 19:05:49.372] [DEBUG] Job 102 (TypeC) -> Queue 0
+[2025-11-24 19:05:49.384] [DEBUG] Queue 1: Job 96 (TypeB) completed service #1
+[2025-11-24 19:05:49.384] [DEBUG] Job 96 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.385] [DEBUG] Queue 1: Starting service for Job 97 (TypeA), time=13280ms
+[2025-11-24 19:05:49.403] [DEBUG] Queue 0: Starting service for Job 98 (TypeC), time=1896ms
+[2025-11-24 19:05:49.409] [DEBUG] Job 103 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.431] [DEBUG] Queue 0: Job 98 (TypeC) completed service #1
+[2025-11-24 19:05:49.431] [DEBUG] Job 98 (TypeC) completed after 1 services
+[2025-11-24 19:05:49.440] [DEBUG] Job 104 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.464] [DEBUG] Queue 0: Starting service for Job 100 (TypeA), time=2006ms
+[2025-11-24 19:05:49.482] [ERROR] Job 105 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:49.489] [DEBUG] Queue 0: Job 100 (TypeA) completed service #1
+[2025-11-24 19:05:49.489] [DEBUG] Job 100 (TypeA) completed after 1 services
+[2025-11-24 19:05:49.515] [DEBUG] Job 106 (TypeC) -> Queue 0
+[2025-11-24 19:05:49.531] [DEBUG] Queue 0: Starting service for Job 101 (TypeA), time=1467ms
+[2025-11-24 19:05:49.536] [DEBUG] Job 107 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.559] [DEBUG] Queue 0: Job 101 (TypeA) completed service #1
+[2025-11-24 19:05:49.559] [ERROR] Job 101 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:49.571] [DEBUG] Job 108 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.580] [DEBUG] Queue 0: Starting service for Job 102 (TypeC), time=3492ms
+[2025-11-24 19:05:49.584] [DEBUG] Queue 1: Job 97 (TypeA) completed service #1
+[2025-11-24 19:05:49.584] [ERROR] Job 97 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:49.584] [DEBUG] Queue 1: Starting service for Job 99 (TypeB), time=905ms
+[2025-11-24 19:05:49.601] [DEBUG] Job 109 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.617] [DEBUG] Queue 1: Job 99 (TypeB) completed service #1
+[2025-11-24 19:05:49.617] [DEBUG] Job 99 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.633] [DEBUG] Queue 0: Job 102 (TypeC) completed service #1
+[2025-11-24 19:05:49.633] [DEBUG] Job 102 (TypeC) completed after 1 services
+[2025-11-24 19:05:49.633] [DEBUG] Queue 0: Starting service for Job 103 (TypeA), time=2437ms
+[2025-11-24 19:05:49.637] [DEBUG] Job 110 (TypeB) -> Queue 0
+[2025-11-24 19:05:49.666] [DEBUG] Job 111 (TypeA) -> Queue 1
+[2025-11-24 19:05:49.681] [DEBUG] Queue 0: Job 103 (TypeA) completed service #1
+[2025-11-24 19:05:49.681] [ERROR] Job 103 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:49.682] [DEBUG] Queue 0: Starting service for Job 104 (TypeA), time=2592ms
+[2025-11-24 19:05:49.700] [DEBUG] Job 112 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.731] [DEBUG] Queue 0: Job 104 (TypeA) completed service #1
+[2025-11-24 19:05:49.732] [DEBUG] Job 104 (TypeA) completed after 1 services
+[2025-11-24 19:05:49.732] [DEBUG] Queue 0: Starting service for Job 106 (TypeC), time=2413ms
+[2025-11-24 19:05:49.736] [DEBUG] Job 113 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.758] [DEBUG] Job 114 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.781] [DEBUG] Queue 1: Starting service for Job 108 (TypeB), time=3023ms
+[2025-11-24 19:05:49.784] [DEBUG] Queue 0: Job 106 (TypeC) completed service #1
+[2025-11-24 19:05:49.784] [DEBUG] Job 106 (TypeC) completed after 1 services
+[2025-11-24 19:05:49.785] [DEBUG] Queue 0: Starting service for Job 107 (TypeA), time=2088ms
+[2025-11-24 19:05:49.789] [DEBUG] Job 115 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.817] [DEBUG] Queue 1: Job 108 (TypeB) completed service #1
+[2025-11-24 19:05:49.817] [DEBUG] Job 108 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.817] [DEBUG] Queue 1: Starting service for Job 109 (TypeB), time=3782ms
+[2025-11-24 19:05:49.820] [DEBUG] Queue 0: Job 107 (TypeA) completed service #1
+[2025-11-24 19:05:49.820] [ERROR] Job 107 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:49.824] [DEBUG] Job 116 (TypeA) -> Queue 1
+[2025-11-24 19:05:49.846] [DEBUG] Queue 0: Starting service for Job 110 (TypeB), time=1500ms
+[2025-11-24 19:05:49.852] [DEBUG] Job 117 (TypeA) -> Queue 0
+[2025-11-24 19:05:49.864] [DEBUG] Queue 0: Job 110 (TypeB) completed service #1
+[2025-11-24 19:05:49.864] [ERROR] Job 110 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:49.883] [DEBUG] Queue 1: Job 109 (TypeB) completed service #1
+[2025-11-24 19:05:49.883] [DEBUG] Job 109 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.883] [DEBUG] Queue 1: Starting service for Job 111 (TypeA), time=2957ms
+[2025-11-24 19:05:49.887] [DEBUG] Job 118 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.919] [DEBUG] Job 119 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.932] [DEBUG] Queue 1: Job 111 (TypeA) completed service #1
+[2025-11-24 19:05:49.932] [DEBUG] Job 111 (TypeA) completed after 1 services
+[2025-11-24 19:05:49.932] [DEBUG] Queue 1: Starting service for Job 112 (TypeB), time=1895ms
+[2025-11-24 19:05:49.953] [DEBUG] Job 120 (TypeB) -> Queue 1
+[2025-11-24 19:05:49.963] [DEBUG] Queue 0: Starting service for Job 114 (TypeA), time=2564ms
+[2025-11-24 19:05:49.971] [DEBUG] Queue 1: Job 112 (TypeB) completed service #1
+[2025-11-24 19:05:49.971] [DEBUG] Job 112 (TypeB) completed after 1 services
+[2025-11-24 19:05:49.971] [DEBUG] Queue 1: Starting service for Job 113 (TypeB), time=2980ms
+[2025-11-24 19:05:49.973] [ERROR] Job 121 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.013] [DEBUG] Queue 0: Job 114 (TypeA) completed service #1
+[2025-11-24 19:05:50.013] [ERROR] Job 114 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:50.014] [DEBUG] Queue 0: Starting service for Job 115 (TypeA), time=2085ms
+[2025-11-24 19:05:50.018] [DEBUG] Queue 1: Job 113 (TypeB) completed service #1
+[2025-11-24 19:05:50.018] [DEBUG] Job 113 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.021] [ERROR] Job 122 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.029] [DEBUG] Queue 1: Starting service for Job 116 (TypeA), time=121ms
+[2025-11-24 19:05:50.046] [DEBUG] Queue 0: Job 115 (TypeA) completed service #1
+[2025-11-24 19:05:50.046] [ERROR] Job 115 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:50.051] [DEBUG] Job 123 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.053] [DEBUG] Queue 1: Job 116 (TypeA) completed service #1
+[2025-11-24 19:05:50.053] [DEBUG] Job 116 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.063] [DEBUG] Queue 0: Starting service for Job 117 (TypeA), time=1729ms
+[2025-11-24 19:05:50.081] [ERROR] Job 124 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.088] [DEBUG] Queue 0: Job 117 (TypeA) completed service #1
+[2025-11-24 19:05:50.088] [DEBUG] Job 117 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.096] [DEBUG] Queue 1: Starting service for Job 118 (TypeB), time=3091ms
+[2025-11-24 19:05:50.114] [ERROR] Job 125 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.129] [DEBUG] Queue 1: Job 118 (TypeB) completed service #1
+[2025-11-24 19:05:50.129] [DEBUG] Job 118 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.132] [DEBUG] Queue 1: Starting service for Job 119 (TypeB), time=3458ms
+[2025-11-24 19:05:50.149] [DEBUG] Job 126 (TypeA) -> Queue 1
+[2025-11-24 19:05:50.175] [ERROR] Job 127 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.197] [DEBUG] Queue 1: Job 119 (TypeB) completed service #1
+[2025-11-24 19:05:50.197] [DEBUG] Job 119 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.197] [DEBUG] Queue 1: Starting service for Job 120 (TypeB), time=2029ms
+[2025-11-24 19:05:50.208] [DEBUG] Job 128 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.232] [DEBUG] Queue 1: Job 120 (TypeB) completed service #1
+[2025-11-24 19:05:50.232] [DEBUG] Job 120 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.248] [DEBUG] Job 129 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.263] [DEBUG] Queue 0: Starting service for Job 123 (TypeA), time=2511ms
+[2025-11-24 19:05:50.282] [DEBUG] Job 130 (TypeB) -> Queue 1
+[2025-11-24 19:05:50.302] [DEBUG] Queue 0: Job 123 (TypeA) completed service #1
+[2025-11-24 19:05:50.302] [DEBUG] Job 123 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.306] [ERROR] Job 131 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.333] [DEBUG] Job 132 (TypeA) -> Queue 1
+[2025-11-24 19:05:50.362] [DEBUG] Queue 1: Starting service for Job 126 (TypeA), time=1640ms
+[2025-11-24 19:05:50.369] [DEBUG] Job 133 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.380] [DEBUG] Queue 1: Job 126 (TypeA) completed service #1
+[2025-11-24 19:05:50.380] [DEBUG] Job 126 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.396] [ERROR] Job 134 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.413] [DEBUG] Queue 0: Starting service for Job 128 (TypeA), time=2597ms
+[2025-11-24 19:05:50.431] [DEBUG] Job 135 (TypeB) -> Queue 0
+[2025-11-24 19:05:50.464] [DEBUG] Queue 0: Job 128 (TypeA) completed service #1
+[2025-11-24 19:05:50.464] [DEBUG] Job 128 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.465] [DEBUG] Queue 0: Starting service for Job 129 (TypeA), time=1408ms
+[2025-11-24 19:05:50.521] [DEBUG] Queue 1: Starting service for Job 130 (TypeB), time=3069ms
+[2025-11-24 19:05:50.527] [ERROR] Job 136 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.547] [DEBUG] Queue 0: Job 129 (TypeA) completed service #1
+[2025-11-24 19:05:50.547] [ERROR] Job 129 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:05:50.552] [DEBUG] Job 137 (TypeB) -> Queue 1
+[2025-11-24 19:05:50.567] [DEBUG] Queue 1: Job 130 (TypeB) completed service #1
+[2025-11-24 19:05:50.567] [DEBUG] Job 130 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.567] [DEBUG] Queue 1: Starting service for Job 132 (TypeA), time=1039ms
+[2025-11-24 19:05:50.579] [DEBUG] Queue 0: Starting service for Job 133 (TypeA), time=1979ms
+[2025-11-24 19:05:50.583] [DEBUG] Job 138 (TypeB) -> Queue 1
+[2025-11-24 19:05:50.599] [DEBUG] Queue 1: Job 132 (TypeA) completed service #1
+[2025-11-24 19:05:50.599] [ERROR] Job 132 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:50.605] [DEBUG] Queue 0: Job 133 (TypeA) completed service #1
+[2025-11-24 19:05:50.605] [DEBUG] Job 133 (TypeA) completed after 1 services
+[2025-11-24 19:05:50.629] [ERROR] Job 139 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.645] [DEBUG] Queue 0: Starting service for Job 135 (TypeB), time=1500ms
+[2025-11-24 19:05:50.663] [DEBUG] Job 140 (TypeC) -> Queue 1
+[2025-11-24 19:05:50.704] [DEBUG] Queue 0: Job 135 (TypeB) completed service #1
+[2025-11-24 19:05:50.704] [ERROR] Job 135 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:50.727] [DEBUG] Job 141 (TypeA) -> Queue 1
+[2025-11-24 19:05:50.756] [ERROR] Job 142 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:50.778] [DEBUG] Queue 1: Starting service for Job 137 (TypeB), time=2987ms
+[2025-11-24 19:05:50.788] [DEBUG] Job 143 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.819] [DEBUG] Queue 1: Job 137 (TypeB) completed service #1
+[2025-11-24 19:05:50.819] [DEBUG] Job 137 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.820] [DEBUG] Queue 1: Starting service for Job 138 (TypeB), time=1851ms
+[2025-11-24 19:05:50.823] [DEBUG] Job 144 (TypeB) -> Queue 0
+[2025-11-24 19:05:50.850] [DEBUG] Queue 1: Job 138 (TypeB) completed service #1
+[2025-11-24 19:05:50.850] [DEBUG] Job 138 (TypeB) completed after 1 services
+[2025-11-24 19:05:50.854] [DEBUG] Job 145 (TypeA) -> Queue 1
+[2025-11-24 19:05:50.880] [DEBUG] Job 146 (TypeA) -> Queue 0
+[2025-11-24 19:05:50.895] [DEBUG] Queue 1: Starting service for Job 140 (TypeC), time=3486ms
+[2025-11-24 19:05:50.912] [DEBUG] Job 147 (TypeB) -> Queue 1
+[2025-11-24 19:05:50.946] [DEBUG] Job 148 (TypeB) -> Queue 1
+[2025-11-24 19:05:50.961] [DEBUG] Queue 1: Job 140 (TypeC) completed service #1
+[2025-11-24 19:05:50.961] [DEBUG] Job 140 (TypeC) completed after 1 services
+[2025-11-24 19:05:50.961] [DEBUG] Queue 1: Starting service for Job 141 (TypeA), time=5764ms
+[2025-11-24 19:05:50.977] [DEBUG] Job 149 (TypeA) -> Queue 1
+[2025-11-24 19:05:50.994] [DEBUG] Queue 0: Starting service for Job 143 (TypeA), time=1809ms
+[2025-11-24 19:05:51.009] [DEBUG] Job 150 (TypeC) -> Queue 0
+[2025-11-24 19:05:51.020] [DEBUG] Queue 0: Job 143 (TypeA) completed service #1
+[2025-11-24 19:05:51.021] [DEBUG] Job 143 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.028] [DEBUG] Queue 0: Starting service for Job 144 (TypeB), time=1500ms
+[2025-11-24 19:05:51.039] [DEBUG] Job 151 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.053] [DEBUG] Queue 1: Job 141 (TypeA) completed service #1
+[2025-11-24 19:05:51.053] [DEBUG] Job 141 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.056] [DEBUG] Queue 0: Job 144 (TypeB) completed service #1
+[2025-11-24 19:05:51.056] [ERROR] Job 144 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:51.061] [DEBUG] Queue 1: Starting service for Job 145 (TypeA), time=914ms
+[2025-11-24 19:05:51.070] [DEBUG] Job 152 (TypeA) -> Queue 1
+[2025-11-24 19:05:51.084] [DEBUG] Queue 1: Job 145 (TypeA) completed service #1
+[2025-11-24 19:05:51.084] [DEBUG] Job 145 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.093] [DEBUG] Queue 0: Starting service for Job 146 (TypeA), time=1819ms
+[2025-11-24 19:05:51.117] [DEBUG] Job 153 (TypeA) -> Queue 0
+[2025-11-24 19:05:51.120] [DEBUG] Queue 0: Job 146 (TypeA) completed service #1
+[2025-11-24 19:05:51.120] [DEBUG] Job 146 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.126] [DEBUG] Queue 1: Starting service for Job 147 (TypeB), time=3691ms
+[2025-11-24 19:05:51.146] [DEBUG] Job 154 (TypeA) -> Queue 1
+[2025-11-24 19:05:51.177] [DEBUG] Queue 1: Job 147 (TypeB) completed service #1
+[2025-11-24 19:05:51.177] [DEBUG] Job 147 (TypeB) completed after 1 services
+[2025-11-24 19:05:51.178] [DEBUG] Queue 1: Starting service for Job 148 (TypeB), time=2839ms
+[2025-11-24 19:05:51.182] [DEBUG] Job 155 (TypeC) -> Queue 0
+[2025-11-24 19:05:51.209] [DEBUG] Job 156 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.211] [DEBUG] Queue 0: Starting service for Job 150 (TypeC), time=1922ms
+[2025-11-24 19:05:51.229] [DEBUG] Queue 1: Job 148 (TypeB) completed service #1
+[2025-11-24 19:05:51.229] [INFO] Job 148 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:51.229] [DEBUG] Queue 1: Starting service for Job 149 (TypeA), time=1879ms
+[2025-11-24 19:05:51.240] [DEBUG] Job 157 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.240] [DEBUG] Queue 0: Job 150 (TypeC) completed service #1
+[2025-11-24 19:05:51.240] [DEBUG] Job 150 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.271] [DEBUG] Queue 1: Job 149 (TypeA) completed service #1
+[2025-11-24 19:05:51.271] [INFO] Job 149 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:05:51.272] [DEBUG] Queue 1: Starting service for Job 151 (TypeB), time=4043ms
+[2025-11-24 19:05:51.303] [DEBUG] Job 158 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.326] [DEBUG] Queue 0: Starting service for Job 153 (TypeA), time=2226ms
+[2025-11-24 19:05:51.334] [DEBUG] Queue 1: Job 151 (TypeB) completed service #1
+[2025-11-24 19:05:51.334] [INFO] Job 151 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:05:51.334] [DEBUG] Queue 1: Starting service for Job 152 (TypeA), time=521ms
+[2025-11-24 19:05:51.339] [DEBUG] Job 159 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.363] [DEBUG] Queue 0: Job 153 (TypeA) completed service #1
+[2025-11-24 19:05:51.363] [DEBUG] Job 153 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.366] [DEBUG] Queue 1: Job 152 (TypeA) completed service #1
+[2025-11-24 19:05:51.366] [DEBUG] Job 152 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.366] [DEBUG] Queue 1: Starting service for Job 154 (TypeA), time=523ms
+[2025-11-24 19:05:51.369] [ERROR] Job 160 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:51.392] [DEBUG] Queue 0: Starting service for Job 155 (TypeC), time=1763ms
+[2025-11-24 19:05:51.395] [DEBUG] Queue 1: Job 154 (TypeA) completed service #1
+[2025-11-24 19:05:51.396] [ERROR] Job 154 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:51.400] [DEBUG] Job 161 (TypeA) -> Queue 1
+[2025-11-24 19:05:51.410] [DEBUG] Queue 0: Job 155 (TypeC) completed service #1
+[2025-11-24 19:05:51.410] [DEBUG] Job 155 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.425] [DEBUG] Queue 1: Starting service for Job 156 (TypeC), time=3306ms
+[2025-11-24 19:05:51.429] [DEBUG] Job 162 (TypeA) -> Queue 1
+[2025-11-24 19:05:51.442] [DEBUG] Queue 2: Starting service for Job 148 (TypeB), time=351ms
+[2025-11-24 19:05:51.461] [DEBUG] Job 163 (TypeC) -> Queue 0
+[2025-11-24 19:05:51.479] [DEBUG] Queue 2: Job 148 (TypeB) completed service #2
+[2025-11-24 19:05:51.479] [DEBUG] Job 148 (TypeB) completed after 2 services
+[2025-11-24 19:05:51.479] [DEBUG] Queue 2: Starting service for Job 149 (TypeA), time=1407ms
+[2025-11-24 19:05:51.493] [DEBUG] Queue 1: Job 156 (TypeC) completed service #1
+[2025-11-24 19:05:51.494] [DEBUG] Job 156 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.494] [DEBUG] Queue 1: Starting service for Job 157 (TypeC), time=2625ms
+[2025-11-24 19:05:51.498] [DEBUG] Job 164 (TypeA) -> Queue 0
+[2025-11-24 19:05:51.507] [DEBUG] Queue 2: Job 149 (TypeA) completed service #2
+[2025-11-24 19:05:51.507] [DEBUG] Job 149 (TypeA) completed after 2 services
+[2025-11-24 19:05:51.527] [ERROR] Job 165 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:51.535] [DEBUG] Queue 1: Job 157 (TypeC) completed service #1
+[2025-11-24 19:05:51.535] [DEBUG] Job 157 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.535] [DEBUG] Queue 1: Starting service for Job 158 (TypeB), time=1676ms
+[2025-11-24 19:05:51.542] [DEBUG] Queue 2: Starting service for Job 151 (TypeB), time=1126ms
+[2025-11-24 19:05:51.555] [DEBUG] Job 166 (TypeC) -> Queue 0
+[2025-11-24 19:05:51.569] [DEBUG] Queue 1: Job 158 (TypeB) completed service #1
+[2025-11-24 19:05:51.569] [DEBUG] Job 158 (TypeB) completed after 1 services
+[2025-11-24 19:05:51.570] [DEBUG] Queue 1: Starting service for Job 159 (TypeC), time=3533ms
+[2025-11-24 19:05:51.582] [DEBUG] Queue 2: Job 151 (TypeB) completed service #2
+[2025-11-24 19:05:51.582] [DEBUG] Job 151 (TypeB) completed after 2 services
+[2025-11-24 19:05:51.586] [DEBUG] Job 167 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.617] [DEBUG] Job 168 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.629] [DEBUG] Queue 1: Job 159 (TypeC) completed service #1
+[2025-11-24 19:05:51.629] [DEBUG] Job 159 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.629] [DEBUG] Queue 1: Starting service for Job 161 (TypeA), time=4256ms
+[2025-11-24 19:05:51.647] [DEBUG] Job 169 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.676] [DEBUG] Queue 0: Starting service for Job 163 (TypeC), time=1538ms
+[2025-11-24 19:05:51.696] [DEBUG] Job 170 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.723] [DEBUG] Queue 1: Job 161 (TypeA) completed service #1
+[2025-11-24 19:05:51.723] [ERROR] Job 161 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:05:51.723] [DEBUG] Queue 1: Starting service for Job 162 (TypeA), time=466ms
+[2025-11-24 19:05:51.756] [DEBUG] Queue 0: Job 163 (TypeC) completed service #1
+[2025-11-24 19:05:51.756] [DEBUG] Job 163 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.756] [DEBUG] Queue 0: Starting service for Job 164 (TypeA), time=1982ms
+[2025-11-24 19:05:51.763] [DEBUG] Job 171 (TypeA) -> Queue 1
+[2025-11-24 19:05:51.763] [DEBUG] Queue 1: Job 162 (TypeA) completed service #1
+[2025-11-24 19:05:51.763] [DEBUG] Job 162 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.786] [DEBUG] Queue 0: Job 164 (TypeA) completed service #1
+[2025-11-24 19:05:51.786] [DEBUG] Job 164 (TypeA) completed after 1 services
+[2025-11-24 19:05:51.786] [DEBUG] Queue 0: Starting service for Job 166 (TypeC), time=3026ms
+[2025-11-24 19:05:51.791] [DEBUG] Queue 1: Starting service for Job 167 (TypeC), time=2236ms
+[2025-11-24 19:05:51.810] [DEBUG] Job 172 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.833] [DEBUG] Queue 0: Job 166 (TypeC) completed service #1
+[2025-11-24 19:05:51.833] [DEBUG] Job 166 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.836] [DEBUG] Queue 1: Job 167 (TypeC) completed service #1
+[2025-11-24 19:05:51.836] [DEBUG] Job 167 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.836] [DEBUG] Queue 1: Starting service for Job 168 (TypeB), time=1125ms
+[2025-11-24 19:05:51.839] [ERROR] Job 173 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:51.863] [DEBUG] Queue 1: Job 168 (TypeB) completed service #1
+[2025-11-24 19:05:51.863] [DEBUG] Job 168 (TypeB) completed after 1 services
+[2025-11-24 19:05:51.863] [DEBUG] Queue 1: Starting service for Job 169 (TypeC), time=2168ms
+[2025-11-24 19:05:51.876] [DEBUG] Job 174 (TypeC) -> Queue 1
+[2025-11-24 19:05:51.894] [ERROR] Job 175 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:51.911] [DEBUG] Queue 1: Job 169 (TypeC) completed service #1
+[2025-11-24 19:05:51.911] [DEBUG] Job 169 (TypeC) completed after 1 services
+[2025-11-24 19:05:51.925] [DEBUG] Queue 1: Starting service for Job 170 (TypeB), time=2819ms
+[2025-11-24 19:05:51.930] [DEBUG] Job 176 (TypeA) -> Queue 0
+[2025-11-24 19:05:51.960] [DEBUG] Queue 1: Job 170 (TypeB) completed service #1
+[2025-11-24 19:05:51.960] [DEBUG] Job 170 (TypeB) completed after 1 services
+[2025-11-24 19:05:51.964] [DEBUG] Job 177 (TypeB) -> Queue 1
+[2025-11-24 19:05:51.974] [DEBUG] Queue 1: Starting service for Job 171 (TypeA), time=645ms
+[2025-11-24 19:05:51.996] [DEBUG] Job 178 (TypeC) -> Queue 0
+[2025-11-24 19:05:52.006] [DEBUG] Queue 1: Job 171 (TypeA) completed service #1
+[2025-11-24 19:05:52.006] [DEBUG] Job 171 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.023] [DEBUG] Job 179 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.025] [DEBUG] Queue 1: Starting service for Job 172 (TypeB), time=1680ms
+[2025-11-24 19:05:52.052] [ERROR] Job 180 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:52.062] [DEBUG] Queue 1: Job 172 (TypeB) completed service #1
+[2025-11-24 19:05:52.062] [DEBUG] Job 172 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.085] [DEBUG] Job 181 (TypeB) -> Queue 1
+[2025-11-24 19:05:52.092] [DEBUG] Queue 1: Starting service for Job 174 (TypeC), time=3591ms
+[2025-11-24 19:05:52.115] [DEBUG] Job 182 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.140] [DEBUG] Queue 0: Starting service for Job 176 (TypeA), time=1924ms
+[2025-11-24 19:05:52.144] [DEBUG] Queue 1: Job 174 (TypeC) completed service #1
+[2025-11-24 19:05:52.144] [DEBUG] Job 174 (TypeC) completed after 1 services
+[2025-11-24 19:05:52.148] [DEBUG] Job 183 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.161] [DEBUG] Queue 0: Job 176 (TypeA) completed service #1
+[2025-11-24 19:05:52.161] [DEBUG] Job 176 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.174] [DEBUG] Queue 1: Starting service for Job 177 (TypeB), time=2213ms
+[2025-11-24 19:05:52.179] [DEBUG] Job 184 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.207] [DEBUG] Queue 0: Starting service for Job 178 (TypeC), time=2335ms
+[2025-11-24 19:05:52.212] [DEBUG] Queue 1: Job 177 (TypeB) completed service #1
+[2025-11-24 19:05:52.212] [DEBUG] Job 177 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.216] [DEBUG] Job 185 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.241] [DEBUG] Job 186 (TypeB) -> Queue 1
+[2025-11-24 19:05:52.241] [DEBUG] Queue 1: Starting service for Job 179 (TypeA), time=2745ms
+[2025-11-24 19:05:52.258] [DEBUG] Queue 0: Job 178 (TypeC) completed service #1
+[2025-11-24 19:05:52.258] [DEBUG] Job 178 (TypeC) completed after 1 services
+[2025-11-24 19:05:52.284] [ERROR] Job 187 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:52.289] [DEBUG] Queue 1: Job 179 (TypeA) completed service #1
+[2025-11-24 19:05:52.289] [DEBUG] Job 179 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.292] [DEBUG] Queue 1: Starting service for Job 181 (TypeB), time=1977ms
+[2025-11-24 19:05:52.323] [DEBUG] Queue 0: Starting service for Job 182 (TypeA), time=1803ms
+[2025-11-24 19:05:52.343] [DEBUG] Job 188 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.343] [DEBUG] Queue 1: Job 181 (TypeB) completed service #1
+[2025-11-24 19:05:52.343] [DEBUG] Job 181 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.349] [DEBUG] Queue 0: Job 182 (TypeA) completed service #1
+[2025-11-24 19:05:52.349] [ERROR] Job 182 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:52.356] [DEBUG] Queue 0: Starting service for Job 183 (TypeA), time=2808ms
+[2025-11-24 19:05:52.387] [DEBUG] Job 189 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.396] [DEBUG] Queue 0: Job 183 (TypeA) completed service #1
+[2025-11-24 19:05:52.396] [ERROR] Job 183 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:05:52.396] [DEBUG] Queue 0: Starting service for Job 184 (TypeA), time=1962ms
+[2025-11-24 19:05:52.411] [DEBUG] Job 190 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.423] [DEBUG] Queue 1: Starting service for Job 185 (TypeA), time=2453ms
+[2025-11-24 19:05:52.428] [DEBUG] Queue 0: Job 184 (TypeA) completed service #1
+[2025-11-24 19:05:52.428] [DEBUG] Job 184 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.461] [DEBUG] Job 191 (TypeB) -> Queue 1
+[2025-11-24 19:05:52.465] [DEBUG] Queue 1: Job 185 (TypeA) completed service #1
+[2025-11-24 19:05:52.465] [DEBUG] Job 185 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.465] [DEBUG] Queue 1: Starting service for Job 186 (TypeB), time=3806ms
+[2025-11-24 19:05:52.493] [DEBUG] Job 192 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.524] [DEBUG] Queue 1: Job 186 (TypeB) completed service #1
+[2025-11-24 19:05:52.524] [DEBUG] Job 186 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.530] [DEBUG] Job 193 (TypeC) -> Queue 0
+[2025-11-24 19:05:52.557] [DEBUG] Queue 0: Starting service for Job 188 (TypeA), time=2527ms
+[2025-11-24 19:05:52.565] [DEBUG] Job 194 (TypeB) -> Queue 1
+[2025-11-24 19:05:52.590] [DEBUG] Queue 1: Starting service for Job 189 (TypeA), time=11964ms
+[2025-11-24 19:05:52.596] [DEBUG] Job 195 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.599] [DEBUG] Queue 0: Job 188 (TypeA) completed service #1
+[2025-11-24 19:05:52.599] [DEBUG] Job 188 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.628] [DEBUG] Queue 0: Starting service for Job 190 (TypeA), time=1491ms
+[2025-11-24 19:05:52.674] [DEBUG] Job 196 (TypeC) -> Queue 1
+[2025-11-24 19:05:52.676] [DEBUG] Queue 0: Job 190 (TypeA) completed service #1
+[2025-11-24 19:05:52.676] [DEBUG] Job 190 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.692] [DEBUG] Job 197 (TypeC) -> Queue 1
+[2025-11-24 19:05:52.727] [DEBUG] Queue 0: Starting service for Job 192 (TypeA), time=3374ms
+[2025-11-24 19:05:52.733] [DEBUG] Job 198 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.758] [ERROR] Job 199 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:05:52.776] [DEBUG] Queue 1: Job 189 (TypeA) completed service #1
+[2025-11-24 19:05:52.776] [INFO] Job 189 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:05:52.777] [DEBUG] Queue 1: Starting service for Job 191 (TypeB), time=1858ms
+[2025-11-24 19:05:52.791] [DEBUG] Queue 0: Job 192 (TypeA) completed service #1
+[2025-11-24 19:05:52.791] [DEBUG] Job 192 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.791] [DEBUG] Queue 0: Starting service for Job 193 (TypeC), time=1589ms
+[2025-11-24 19:05:52.796] [DEBUG] Job 200 (TypeA) -> Queue 1
+[2025-11-24 19:05:52.811] [DEBUG] Queue 1: Job 191 (TypeB) completed service #1
+[2025-11-24 19:05:52.811] [DEBUG] Job 191 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.811] [DEBUG] Queue 1: Starting service for Job 194 (TypeB), time=2911ms
+[2025-11-24 19:05:52.824] [DEBUG] Queue 0: Job 193 (TypeC) completed service #1
+[2025-11-24 19:05:52.824] [DEBUG] Job 193 (TypeC) completed after 1 services
+[2025-11-24 19:05:52.828] [DEBUG] Job 201 (TypeB) -> Queue 1
+[2025-11-24 19:05:52.848] [DEBUG] Queue 1: Job 194 (TypeB) completed service #1
+[2025-11-24 19:05:52.848] [DEBUG] Job 194 (TypeB) completed after 1 services
+[2025-11-24 19:05:52.848] [DEBUG] Queue 1: Starting service for Job 195 (TypeA), time=822ms
+[2025-11-24 19:05:52.852] [DEBUG] Job 202 (TypeA) -> Queue 0
+[2025-11-24 19:05:52.880] [INFO] Stop button clicked
+[2025-11-24 19:05:52.880] [INFO] Stopping. Created=222, Completed=119
+[2025-11-24 19:05:52.900] [DEBUG] Queue 1: Starting service for Job 195 (TypeA), time=1477ms
+[2025-11-24 19:05:52.939] [DEBUG] Queue 1: Job 195 (TypeA) completed service #1
+[2025-11-24 19:05:52.939] [DEBUG] Job 195 (TypeA) completed after 1 services
+[2025-11-24 19:05:52.939] [DEBUG] Queue 1: Starting service for Job 196 (TypeC), time=2191ms
+[2025-11-24 19:05:52.973] [DEBUG] Queue 1: Job 196 (TypeC) completed service #1
+[2025-11-24 19:05:52.973] [DEBUG] Job 196 (TypeC) completed after 1 services
+[2025-11-24 19:05:52.973] [DEBUG] Queue 1: Starting service for Job 197 (TypeC), time=3978ms
+[2025-11-24 19:05:52.988] [DEBUG] Queue 2: Starting service for Job 189 (TypeA), time=2462ms
+[2025-11-24 19:05:53.042] [DEBUG] Queue 1: Job 197 (TypeC) completed service #1
+[2025-11-24 19:05:53.042] [DEBUG] Job 197 (TypeC) completed after 1 services
+[2025-11-24 19:05:53.042] [DEBUG] Queue 1: Starting service for Job 198 (TypeA), time=714ms
+[2025-11-24 19:05:53.046] [DEBUG] Queue 2: Job 189 (TypeA) completed service #2
+[2025-11-24 19:05:53.046] [DEBUG] Job 189 (TypeA) completed after 2 services
+[2025-11-24 19:05:53.055] [DEBUG] Queue 0: Starting service for Job 202 (TypeA), time=1325ms
+[2025-11-24 19:05:53.073] [DEBUG] Queue 1: Job 198 (TypeA) completed service #1
+[2025-11-24 19:05:53.073] [DEBUG] Job 198 (TypeA) completed after 1 services
+[2025-11-24 19:05:53.073] [DEBUG] Queue 1: Starting service for Job 200 (TypeA), time=11560ms
+[2025-11-24 19:05:53.089] [DEBUG] Queue 0: Job 202 (TypeA) completed service #1
+[2025-11-24 19:05:53.089] [DEBUG] Job 202 (TypeA) completed after 1 services
+[2025-11-24 19:05:53.241] [DEBUG] Queue 1: Job 200 (TypeA) completed service #1
+[2025-11-24 19:05:53.241] [DEBUG] Job 200 (TypeA) completed after 1 services
+[2025-11-24 19:05:53.241] [DEBUG] Queue 1: Starting service for Job 201 (TypeB), time=3407ms
+[2025-11-24 19:05:53.302] [DEBUG] Queue 1: Job 201 (TypeB) completed service #1
+[2025-11-24 19:05:53.302] [DEBUG] Job 201 (TypeB) completed after 1 services
+[2025-11-24 19:05:54.077] [INFO] Reset button clicked
+[2025-11-24 19:05:54.078] [INFO] Resetting...
+[2025-11-24 19:05:54.078] [INFO] Stopping. Created=222, Completed=132
+[2025-11-24 19:05:54.079] [INFO] Initializing QueueSystem...
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:05:54.131] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:05:54.132] [INFO] Initialized with 3 queues
+[2025-11-24 19:06:20.840] [INFO] Reload config button clicked
+[2025-11-24 19:06:20.842] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 19:06:20.843] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 19:06:20.843] [INFO] Layout enabled with scale 1
+[2025-11-24 19:06:20.843] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:06:20.843] [INFO] Resetting...
+[2025-11-24 19:06:20.843] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 19:06:20.843] [INFO] Initializing QueueSystem...
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:06:20.847] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:06:20.848] [INFO] Initialized with 3 queues
+[2025-11-24 19:06:24.543] [INFO] Start button clicked
+[2025-11-24 19:06:24.543] [INFO] Starting simulation...
+[2025-11-24 19:06:24.714] [DEBUG] Job 1 (TypeA) -> Queue 1
+[2025-11-24 19:06:24.765] [ERROR] Job 2 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:24.786] [DEBUG] Job 3 (TypeA) -> Queue 0
+[2025-11-24 19:06:24.837] [DEBUG] Job 4 (TypeB) -> Queue 0
+[2025-11-24 19:06:24.867] [DEBUG] Job 5 (TypeC) -> Queue 0
+[2025-11-24 19:06:24.883] [DEBUG] Queue 1: Starting service for Job 1 (TypeA), time=10365ms
+[2025-11-24 19:06:24.902] [DEBUG] Job 6 (TypeA) -> Queue 0
+[2025-11-24 19:06:24.935] [DEBUG] Job 7 (TypeA) -> Queue 0
+[2025-11-24 19:06:24.967] [DEBUG] Job 8 (TypeA) -> Queue 0
+[2025-11-24 19:06:24.988] [DEBUG] Job 9 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.017] [DEBUG] Queue 0: Starting service for Job 3 (TypeA), time=2460ms
+[2025-11-24 19:06:25.020] [DEBUG] Job 10 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.045] [DEBUG] Queue 1: Job 1 (TypeA) completed service #1
+[2025-11-24 19:06:25.045] [DEBUG] Job 1 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.053] [DEBUG] Queue 0: Job 3 (TypeA) completed service #1
+[2025-11-24 19:06:25.053] [DEBUG] Job 3 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.053] [DEBUG] Queue 0: Starting service for Job 4 (TypeB), time=1500ms
+[2025-11-24 19:06:25.057] [DEBUG] Job 11 (TypeA) -> Queue 0
+[2025-11-24 19:06:25.119] [DEBUG] Queue 0: Job 4 (TypeB) completed service #1
+[2025-11-24 19:06:25.119] [ERROR] Job 4 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:25.119] [DEBUG] Queue 0: Starting service for Job 5 (TypeC), time=1750ms
+[2025-11-24 19:06:25.133] [DEBUG] Job 12 (TypeA) -> Queue 1
+[2025-11-24 19:06:25.153] [DEBUG] Queue 0: Job 5 (TypeC) completed service #1
+[2025-11-24 19:06:25.153] [DEBUG] Job 5 (TypeC) completed after 1 services
+[2025-11-24 19:06:25.153] [DEBUG] Queue 0: Starting service for Job 6 (TypeA), time=1432ms
+[2025-11-24 19:06:25.166] [ERROR] Job 13 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.185] [DEBUG] Queue 0: Job 6 (TypeA) completed service #1
+[2025-11-24 19:06:25.185] [ERROR] Job 6 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:25.185] [DEBUG] Queue 0: Starting service for Job 7 (TypeA), time=1998ms
+[2025-11-24 19:06:25.199] [DEBUG] Queue 1: Starting service for Job 9 (TypeB), time=2877ms
+[2025-11-24 19:06:25.200] [ERROR] Job 14 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.216] [DEBUG] Queue 0: Job 7 (TypeA) completed service #1
+[2025-11-24 19:06:25.217] [DEBUG] Job 7 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.217] [DEBUG] Queue 0: Starting service for Job 8 (TypeA), time=1904ms
+[2025-11-24 19:06:25.235] [DEBUG] Job 15 (TypeA) -> Queue 1
+[2025-11-24 19:06:25.249] [DEBUG] Queue 1: Job 9 (TypeB) completed service #1
+[2025-11-24 19:06:25.249] [INFO] Job 9 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:25.249] [DEBUG] Queue 1: Starting service for Job 10 (TypeB), time=1726ms
+[2025-11-24 19:06:25.252] [DEBUG] Queue 0: Job 8 (TypeA) completed service #1
+[2025-11-24 19:06:25.252] [ERROR] Job 8 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:25.257] [DEBUG] Job 16 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.265] [DEBUG] Queue 0: Starting service for Job 11 (TypeA), time=2370ms
+[2025-11-24 19:06:25.280] [DEBUG] Queue 1: Job 10 (TypeB) completed service #1
+[2025-11-24 19:06:25.280] [DEBUG] Job 10 (TypeB) completed after 1 services
+[2025-11-24 19:06:25.290] [DEBUG] Job 17 (TypeA) -> Queue 1
+[2025-11-24 19:06:25.311] [DEBUG] Queue 0: Job 11 (TypeA) completed service #1
+[2025-11-24 19:06:25.311] [DEBUG] Job 11 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.326] [DEBUG] Job 18 (TypeA) -> Queue 0
+[2025-11-24 19:06:25.331] [DEBUG] Queue 1: Starting service for Job 12 (TypeA), time=5127ms
+[2025-11-24 19:06:25.349] [ERROR] Job 19 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.383] [ERROR] Job 20 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.400] [DEBUG] Queue 1: Job 12 (TypeA) completed service #1
+[2025-11-24 19:06:25.400] [DEBUG] Job 12 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.416] [DEBUG] Job 21 (TypeA) -> Queue 1
+[2025-11-24 19:06:25.450] [DEBUG] Queue 1: Starting service for Job 15 (TypeA), time=1465ms
+[2025-11-24 19:06:25.454] [DEBUG] Job 22 (TypeA) -> Queue 0
+[2025-11-24 19:06:25.466] [DEBUG] Queue 2: Starting service for Job 9 (TypeB), time=2204ms
+[2025-11-24 19:06:25.485] [DEBUG] Queue 1: Job 15 (TypeA) completed service #1
+[2025-11-24 19:06:25.485] [DEBUG] Job 15 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.485] [DEBUG] Queue 1: Starting service for Job 16 (TypeB), time=2118ms
+[2025-11-24 19:06:25.487] [DEBUG] Job 23 (TypeA) -> Queue 0
+[2025-11-24 19:06:25.514] [DEBUG] Queue 2: Job 9 (TypeB) completed service #2
+[2025-11-24 19:06:25.514] [DEBUG] Job 9 (TypeB) completed after 2 services
+[2025-11-24 19:06:25.518] [DEBUG] Queue 1: Job 16 (TypeB) completed service #1
+[2025-11-24 19:06:25.518] [DEBUG] Job 16 (TypeB) completed after 1 services
+[2025-11-24 19:06:25.519] [DEBUG] Queue 1: Starting service for Job 17 (TypeA), time=1895ms
+[2025-11-24 19:06:25.521] [DEBUG] Job 24 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.532] [DEBUG] Queue 0: Starting service for Job 18 (TypeA), time=2375ms
+[2025-11-24 19:06:25.546] [DEBUG] Queue 1: Job 17 (TypeA) completed service #1
+[2025-11-24 19:06:25.546] [DEBUG] Job 17 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.561] [ERROR] Job 25 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.566] [DEBUG] Queue 0: Job 18 (TypeA) completed service #1
+[2025-11-24 19:06:25.566] [DEBUG] Job 18 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.582] [DEBUG] Job 26 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.618] [ERROR] Job 27 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.631] [DEBUG] Queue 1: Starting service for Job 21 (TypeA), time=633ms
+[2025-11-24 19:06:25.649] [DEBUG] Job 28 (TypeA) -> Queue 1
+[2025-11-24 19:06:25.664] [DEBUG] Queue 0: Starting service for Job 22 (TypeA), time=2473ms
+[2025-11-24 19:06:25.667] [DEBUG] Queue 1: Job 21 (TypeA) completed service #1
+[2025-11-24 19:06:25.667] [DEBUG] Job 21 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.682] [ERROR] Job 29 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.716] [DEBUG] Queue 0: Job 22 (TypeA) completed service #1
+[2025-11-24 19:06:25.716] [ERROR] Job 22 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:25.716] [DEBUG] Queue 0: Starting service for Job 23 (TypeA), time=1229ms
+[2025-11-24 19:06:25.719] [DEBUG] Job 30 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.731] [DEBUG] Queue 1: Starting service for Job 24 (TypeB), time=4241ms
+[2025-11-24 19:06:25.740] [DEBUG] Queue 0: Job 23 (TypeA) completed service #1
+[2025-11-24 19:06:25.740] [DEBUG] Job 23 (TypeA) completed after 1 services
+[2025-11-24 19:06:25.742] [ERROR] Job 31 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.781] [DEBUG] Job 32 (TypeC) -> Queue 1
+[2025-11-24 19:06:25.813] [DEBUG] Queue 1: Job 24 (TypeB) completed service #1
+[2025-11-24 19:06:25.813] [DEBUG] Job 24 (TypeB) completed after 1 services
+[2025-11-24 19:06:25.813] [DEBUG] Queue 1: Starting service for Job 26 (TypeB), time=3484ms
+[2025-11-24 19:06:25.816] [ERROR] Job 33 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:25.848] [DEBUG] Job 34 (TypeC) -> Queue 1
+[2025-11-24 19:06:25.866] [DEBUG] Queue 1: Job 26 (TypeB) completed service #1
+[2025-11-24 19:06:25.866] [DEBUG] Job 26 (TypeB) completed after 1 services
+[2025-11-24 19:06:25.866] [DEBUG] Queue 1: Starting service for Job 28 (TypeA), time=2137ms
+[2025-11-24 19:06:25.883] [DEBUG] Job 35 (TypeB) -> Queue 1
+[2025-11-24 19:06:25.915] [DEBUG] Queue 1: Job 28 (TypeA) completed service #1
+[2025-11-24 19:06:25.915] [INFO] Job 28 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:25.919] [DEBUG] Job 36 (TypeC) -> Queue 1
+[2025-11-24 19:06:25.930] [DEBUG] Queue 1: Starting service for Job 30 (TypeB), time=3774ms
+[2025-11-24 19:06:25.949] [DEBUG] Job 37 (TypeA) -> Queue 0
+[2025-11-24 19:06:25.981] [ERROR] Job 38 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:26.000] [DEBUG] Queue 1: Job 30 (TypeB) completed service #1
+[2025-11-24 19:06:26.000] [DEBUG] Job 30 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.000] [DEBUG] Queue 1: Starting service for Job 32 (TypeC), time=2070ms
+[2025-11-24 19:06:26.016] [ERROR] Job 39 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:26.023] [DEBUG] Queue 1: Job 32 (TypeC) completed service #1
+[2025-11-24 19:06:26.023] [DEBUG] Job 32 (TypeC) completed after 1 services
+[2025-11-24 19:06:26.049] [DEBUG] Job 40 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.065] [DEBUG] Queue 1: Starting service for Job 34 (TypeC), time=2303ms
+[2025-11-24 19:06:26.084] [DEBUG] Job 41 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.100] [DEBUG] Queue 1: Job 34 (TypeC) completed service #1
+[2025-11-24 19:06:26.100] [DEBUG] Job 34 (TypeC) completed after 1 services
+[2025-11-24 19:06:26.100] [DEBUG] Queue 1: Starting service for Job 35 (TypeB), time=2193ms
+[2025-11-24 19:06:26.116] [DEBUG] Job 42 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.130] [DEBUG] Queue 2: Starting service for Job 28 (TypeA), time=2203ms
+[2025-11-24 19:06:26.148] [DEBUG] Queue 1: Job 35 (TypeB) completed service #1
+[2025-11-24 19:06:26.148] [DEBUG] Job 35 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.149] [DEBUG] Queue 1: Starting service for Job 36 (TypeC), time=2465ms
+[2025-11-24 19:06:26.152] [DEBUG] Job 43 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.164] [DEBUG] Queue 0: Starting service for Job 37 (TypeA), time=2043ms
+[2025-11-24 19:06:26.181] [DEBUG] Queue 2: Job 28 (TypeA) completed service #2
+[2025-11-24 19:06:26.181] [DEBUG] Job 28 (TypeA) completed after 2 services
+[2025-11-24 19:06:26.185] [DEBUG] Job 44 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.198] [DEBUG] Queue 1: Job 36 (TypeC) completed service #1
+[2025-11-24 19:06:26.198] [DEBUG] Job 36 (TypeC) completed after 1 services
+[2025-11-24 19:06:26.201] [DEBUG] Queue 0: Job 37 (TypeA) completed service #1
+[2025-11-24 19:06:26.201] [DEBUG] Job 37 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.221] [DEBUG] Job 45 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.242] [DEBUG] Job 46 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.263] [DEBUG] Queue 1: Starting service for Job 40 (TypeB), time=3443ms
+[2025-11-24 19:06:26.281] [DEBUG] Job 47 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.302] [DEBUG] Job 48 (TypeA) -> Queue 1
+[2025-11-24 19:06:26.328] [DEBUG] Queue 1: Job 40 (TypeB) completed service #1
+[2025-11-24 19:06:26.328] [DEBUG] Job 40 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.328] [DEBUG] Queue 1: Starting service for Job 41 (TypeB), time=2865ms
+[2025-11-24 19:06:26.331] [DEBUG] Queue 0: Starting service for Job 42 (TypeA), time=2609ms
+[2025-11-24 19:06:26.333] [ERROR] Job 49 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:26.365] [DEBUG] Queue 1: Job 41 (TypeB) completed service #1
+[2025-11-24 19:06:26.365] [DEBUG] Job 41 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.365] [DEBUG] Queue 1: Starting service for Job 43 (TypeB), time=2098ms
+[2025-11-24 19:06:26.366] [DEBUG] Queue 0: Job 42 (TypeA) completed service #1
+[2025-11-24 19:06:26.366] [ERROR] Job 42 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:26.368] [DEBUG] Job 50 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.398] [DEBUG] Queue 1: Job 43 (TypeB) completed service #1
+[2025-11-24 19:06:26.398] [DEBUG] Job 43 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.398] [DEBUG] Queue 1: Starting service for Job 44 (TypeB), time=1869ms
+[2025-11-24 19:06:26.400] [DEBUG] Job 51 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.429] [DEBUG] Queue 0: Starting service for Job 45 (TypeA), time=2031ms
+[2025-11-24 19:06:26.440] [DEBUG] Queue 1: Job 44 (TypeB) completed service #1
+[2025-11-24 19:06:26.440] [DEBUG] Job 44 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.442] [DEBUG] Job 52 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.464] [DEBUG] Queue 0: Job 45 (TypeA) completed service #1
+[2025-11-24 19:06:26.464] [DEBUG] Job 45 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.464] [DEBUG] Queue 0: Starting service for Job 46 (TypeA), time=1757ms
+[2025-11-24 19:06:26.480] [DEBUG] Job 53 (TypeA) -> Queue 1
+[2025-11-24 19:06:26.498] [DEBUG] Queue 0: Job 46 (TypeA) completed service #1
+[2025-11-24 19:06:26.498] [DEBUG] Job 46 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.498] [DEBUG] Queue 0: Starting service for Job 47 (TypeA), time=1468ms
+[2025-11-24 19:06:26.512] [DEBUG] Queue 1: Starting service for Job 48 (TypeA), time=3809ms
+[2025-11-24 19:06:26.515] [DEBUG] Job 54 (TypeC) -> Queue 0
+[2025-11-24 19:06:26.530] [DEBUG] Queue 0: Job 47 (TypeA) completed service #1
+[2025-11-24 19:06:26.530] [DEBUG] Job 47 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.547] [DEBUG] Job 55 (TypeC) -> Queue 0
+[2025-11-24 19:06:26.568] [DEBUG] Queue 1: Job 48 (TypeA) completed service #1
+[2025-11-24 19:06:26.568] [INFO] Job 48 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:26.571] [ERROR] Job 56 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:26.579] [DEBUG] Queue 0: Starting service for Job 50 (TypeA), time=2701ms
+[2025-11-24 19:06:26.598] [DEBUG] Job 57 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.617] [DEBUG] Queue 0: Job 50 (TypeA) completed service #1
+[2025-11-24 19:06:26.617] [DEBUG] Job 50 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.617] [DEBUG] Queue 0: Starting service for Job 51 (TypeA), time=2027ms
+[2025-11-24 19:06:26.630] [DEBUG] Job 58 (TypeA) -> Queue 1
+[2025-11-24 19:06:26.645] [DEBUG] Queue 1: Starting service for Job 52 (TypeB), time=3326ms
+[2025-11-24 19:06:26.649] [DEBUG] Queue 0: Job 51 (TypeA) completed service #1
+[2025-11-24 19:06:26.649] [DEBUG] Job 51 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.663] [DEBUG] Job 59 (TypeA) -> Queue 1
+[2025-11-24 19:06:26.698] [DEBUG] Job 60 (TypeA) -> Queue 1
+[2025-11-24 19:06:26.715] [DEBUG] Queue 1: Job 52 (TypeB) completed service #1
+[2025-11-24 19:06:26.715] [DEBUG] Job 52 (TypeB) completed after 1 services
+[2025-11-24 19:06:26.715] [DEBUG] Queue 1: Starting service for Job 53 (TypeA), time=8880ms
+[2025-11-24 19:06:26.729] [DEBUG] Queue 0: Starting service for Job 54 (TypeC), time=2086ms
+[2025-11-24 19:06:26.733] [DEBUG] Job 61 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.764] [DEBUG] Queue 0: Job 54 (TypeC) completed service #1
+[2025-11-24 19:06:26.764] [DEBUG] Job 54 (TypeC) completed after 1 services
+[2025-11-24 19:06:26.764] [DEBUG] Queue 0: Starting service for Job 55 (TypeC), time=1512ms
+[2025-11-24 19:06:26.768] [DEBUG] Job 62 (TypeC) -> Queue 1
+[2025-11-24 19:06:26.778] [DEBUG] Queue 2: Starting service for Job 48 (TypeA), time=2439ms
+[2025-11-24 19:06:26.785] [DEBUG] Queue 0: Job 55 (TypeC) completed service #1
+[2025-11-24 19:06:26.785] [DEBUG] Job 55 (TypeC) completed after 1 services
+[2025-11-24 19:06:26.787] [DEBUG] Job 63 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.811] [DEBUG] Queue 0: Starting service for Job 57 (TypeA), time=1879ms
+[2025-11-24 19:06:26.830] [DEBUG] Queue 2: Job 48 (TypeA) completed service #2
+[2025-11-24 19:06:26.830] [DEBUG] Job 48 (TypeA) completed after 2 services
+[2025-11-24 19:06:26.834] [DEBUG] Job 64 (TypeB) -> Queue 0
+[2025-11-24 19:06:26.836] [DEBUG] Queue 0: Job 57 (TypeA) completed service #1
+[2025-11-24 19:06:26.836] [DEBUG] Job 57 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.849] [DEBUG] Queue 1: Job 53 (TypeA) completed service #1
+[2025-11-24 19:06:26.849] [DEBUG] Job 53 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.849] [DEBUG] Queue 1: Starting service for Job 58 (TypeA), time=6802ms
+[2025-11-24 19:06:26.863] [DEBUG] Job 65 (TypeC) -> Queue 0
+[2025-11-24 19:06:26.896] [DEBUG] Job 66 (TypeB) -> Queue 1
+[2025-11-24 19:06:26.931] [DEBUG] Job 67 (TypeB) -> Queue 0
+[2025-11-24 19:06:26.962] [DEBUG] Queue 1: Job 58 (TypeA) completed service #1
+[2025-11-24 19:06:26.962] [DEBUG] Job 58 (TypeA) completed after 1 services
+[2025-11-24 19:06:26.962] [DEBUG] Queue 1: Starting service for Job 59 (TypeA), time=3769ms
+[2025-11-24 19:06:26.965] [DEBUG] Job 68 (TypeA) -> Queue 0
+[2025-11-24 19:06:26.995] [DEBUG] Queue 0: Starting service for Job 63 (TypeA), time=1520ms
+[2025-11-24 19:06:26.999] [DEBUG] Job 69 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.030] [DEBUG] Queue 1: Job 59 (TypeA) completed service #1
+[2025-11-24 19:06:27.030] [DEBUG] Job 59 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.030] [DEBUG] Queue 1: Starting service for Job 60 (TypeA), time=5865ms
+[2025-11-24 19:06:27.034] [DEBUG] Queue 0: Job 63 (TypeA) completed service #1
+[2025-11-24 19:06:27.034] [DEBUG] Job 63 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.037] [ERROR] Job 70 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.045] [DEBUG] Queue 0: Starting service for Job 64 (TypeB), time=1500ms
+[2025-11-24 19:06:27.082] [DEBUG] Job 71 (TypeB) -> Queue 1
+[2025-11-24 19:06:27.085] [DEBUG] Queue 0: Job 64 (TypeB) completed service #1
+[2025-11-24 19:06:27.085] [ERROR] Job 64 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:27.085] [DEBUG] Queue 0: Starting service for Job 65 (TypeC), time=2037ms
+[2025-11-24 19:06:27.116] [DEBUG] Queue 1: Job 60 (TypeA) completed service #1
+[2025-11-24 19:06:27.116] [DEBUG] Job 60 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.116] [DEBUG] Queue 1: Starting service for Job 61 (TypeB), time=2741ms
+[2025-11-24 19:06:27.121] [DEBUG] Job 72 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.124] [DEBUG] Queue 0: Job 65 (TypeC) completed service #1
+[2025-11-24 19:06:27.124] [DEBUG] Job 65 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.145] [DEBUG] Queue 0: Starting service for Job 67 (TypeB), time=1500ms
+[2025-11-24 19:06:27.149] [ERROR] Job 73 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.162] [DEBUG] Queue 1: Job 61 (TypeB) completed service #1
+[2025-11-24 19:06:27.162] [INFO] Job 61 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:27.163] [DEBUG] Queue 1: Starting service for Job 62 (TypeC), time=3777ms
+[2025-11-24 19:06:27.181] [DEBUG] Queue 0: Job 67 (TypeB) completed service #1
+[2025-11-24 19:06:27.181] [DEBUG] Job 67 (TypeB) completed after 1 services
+[2025-11-24 19:06:27.181] [DEBUG] Queue 0: Starting service for Job 68 (TypeA), time=2159ms
+[2025-11-24 19:06:27.184] [DEBUG] Job 74 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.215] [DEBUG] Job 75 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.230] [DEBUG] Queue 1: Job 62 (TypeC) completed service #1
+[2025-11-24 19:06:27.230] [DEBUG] Job 62 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.230] [DEBUG] Queue 1: Starting service for Job 66 (TypeB), time=2638ms
+[2025-11-24 19:06:27.235] [DEBUG] Queue 0: Job 68 (TypeA) completed service #1
+[2025-11-24 19:06:27.235] [ERROR] Job 68 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:27.235] [DEBUG] Queue 0: Starting service for Job 69 (TypeA), time=1947ms
+[2025-11-24 19:06:27.240] [DEBUG] Job 76 (TypeB) -> Queue 1
+[2025-11-24 19:06:27.257] [DEBUG] Queue 0: Job 69 (TypeA) completed service #1
+[2025-11-24 19:06:27.257] [DEBUG] Job 69 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.278] [DEBUG] Queue 1: Job 66 (TypeB) completed service #1
+[2025-11-24 19:06:27.278] [INFO] Job 66 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:27.282] [DEBUG] Job 77 (TypeC) -> Queue 0
+[2025-11-24 19:06:27.294] [DEBUG] Queue 1: Starting service for Job 71 (TypeB), time=2316ms
+[2025-11-24 19:06:27.312] [DEBUG] Job 78 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.332] [DEBUG] Queue 1: Job 71 (TypeB) completed service #1
+[2025-11-24 19:06:27.332] [INFO] Job 71 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:27.332] [DEBUG] Queue 1: Starting service for Job 72 (TypeA), time=1227ms
+[2025-11-24 19:06:27.335] [ERROR] Job 79 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.377] [DEBUG] Queue 2: Starting service for Job 61 (TypeB), time=4233ms
+[2025-11-24 19:06:27.381] [DEBUG] Queue 1: Job 72 (TypeA) completed service #1
+[2025-11-24 19:06:27.381] [INFO] Job 72 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:27.385] [ERROR] Job 80 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.394] [DEBUG] Queue 0: Starting service for Job 74 (TypeA), time=2092ms
+[2025-11-24 19:06:27.412] [DEBUG] Job 81 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.427] [DEBUG] Queue 0: Job 74 (TypeA) completed service #1
+[2025-11-24 19:06:27.427] [ERROR] Job 74 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:27.430] [DEBUG] Queue 1: Starting service for Job 75 (TypeA), time=1996ms
+[2025-11-24 19:06:27.451] [DEBUG] Queue 2: Job 61 (TypeB) completed service #2
+[2025-11-24 19:06:27.451] [DEBUG] Job 61 (TypeB) completed after 2 services
+[2025-11-24 19:06:27.453] [ERROR] Job 82 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.459] [DEBUG] Queue 1: Job 75 (TypeA) completed service #1
+[2025-11-24 19:06:27.459] [DEBUG] Job 75 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.459] [DEBUG] Queue 1: Starting service for Job 76 (TypeB), time=2939ms
+[2025-11-24 19:06:27.474] [DEBUG] Job 83 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.493] [DEBUG] Queue 2: Starting service for Job 66 (TypeB), time=609ms
+[2025-11-24 19:06:27.493] [DEBUG] Queue 0: Starting service for Job 77 (TypeC), time=2749ms
+[2025-11-24 19:06:27.506] [DEBUG] Queue 1: Job 76 (TypeB) completed service #1
+[2025-11-24 19:06:27.506] [DEBUG] Job 76 (TypeB) completed after 1 services
+[2025-11-24 19:06:27.522] [DEBUG] Job 84 (TypeB) -> Queue 1
+[2025-11-24 19:06:27.525] [DEBUG] Queue 2: Job 66 (TypeB) completed service #2
+[2025-11-24 19:06:27.525] [DEBUG] Job 66 (TypeB) completed after 2 services
+[2025-11-24 19:06:27.538] [DEBUG] Queue 0: Job 77 (TypeC) completed service #1
+[2025-11-24 19:06:27.538] [DEBUG] Job 77 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.538] [DEBUG] Queue 0: Starting service for Job 78 (TypeA), time=2653ms
+[2025-11-24 19:06:27.543] [DEBUG] Queue 2: Starting service for Job 71 (TypeB), time=4134ms
+[2025-11-24 19:06:27.554] [DEBUG] Job 85 (TypeC) -> Queue 0
+[2025-11-24 19:06:27.585] [DEBUG] Queue 0: Job 78 (TypeA) completed service #1
+[2025-11-24 19:06:27.585] [DEBUG] Job 78 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.589] [DEBUG] Job 86 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.600] [DEBUG] Queue 2: Job 71 (TypeB) completed service #2
+[2025-11-24 19:06:27.601] [DEBUG] Job 71 (TypeB) completed after 2 services
+[2025-11-24 19:06:27.601] [DEBUG] Queue 2: Starting service for Job 72 (TypeA), time=1724ms
+[2025-11-24 19:06:27.626] [DEBUG] Queue 0: Starting service for Job 81 (TypeA), time=2076ms
+[2025-11-24 19:06:27.630] [DEBUG] Job 87 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.632] [DEBUG] Queue 2: Job 72 (TypeA) completed service #2
+[2025-11-24 19:06:27.632] [DEBUG] Job 72 (TypeA) completed after 2 services
+[2025-11-24 19:06:27.648] [DEBUG] Queue 0: Job 81 (TypeA) completed service #1
+[2025-11-24 19:06:27.648] [DEBUG] Job 81 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.663] [DEBUG] Job 88 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.693] [DEBUG] Queue 1: Starting service for Job 83 (TypeA), time=2339ms
+[2025-11-24 19:06:27.696] [DEBUG] Job 89 (TypeC) -> Queue 0
+[2025-11-24 19:06:27.730] [DEBUG] Job 90 (TypeC) -> Queue 0
+[2025-11-24 19:06:27.744] [DEBUG] Queue 1: Job 83 (TypeA) completed service #1
+[2025-11-24 19:06:27.745] [ERROR] Job 83 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:27.745] [DEBUG] Queue 1: Starting service for Job 84 (TypeB), time=2790ms
+[2025-11-24 19:06:27.758] [DEBUG] Job 91 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.760] [DEBUG] Queue 0: Starting service for Job 85 (TypeC), time=1863ms
+[2025-11-24 19:06:27.789] [DEBUG] Queue 1: Job 84 (TypeB) completed service #1
+[2025-11-24 19:06:27.789] [INFO] Job 84 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:27.798] [DEBUG] Job 92 (TypeC) -> Queue 1
+[2025-11-24 19:06:27.800] [DEBUG] Queue 0: Job 85 (TypeC) completed service #1
+[2025-11-24 19:06:27.800] [DEBUG] Job 85 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.800] [DEBUG] Queue 0: Starting service for Job 86 (TypeA), time=1415ms
+[2025-11-24 19:06:27.821] [ERROR] Job 93 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.836] [DEBUG] Queue 0: Job 86 (TypeA) completed service #1
+[2025-11-24 19:06:27.837] [DEBUG] Job 86 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.844] [DEBUG] Queue 0: Starting service for Job 87 (TypeA), time=1942ms
+[2025-11-24 19:06:27.853] [DEBUG] Job 94 (TypeC) -> Queue 1
+[2025-11-24 19:06:27.868] [DEBUG] Queue 0: Job 87 (TypeA) completed service #1
+[2025-11-24 19:06:27.868] [ERROR] Job 87 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:27.876] [DEBUG] Queue 1: Starting service for Job 88 (TypeA), time=4621ms
+[2025-11-24 19:06:27.879] [DEBUG] Job 95 (TypeB) -> Queue 1
+[2025-11-24 19:06:27.908] [DEBUG] Queue 0: Starting service for Job 89 (TypeC), time=2093ms
+[2025-11-24 19:06:27.912] [DEBUG] Job 96 (TypeA) -> Queue 0
+[2025-11-24 19:06:27.926] [DEBUG] Queue 0: Job 89 (TypeC) completed service #1
+[2025-11-24 19:06:27.926] [DEBUG] Job 89 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.942] [DEBUG] Queue 0: Starting service for Job 90 (TypeC), time=2224ms
+[2025-11-24 19:06:27.945] [DEBUG] Queue 1: Job 88 (TypeA) completed service #1
+[2025-11-24 19:06:27.945] [DEBUG] Job 88 (TypeA) completed after 1 services
+[2025-11-24 19:06:27.949] [DEBUG] Job 97 (TypeA) -> Queue 1
+[2025-11-24 19:06:27.959] [DEBUG] Queue 1: Starting service for Job 91 (TypeA), time=1262ms
+[2025-11-24 19:06:27.977] [ERROR] Job 98 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:27.992] [DEBUG] Queue 2: Starting service for Job 84 (TypeB), time=476ms
+[2025-11-24 19:06:27.995] [DEBUG] Queue 0: Job 90 (TypeC) completed service #1
+[2025-11-24 19:06:27.995] [DEBUG] Job 90 (TypeC) completed after 1 services
+[2025-11-24 19:06:27.998] [DEBUG] Queue 1: Job 91 (TypeA) completed service #1
+[2025-11-24 19:06:27.998] [ERROR] Job 91 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:28.009] [DEBUG] Queue 1: Starting service for Job 92 (TypeC), time=3936ms
+[2025-11-24 19:06:28.012] [DEBUG] Job 99 (TypeB) -> Queue 1
+[2025-11-24 19:06:28.027] [DEBUG] Queue 2: Job 84 (TypeB) completed service #2
+[2025-11-24 19:06:28.027] [DEBUG] Job 84 (TypeB) completed after 2 services
+[2025-11-24 19:06:28.036] [DEBUG] Job 100 (TypeA) -> Queue 1
+[2025-11-24 19:06:28.074] [DEBUG] Queue 1: Job 92 (TypeC) completed service #1
+[2025-11-24 19:06:28.074] [DEBUG] Job 92 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.074] [DEBUG] Queue 1: Starting service for Job 94 (TypeC), time=2059ms
+[2025-11-24 19:06:28.078] [DEBUG] Job 101 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.104] [DEBUG] Queue 1: Job 94 (TypeC) completed service #1
+[2025-11-24 19:06:28.105] [DEBUG] Job 94 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.105] [DEBUG] Queue 1: Starting service for Job 95 (TypeB), time=3039ms
+[2025-11-24 19:06:28.107] [ERROR] Job 102 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.124] [DEBUG] Queue 0: Starting service for Job 96 (TypeA), time=1605ms
+[2025-11-24 19:06:28.137] [DEBUG] Job 103 (TypeC) -> Queue 1
+[2025-11-24 19:06:28.151] [DEBUG] Queue 1: Job 95 (TypeB) completed service #1
+[2025-11-24 19:06:28.151] [DEBUG] Job 95 (TypeB) completed after 1 services
+[2025-11-24 19:06:28.154] [DEBUG] Queue 0: Job 96 (TypeA) completed service #1
+[2025-11-24 19:06:28.154] [DEBUG] Job 96 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.161] [DEBUG] Queue 1: Starting service for Job 97 (TypeA), time=3900ms
+[2025-11-24 19:06:28.164] [DEBUG] Job 104 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.193] [DEBUG] Job 105 (TypeB) -> Queue 1
+[2025-11-24 19:06:28.228] [DEBUG] Queue 1: Job 97 (TypeA) completed service #1
+[2025-11-24 19:06:28.228] [DEBUG] Job 97 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.228] [DEBUG] Queue 1: Starting service for Job 99 (TypeB), time=2457ms
+[2025-11-24 19:06:28.232] [DEBUG] Job 106 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.260] [DEBUG] Job 107 (TypeC) -> Queue 1
+[2025-11-24 19:06:28.277] [DEBUG] Queue 1: Job 99 (TypeB) completed service #1
+[2025-11-24 19:06:28.277] [INFO] Job 99 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:28.278] [DEBUG] Queue 1: Starting service for Job 100 (TypeA), time=369ms
+[2025-11-24 19:06:28.292] [DEBUG] Queue 0: Starting service for Job 101 (TypeA), time=1891ms
+[2025-11-24 19:06:28.296] [DEBUG] Job 108 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.303] [DEBUG] Queue 1: Job 100 (TypeA) completed service #1
+[2025-11-24 19:06:28.303] [DEBUG] Job 100 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.326] [DEBUG] Queue 0: Job 101 (TypeA) completed service #1
+[2025-11-24 19:06:28.326] [DEBUG] Job 101 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.330] [DEBUG] Job 109 (TypeC) -> Queue 1
+[2025-11-24 19:06:28.341] [DEBUG] Queue 1: Starting service for Job 103 (TypeC), time=3837ms
+[2025-11-24 19:06:28.352] [DEBUG] Job 110 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.374] [DEBUG] Queue 0: Starting service for Job 104 (TypeA), time=1703ms
+[2025-11-24 19:06:28.389] [ERROR] Job 111 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.395] [DEBUG] Queue 1: Job 103 (TypeC) completed service #1
+[2025-11-24 19:06:28.395] [DEBUG] Job 103 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.401] [DEBUG] Queue 0: Job 104 (TypeA) completed service #1
+[2025-11-24 19:06:28.401] [DEBUG] Job 104 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.408] [DEBUG] Queue 1: Starting service for Job 105 (TypeB), time=1755ms
+[2025-11-24 19:06:28.412] [DEBUG] Job 112 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.428] [DEBUG] Queue 1: Job 105 (TypeB) completed service #1
+[2025-11-24 19:06:28.428] [DEBUG] Job 105 (TypeB) completed after 1 services
+[2025-11-24 19:06:28.441] [DEBUG] Queue 0: Starting service for Job 106 (TypeA), time=1661ms
+[2025-11-24 19:06:28.460] [DEBUG] Job 113 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.475] [DEBUG] Queue 1: Starting service for Job 107 (TypeC), time=2642ms
+[2025-11-24 19:06:28.479] [DEBUG] Queue 0: Job 106 (TypeA) completed service #1
+[2025-11-24 19:06:28.479] [DEBUG] Job 106 (TypeA) completed after 1 services
+[2025-11-24 19:06:28.491] [DEBUG] Queue 2: Starting service for Job 99 (TypeB), time=2462ms
+[2025-11-24 19:06:28.497] [DEBUG] Job 114 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.508] [DEBUG] Queue 0: Starting service for Job 108 (TypeC), time=1652ms
+[2025-11-24 19:06:28.526] [DEBUG] Queue 1: Job 107 (TypeC) completed service #1
+[2025-11-24 19:06:28.527] [DEBUG] Job 107 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.531] [ERROR] Job 115 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.536] [DEBUG] Queue 2: Job 99 (TypeB) completed service #2
+[2025-11-24 19:06:28.536] [DEBUG] Job 99 (TypeB) completed after 2 services
+[2025-11-24 19:06:28.539] [DEBUG] Queue 0: Job 108 (TypeC) completed service #1
+[2025-11-24 19:06:28.539] [DEBUG] Job 108 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.543] [DEBUG] Queue 1: Starting service for Job 109 (TypeC), time=3744ms
+[2025-11-24 19:06:28.557] [DEBUG] Queue 0: Starting service for Job 110 (TypeC), time=2307ms
+[2025-11-24 19:06:28.561] [ERROR] Job 116 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.593] [DEBUG] Job 117 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.610] [DEBUG] Queue 1: Job 109 (TypeC) completed service #1
+[2025-11-24 19:06:28.610] [DEBUG] Job 109 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.614] [DEBUG] Queue 0: Job 110 (TypeC) completed service #1
+[2025-11-24 19:06:28.614] [DEBUG] Job 110 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.622] [DEBUG] Job 118 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.640] [DEBUG] Queue 0: Starting service for Job 112 (TypeC), time=2281ms
+[2025-11-24 19:06:28.644] [ERROR] Job 119 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.677] [DEBUG] Queue 0: Job 112 (TypeC) completed service #1
+[2025-11-24 19:06:28.677] [DEBUG] Job 112 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.678] [DEBUG] Queue 0: Starting service for Job 113 (TypeC), time=2642ms
+[2025-11-24 19:06:28.680] [ERROR] Job 120 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.712] [ERROR] Job 121 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.726] [DEBUG] Queue 0: Job 113 (TypeC) completed service #1
+[2025-11-24 19:06:28.726] [DEBUG] Job 113 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.726] [DEBUG] Queue 0: Starting service for Job 114 (TypeC), time=2693ms
+[2025-11-24 19:06:28.741] [DEBUG] Job 122 (TypeB) -> Queue 1
+[2025-11-24 19:06:28.772] [DEBUG] Queue 0: Job 114 (TypeC) completed service #1
+[2025-11-24 19:06:28.772] [DEBUG] Job 114 (TypeC) completed after 1 services
+[2025-11-24 19:06:28.777] [ERROR] Job 123 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:28.806] [DEBUG] Job 124 (TypeC) -> Queue 0
+[2025-11-24 19:06:28.878] [DEBUG] Queue 0: Starting service for Job 117 (TypeA), time=2689ms
+[2025-11-24 19:06:28.900] [DEBUG] Job 125 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.925] [DEBUG] Queue 0: Job 117 (TypeA) completed service #1
+[2025-11-24 19:06:28.925] [ERROR] Job 117 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:28.925] [DEBUG] Queue 0: Starting service for Job 118 (TypeA), time=1885ms
+[2025-11-24 19:06:28.957] [DEBUG] Queue 1: Starting service for Job 122 (TypeB), time=3075ms
+[2025-11-24 19:06:28.960] [DEBUG] Queue 0: Job 118 (TypeA) completed service #1
+[2025-11-24 19:06:28.960] [ERROR] Job 118 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:28.964] [DEBUG] Job 126 (TypeA) -> Queue 0
+[2025-11-24 19:06:28.992] [DEBUG] Job 127 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.008] [DEBUG] Queue 1: Job 122 (TypeB) completed service #1
+[2025-11-24 19:06:29.008] [DEBUG] Job 122 (TypeB) completed after 1 services
+[2025-11-24 19:06:29.025] [DEBUG] Job 128 (TypeC) -> Queue 0
+[2025-11-24 19:06:29.058] [DEBUG] Job 129 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.073] [DEBUG] Queue 0: Starting service for Job 124 (TypeC), time=2207ms
+[2025-11-24 19:06:29.093] [DEBUG] Job 130 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.122] [DEBUG] Queue 0: Job 124 (TypeC) completed service #1
+[2025-11-24 19:06:29.122] [DEBUG] Job 124 (TypeC) completed after 1 services
+[2025-11-24 19:06:29.125] [DEBUG] Queue 0: Starting service for Job 125 (TypeA), time=1160ms
+[2025-11-24 19:06:29.128] [DEBUG] Job 131 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.154] [DEBUG] Queue 0: Job 125 (TypeA) completed service #1
+[2025-11-24 19:06:29.154] [DEBUG] Job 125 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.172] [DEBUG] Job 132 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.175] [DEBUG] Queue 0: Starting service for Job 126 (TypeA), time=1846ms
+[2025-11-24 19:06:29.203] [DEBUG] Job 133 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.206] [DEBUG] Queue 1: Starting service for Job 127 (TypeB), time=1909ms
+[2025-11-24 19:06:29.209] [DEBUG] Queue 0: Job 126 (TypeA) completed service #1
+[2025-11-24 19:06:29.209] [DEBUG] Job 126 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.226] [DEBUG] Job 134 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.229] [DEBUG] Queue 1: Job 127 (TypeB) completed service #1
+[2025-11-24 19:06:29.229] [INFO] Job 127 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:29.239] [DEBUG] Queue 0: Starting service for Job 128 (TypeC), time=2762ms
+[2025-11-24 19:06:29.257] [DEBUG] Job 135 (TypeA) -> Queue 1
+[2025-11-24 19:06:29.290] [DEBUG] Queue 0: Job 128 (TypeC) completed service #1
+[2025-11-24 19:06:29.290] [DEBUG] Job 128 (TypeC) completed after 1 services
+[2025-11-24 19:06:29.290] [DEBUG] Queue 0: Starting service for Job 129 (TypeA), time=2481ms
+[2025-11-24 19:06:29.294] [DEBUG] Job 136 (TypeC) -> Queue 0
+[2025-11-24 19:06:29.325] [DEBUG] Job 137 (TypeC) -> Queue 1
+[2025-11-24 19:06:29.339] [DEBUG] Queue 1: Starting service for Job 131 (TypeB), time=2294ms
+[2025-11-24 19:06:29.342] [DEBUG] Queue 0: Job 129 (TypeA) completed service #1
+[2025-11-24 19:06:29.342] [ERROR] Job 129 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:29.342] [DEBUG] Queue 0: Starting service for Job 130 (TypeA), time=2895ms
+[2025-11-24 19:06:29.358] [DEBUG] Job 138 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.389] [DEBUG] Queue 1: Job 131 (TypeB) completed service #1
+[2025-11-24 19:06:29.389] [DEBUG] Job 131 (TypeB) completed after 1 services
+[2025-11-24 19:06:29.390] [DEBUG] Queue 1: Starting service for Job 132 (TypeB), time=2652ms
+[2025-11-24 19:06:29.393] [DEBUG] Queue 0: Job 130 (TypeA) completed service #1
+[2025-11-24 19:06:29.393] [DEBUG] Job 130 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.397] [DEBUG] Job 139 (TypeA) -> Queue 1
+[2025-11-24 19:06:29.438] [DEBUG] Queue 0: Starting service for Job 134 (TypeA), time=2333ms
+[2025-11-24 19:06:29.439] [DEBUG] Queue 2: Starting service for Job 127 (TypeB), time=1424ms
+[2025-11-24 19:06:29.442] [DEBUG] Queue 1: Job 132 (TypeB) completed service #1
+[2025-11-24 19:06:29.442] [INFO] Job 132 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:29.442] [DEBUG] Queue 1: Starting service for Job 133 (TypeB), time=2357ms
+[2025-11-24 19:06:29.446] [ERROR] Job 140 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:29.469] [DEBUG] Queue 2: Job 127 (TypeB) completed service #2
+[2025-11-24 19:06:29.469] [DEBUG] Job 127 (TypeB) completed after 2 services
+[2025-11-24 19:06:29.476] [DEBUG] Queue 0: Job 134 (TypeA) completed service #1
+[2025-11-24 19:06:29.476] [DEBUG] Job 134 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.479] [DEBUG] Job 141 (TypeC) -> Queue 1
+[2025-11-24 19:06:29.490] [DEBUG] Queue 1: Job 133 (TypeB) completed service #1
+[2025-11-24 19:06:29.490] [DEBUG] Job 133 (TypeB) completed after 1 services
+[2025-11-24 19:06:29.490] [DEBUG] Queue 1: Starting service for Job 135 (TypeA), time=3011ms
+[2025-11-24 19:06:29.505] [DEBUG] Queue 0: Starting service for Job 136 (TypeC), time=1657ms
+[2025-11-24 19:06:29.510] [DEBUG] Job 142 (TypeB) -> Queue 0
+[2025-11-24 19:06:29.537] [DEBUG] Queue 1: Job 135 (TypeA) completed service #1
+[2025-11-24 19:06:29.537] [DEBUG] Job 135 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.541] [DEBUG] Queue 1: Starting service for Job 137 (TypeC), time=3616ms
+[2025-11-24 19:06:29.544] [DEBUG] Queue 0: Job 136 (TypeC) completed service #1
+[2025-11-24 19:06:29.544] [DEBUG] Job 136 (TypeC) completed after 1 services
+[2025-11-24 19:06:29.547] [DEBUG] Job 143 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.568] [ERROR] Job 144 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:29.574] [DEBUG] Queue 0: Starting service for Job 138 (TypeA), time=2423ms
+[2025-11-24 19:06:29.602] [DEBUG] Queue 1: Job 137 (TypeC) completed service #1
+[2025-11-24 19:06:29.602] [DEBUG] Job 137 (TypeC) completed after 1 services
+[2025-11-24 19:06:29.606] [DEBUG] Queue 1: Starting service for Job 139 (TypeA), time=532ms
+[2025-11-24 19:06:29.610] [DEBUG] Job 145 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.623] [DEBUG] Queue 0: Job 138 (TypeA) completed service #1
+[2025-11-24 19:06:29.623] [DEBUG] Job 138 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.632] [DEBUG] Queue 1: Job 139 (TypeA) completed service #1
+[2025-11-24 19:06:29.632] [DEBUG] Job 139 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.636] [DEBUG] Job 146 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.654] [DEBUG] Queue 2: Starting service for Job 132 (TypeB), time=1663ms
+[2025-11-24 19:06:29.664] [ERROR] Job 147 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:29.682] [DEBUG] Queue 2: Job 132 (TypeB) completed service #2
+[2025-11-24 19:06:29.682] [INFO] Job 132 (TypeB): Queue 2 -> Queue 0
+[2025-11-24 19:06:29.687] [DEBUG] Queue 1: Starting service for Job 141 (TypeC), time=2152ms
+[2025-11-24 19:06:29.693] [DEBUG] Job 148 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.721] [DEBUG] Queue 0: Starting service for Job 142 (TypeB), time=1500ms
+[2025-11-24 19:06:29.724] [DEBUG] Queue 1: Job 141 (TypeC) completed service #1
+[2025-11-24 19:06:29.724] [DEBUG] Job 141 (TypeC) completed after 1 services
+[2025-11-24 19:06:29.728] [DEBUG] Job 149 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.740] [DEBUG] Queue 0: Job 142 (TypeB) completed service #1
+[2025-11-24 19:06:29.740] [ERROR] Job 142 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:29.755] [DEBUG] Queue 1: Starting service for Job 143 (TypeB), time=3534ms
+[2025-11-24 19:06:29.759] [DEBUG] Job 150 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.789] [DEBUG] Job 151 (TypeB) -> Queue 1
+[2025-11-24 19:06:29.821] [DEBUG] Queue 0: Starting service for Job 145 (TypeA), time=2207ms
+[2025-11-24 19:06:29.824] [DEBUG] Queue 1: Job 143 (TypeB) completed service #1
+[2025-11-24 19:06:29.824] [DEBUG] Job 143 (TypeB) completed after 1 services
+[2025-11-24 19:06:29.828] [DEBUG] Job 152 (TypeA) -> Queue 1
+[2025-11-24 19:06:29.856] [DEBUG] Job 153 (TypeA) -> Queue 1
+[2025-11-24 19:06:29.871] [DEBUG] Queue 0: Job 145 (TypeA) completed service #1
+[2025-11-24 19:06:29.871] [ERROR] Job 145 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:29.872] [DEBUG] Queue 0: Starting service for Job 146 (TypeA), time=2609ms
+[2025-11-24 19:06:29.891] [DEBUG] Job 154 (TypeA) -> Queue 0
+[2025-11-24 19:06:29.904] [DEBUG] Queue 1: Starting service for Job 148 (TypeB), time=2810ms
+[2025-11-24 19:06:29.911] [DEBUG] Queue 0: Job 146 (TypeA) completed service #1
+[2025-11-24 19:06:29.912] [DEBUG] Job 146 (TypeA) completed after 1 services
+[2025-11-24 19:06:29.912] [DEBUG] Queue 0: Starting service for Job 132 (TypeB), time=1500ms
+[2025-11-24 19:06:29.915] [DEBUG] Job 155 (TypeC) -> Queue 1
+[2025-11-24 19:06:29.942] [DEBUG] Queue 1: Job 148 (TypeB) completed service #1
+[2025-11-24 19:06:29.942] [DEBUG] Job 148 (TypeB) completed after 1 services
+[2025-11-24 19:06:29.942] [DEBUG] Queue 1: Starting service for Job 149 (TypeB), time=2065ms
+[2025-11-24 19:06:29.945] [DEBUG] Queue 0: Job 132 (TypeB) completed service #3
+[2025-11-24 19:06:29.945] [DEBUG] Job 132 (TypeB) completed after 3 services
+[2025-11-24 19:06:29.948] [DEBUG] Job 156 (TypeA) -> Queue 1
+[2025-11-24 19:06:29.974] [DEBUG] Queue 1: Job 149 (TypeB) completed service #1
+[2025-11-24 19:06:29.974] [INFO] Job 149 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:29.974] [DEBUG] Queue 1: Starting service for Job 150 (TypeB), time=2087ms
+[2025-11-24 19:06:29.978] [DEBUG] Job 157 (TypeB) -> Queue 1
+[2025-11-24 19:06:30.008] [DEBUG] Queue 1: Job 150 (TypeB) completed service #1
+[2025-11-24 19:06:30.008] [DEBUG] Job 150 (TypeB) completed after 1 services
+[2025-11-24 19:06:30.008] [DEBUG] Queue 1: Starting service for Job 151 (TypeB), time=2159ms
+[2025-11-24 19:06:30.011] [DEBUG] Job 158 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.048] [DEBUG] Job 159 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.056] [DEBUG] Queue 1: Job 151 (TypeB) completed service #1
+[2025-11-24 19:06:30.056] [DEBUG] Job 151 (TypeB) completed after 1 services
+[2025-11-24 19:06:30.056] [DEBUG] Queue 1: Starting service for Job 152 (TypeA), time=1712ms
+[2025-11-24 19:06:30.073] [DEBUG] Job 160 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.088] [DEBUG] Queue 1: Job 152 (TypeA) completed service #1
+[2025-11-24 19:06:30.088] [DEBUG] Job 152 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.088] [DEBUG] Queue 1: Starting service for Job 153 (TypeA), time=444ms
+[2025-11-24 19:06:30.105] [DEBUG] Queue 0: Starting service for Job 154 (TypeA), time=2069ms
+[2025-11-24 19:06:30.110] [DEBUG] Job 161 (TypeC) -> Queue 1
+[2025-11-24 19:06:30.124] [DEBUG] Queue 1: Job 153 (TypeA) completed service #1
+[2025-11-24 19:06:30.124] [DEBUG] Job 153 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.124] [DEBUG] Queue 1: Starting service for Job 155 (TypeC), time=3133ms
+[2025-11-24 19:06:30.139] [DEBUG] Queue 0: Job 154 (TypeA) completed service #1
+[2025-11-24 19:06:30.139] [ERROR] Job 154 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:30.145] [DEBUG] Job 162 (TypeB) -> Queue 1
+[2025-11-24 19:06:30.171] [DEBUG] Queue 1: Job 155 (TypeC) completed service #1
+[2025-11-24 19:06:30.171] [DEBUG] Job 155 (TypeC) completed after 1 services
+[2025-11-24 19:06:30.171] [DEBUG] Queue 1: Starting service for Job 156 (TypeA), time=2190ms
+[2025-11-24 19:06:30.178] [DEBUG] Job 163 (TypeB) -> Queue 0
+[2025-11-24 19:06:30.186] [DEBUG] Queue 2: Starting service for Job 149 (TypeB), time=123ms
+[2025-11-24 19:06:30.219] [DEBUG] Queue 1: Job 156 (TypeA) completed service #1
+[2025-11-24 19:06:30.219] [DEBUG] Job 156 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.219] [DEBUG] Queue 1: Starting service for Job 157 (TypeB), time=2718ms
+[2025-11-24 19:06:30.222] [DEBUG] Queue 0: Starting service for Job 158 (TypeA), time=1726ms
+[2025-11-24 19:06:30.225] [ERROR] Job 164 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:30.229] [DEBUG] Queue 2: Job 149 (TypeB) completed service #2
+[2025-11-24 19:06:30.229] [DEBUG] Job 149 (TypeB) completed after 2 services
+[2025-11-24 19:06:30.239] [DEBUG] Queue 0: Job 158 (TypeA) completed service #1
+[2025-11-24 19:06:30.239] [DEBUG] Job 158 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.239] [DEBUG] Queue 0: Starting service for Job 159 (TypeA), time=2292ms
+[2025-11-24 19:06:30.258] [DEBUG] Queue 1: Job 157 (TypeB) completed service #1
+[2025-11-24 19:06:30.258] [DEBUG] Job 157 (TypeB) completed after 1 services
+[2025-11-24 19:06:30.261] [DEBUG] Job 165 (TypeC) -> Queue 0
+[2025-11-24 19:06:30.286] [DEBUG] Queue 1: Starting service for Job 160 (TypeA), time=956ms
+[2025-11-24 19:06:30.290] [DEBUG] Queue 0: Job 159 (TypeA) completed service #1
+[2025-11-24 19:06:30.290] [DEBUG] Job 159 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.293] [DEBUG] Job 166 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.323] [DEBUG] Queue 1: Job 160 (TypeA) completed service #1
+[2025-11-24 19:06:30.323] [DEBUG] Job 160 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.323] [DEBUG] Queue 1: Starting service for Job 161 (TypeC), time=3394ms
+[2025-11-24 19:06:30.328] [DEBUG] Job 167 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.350] [DEBUG] Job 168 (TypeB) -> Queue 0
+[2025-11-24 19:06:30.386] [DEBUG] Queue 0: Starting service for Job 163 (TypeB), time=1500ms
+[2025-11-24 19:06:30.390] [DEBUG] Queue 1: Job 161 (TypeC) completed service #1
+[2025-11-24 19:06:30.390] [DEBUG] Job 161 (TypeC) completed after 1 services
+[2025-11-24 19:06:30.390] [DEBUG] Queue 1: Starting service for Job 162 (TypeB), time=2756ms
+[2025-11-24 19:06:30.393] [DEBUG] Job 169 (TypeC) -> Queue 1
+[2025-11-24 19:06:30.414] [DEBUG] Queue 0: Job 163 (TypeB) completed service #1
+[2025-11-24 19:06:30.414] [ERROR] Job 163 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:30.418] [DEBUG] Job 170 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.438] [DEBUG] Queue 1: Job 162 (TypeB) completed service #1
+[2025-11-24 19:06:30.438] [INFO] Job 162 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:30.443] [DEBUG] Job 171 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.469] [DEBUG] Queue 0: Starting service for Job 165 (TypeC), time=3302ms
+[2025-11-24 19:06:30.473] [ERROR] Job 172 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:30.508] [DEBUG] Job 173 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.520] [DEBUG] Queue 0: Job 165 (TypeC) completed service #1
+[2025-11-24 19:06:30.520] [DEBUG] Job 165 (TypeC) completed after 1 services
+[2025-11-24 19:06:30.521] [DEBUG] Queue 0: Starting service for Job 166 (TypeA), time=2069ms
+[2025-11-24 19:06:30.535] [DEBUG] Queue 1: Starting service for Job 167 (TypeA), time=5737ms
+[2025-11-24 19:06:30.539] [DEBUG] Job 174 (TypeC) -> Queue 0
+[2025-11-24 19:06:30.553] [DEBUG] Queue 0: Job 166 (TypeA) completed service #1
+[2025-11-24 19:06:30.553] [DEBUG] Job 166 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.568] [DEBUG] Job 175 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.569] [DEBUG] Queue 0: Starting service for Job 168 (TypeB), time=1500ms
+[2025-11-24 19:06:30.607] [DEBUG] Job 176 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.608] [DEBUG] Queue 0: Job 168 (TypeB) completed service #1
+[2025-11-24 19:06:30.608] [ERROR] Job 168 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:30.632] [DEBUG] Queue 1: Job 167 (TypeA) completed service #1
+[2025-11-24 19:06:30.632] [DEBUG] Job 167 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.632] [DEBUG] Queue 1: Starting service for Job 169 (TypeC), time=3213ms
+[2025-11-24 19:06:30.636] [DEBUG] Queue 0: Starting service for Job 170 (TypeA), time=2245ms
+[2025-11-24 19:06:30.639] [DEBUG] Job 177 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.651] [DEBUG] Queue 2: Starting service for Job 162 (TypeB), time=2749ms
+[2025-11-24 19:06:30.670] [DEBUG] Job 178 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.686] [DEBUG] Queue 0: Job 170 (TypeA) completed service #1
+[2025-11-24 19:06:30.686] [DEBUG] Job 170 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.686] [DEBUG] Queue 0: Starting service for Job 171 (TypeA), time=1652ms
+[2025-11-24 19:06:30.703] [DEBUG] Queue 1: Job 169 (TypeC) completed service #1
+[2025-11-24 19:06:30.703] [DEBUG] Job 169 (TypeC) completed after 1 services
+[2025-11-24 19:06:30.707] [DEBUG] Queue 2: Job 162 (TypeB) completed service #2
+[2025-11-24 19:06:30.707] [DEBUG] Job 162 (TypeB) completed after 2 services
+[2025-11-24 19:06:30.710] [DEBUG] Job 179 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.712] [DEBUG] Queue 0: Job 171 (TypeA) completed service #1
+[2025-11-24 19:06:30.712] [ERROR] Job 171 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:30.718] [DEBUG] Queue 0: Starting service for Job 173 (TypeA), time=2441ms
+[2025-11-24 19:06:30.738] [DEBUG] Job 180 (TypeB) -> Queue 1
+[2025-11-24 19:06:30.754] [DEBUG] Queue 0: Job 173 (TypeA) completed service #1
+[2025-11-24 19:06:30.755] [DEBUG] Job 173 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.755] [DEBUG] Queue 0: Starting service for Job 174 (TypeC), time=2132ms
+[2025-11-24 19:06:30.771] [DEBUG] Job 181 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.784] [DEBUG] Queue 1: Starting service for Job 175 (TypeA), time=3794ms
+[2025-11-24 19:06:30.803] [DEBUG] Queue 0: Job 174 (TypeC) completed service #1
+[2025-11-24 19:06:30.803] [DEBUG] Job 174 (TypeC) completed after 1 services
+[2025-11-24 19:06:30.807] [DEBUG] Job 182 (TypeA) -> Queue 1
+[2025-11-24 19:06:30.838] [DEBUG] Job 183 (TypeC) -> Queue 0
+[2025-11-24 19:06:30.854] [DEBUG] Queue 1: Job 175 (TypeA) completed service #1
+[2025-11-24 19:06:30.854] [INFO] Job 175 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:30.854] [DEBUG] Queue 1: Starting service for Job 176 (TypeA), time=428ms
+[2025-11-24 19:06:30.869] [DEBUG] Job 184 (TypeC) -> Queue 0
+[2025-11-24 19:06:30.887] [DEBUG] Queue 1: Job 176 (TypeA) completed service #1
+[2025-11-24 19:06:30.887] [DEBUG] Job 176 (TypeA) completed after 1 services
+[2025-11-24 19:06:30.887] [DEBUG] Queue 1: Starting service for Job 177 (TypeA), time=7656ms
+[2025-11-24 19:06:30.904] [DEBUG] Job 185 (TypeB) -> Queue 1
+[2025-11-24 19:06:30.918] [DEBUG] Queue 0: Starting service for Job 179 (TypeA), time=1619ms
+[2025-11-24 19:06:30.927] [DEBUG] Job 186 (TypeA) -> Queue 0
+[2025-11-24 19:06:30.955] [DEBUG] Queue 0: Job 179 (TypeA) completed service #1
+[2025-11-24 19:06:30.955] [ERROR] Job 179 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:30.960] [DEBUG] Job 187 (TypeB) -> Queue 1
+[2025-11-24 19:06:30.989] [DEBUG] Job 188 (TypeC) -> Queue 1
+[2025-11-24 19:06:31.004] [DEBUG] Queue 1: Job 177 (TypeA) completed service #1
+[2025-11-24 19:06:31.005] [INFO] Job 177 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:31.005] [DEBUG] Queue 1: Starting service for Job 178 (TypeA), time=333ms
+[2025-11-24 19:06:31.023] [DEBUG] Job 189 (TypeC) -> Queue 0
+[2025-11-24 19:06:31.036] [DEBUG] Queue 1: Job 178 (TypeA) completed service #1
+[2025-11-24 19:06:31.036] [DEBUG] Job 178 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.037] [DEBUG] Queue 1: Starting service for Job 180 (TypeB), time=2363ms
+[2025-11-24 19:06:31.051] [DEBUG] Queue 0: Starting service for Job 183 (TypeC), time=2215ms
+[2025-11-24 19:06:31.056] [DEBUG] Job 190 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.067] [DEBUG] Queue 2: Starting service for Job 175 (TypeA), time=2197ms
+[2025-11-24 19:06:31.082] [DEBUG] Queue 1: Job 180 (TypeB) completed service #1
+[2025-11-24 19:06:31.082] [DEBUG] Job 180 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.082] [DEBUG] Queue 1: Starting service for Job 181 (TypeA), time=8179ms
+[2025-11-24 19:06:31.090] [DEBUG] Job 191 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.103] [DEBUG] Queue 0: Job 183 (TypeC) completed service #1
+[2025-11-24 19:06:31.103] [DEBUG] Job 183 (TypeC) completed after 1 services
+[2025-11-24 19:06:31.104] [DEBUG] Queue 0: Starting service for Job 184 (TypeC), time=2492ms
+[2025-11-24 19:06:31.120] [DEBUG] Queue 2: Job 175 (TypeA) completed service #2
+[2025-11-24 19:06:31.120] [DEBUG] Job 175 (TypeA) completed after 2 services
+[2025-11-24 19:06:31.128] [ERROR] Job 192 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.152] [DEBUG] Queue 0: Job 184 (TypeC) completed service #1
+[2025-11-24 19:06:31.152] [DEBUG] Job 184 (TypeC) completed after 1 services
+[2025-11-24 19:06:31.152] [DEBUG] Queue 0: Starting service for Job 186 (TypeA), time=1955ms
+[2025-11-24 19:06:31.171] [DEBUG] Job 193 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.185] [DEBUG] Queue 0: Job 186 (TypeA) completed service #1
+[2025-11-24 19:06:31.185] [ERROR] Job 186 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:31.205] [DEBUG] Job 194 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.207] [DEBUG] Queue 1: Job 181 (TypeA) completed service #1
+[2025-11-24 19:06:31.208] [DEBUG] Job 181 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.208] [DEBUG] Queue 1: Starting service for Job 182 (TypeA), time=2ms
+[2025-11-24 19:06:31.217] [DEBUG] Queue 2: Starting service for Job 177 (TypeA), time=1264ms
+[2025-11-24 19:06:31.234] [DEBUG] Queue 0: Starting service for Job 189 (TypeC), time=2292ms
+[2025-11-24 19:06:31.238] [DEBUG] Job 195 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.241] [DEBUG] Queue 1: Job 182 (TypeA) completed service #1
+[2025-11-24 19:06:31.241] [DEBUG] Job 182 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.241] [DEBUG] Queue 1: Starting service for Job 185 (TypeB), time=3336ms
+[2025-11-24 19:06:31.244] [DEBUG] Queue 2: Job 177 (TypeA) completed service #2
+[2025-11-24 19:06:31.244] [DEBUG] Job 177 (TypeA) completed after 2 services
+[2025-11-24 19:06:31.271] [DEBUG] Queue 0: Job 189 (TypeC) completed service #1
+[2025-11-24 19:06:31.271] [DEBUG] Job 189 (TypeC) completed after 1 services
+[2025-11-24 19:06:31.275] [DEBUG] Job 196 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.300] [DEBUG] Queue 0: Starting service for Job 191 (TypeA), time=2462ms
+[2025-11-24 19:06:31.304] [DEBUG] Queue 1: Job 185 (TypeB) completed service #1
+[2025-11-24 19:06:31.304] [DEBUG] Job 185 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.304] [DEBUG] Queue 1: Starting service for Job 187 (TypeB), time=1406ms
+[2025-11-24 19:06:31.308] [DEBUG] Job 197 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.332] [DEBUG] Queue 1: Job 187 (TypeB) completed service #1
+[2025-11-24 19:06:31.332] [INFO] Job 187 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:31.332] [DEBUG] Queue 1: Starting service for Job 188 (TypeC), time=3135ms
+[2025-11-24 19:06:31.342] [DEBUG] Job 198 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.356] [DEBUG] Queue 0: Job 191 (TypeA) completed service #1
+[2025-11-24 19:06:31.356] [DEBUG] Job 191 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.373] [DEBUG] Job 199 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.379] [DEBUG] Queue 1: Job 188 (TypeC) completed service #1
+[2025-11-24 19:06:31.379] [DEBUG] Job 188 (TypeC) completed after 1 services
+[2025-11-24 19:06:31.379] [DEBUG] Queue 1: Starting service for Job 190 (TypeB), time=2069ms
+[2025-11-24 19:06:31.394] [ERROR] Job 200 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.411] [DEBUG] Queue 1: Job 190 (TypeB) completed service #1
+[2025-11-24 19:06:31.411] [INFO] Job 190 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:31.412] [DEBUG] Queue 1: Starting service for Job 193 (TypeB), time=1359ms
+[2025-11-24 19:06:31.416] [DEBUG] Queue 0: Starting service for Job 194 (TypeA), time=1524ms
+[2025-11-24 19:06:31.427] [DEBUG] Job 201 (TypeC) -> Queue 0
+[2025-11-24 19:06:31.443] [DEBUG] Queue 1: Job 193 (TypeB) completed service #1
+[2025-11-24 19:06:31.443] [DEBUG] Job 193 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.446] [DEBUG] Queue 0: Job 194 (TypeA) completed service #1
+[2025-11-24 19:06:31.446] [ERROR] Job 194 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:31.450] [DEBUG] Queue 0: Starting service for Job 195 (TypeA), time=1241ms
+[2025-11-24 19:06:31.457] [ERROR] Job 202 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.473] [DEBUG] Queue 0: Job 195 (TypeA) completed service #1
+[2025-11-24 19:06:31.473] [DEBUG] Job 195 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.483] [DEBUG] Queue 1: Starting service for Job 196 (TypeB), time=1856ms
+[2025-11-24 19:06:31.488] [ERROR] Job 203 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.505] [DEBUG] Queue 1: Job 196 (TypeB) completed service #1
+[2025-11-24 19:06:31.505] [DEBUG] Job 196 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.516] [DEBUG] Queue 0: Starting service for Job 197 (TypeA), time=2636ms
+[2025-11-24 19:06:31.523] [DEBUG] Job 204 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.532] [DEBUG] Queue 2: Starting service for Job 187 (TypeB), time=45ms
+[2025-11-24 19:06:31.549] [DEBUG] Queue 1: Starting service for Job 198 (TypeB), time=1851ms
+[2025-11-24 19:06:31.552] [DEBUG] Queue 0: Job 197 (TypeA) completed service #1
+[2025-11-24 19:06:31.552] [ERROR] Job 197 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:31.554] [ERROR] Job 205 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.558] [DEBUG] Queue 2: Job 187 (TypeB) completed service #2
+[2025-11-24 19:06:31.558] [DEBUG] Job 187 (TypeB) completed after 2 services
+[2025-11-24 19:06:31.567] [DEBUG] Queue 1: Job 198 (TypeB) completed service #1
+[2025-11-24 19:06:31.567] [INFO] Job 198 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:31.582] [DEBUG] Queue 1: Starting service for Job 199 (TypeB), time=2379ms
+[2025-11-24 19:06:31.588] [DEBUG] Job 206 (TypeA) -> Queue 1
+[2025-11-24 19:06:31.616] [DEBUG] Queue 2: Starting service for Job 190 (TypeB), time=1533ms
+[2025-11-24 19:06:31.618] [ERROR] Job 207 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:31.630] [DEBUG] Queue 1: Job 199 (TypeB) completed service #1
+[2025-11-24 19:06:31.631] [DEBUG] Job 199 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.634] [DEBUG] Queue 0: Starting service for Job 201 (TypeC), time=1591ms
+[2025-11-24 19:06:31.647] [DEBUG] Queue 2: Job 190 (TypeB) completed service #2
+[2025-11-24 19:06:31.647] [DEBUG] Job 190 (TypeB) completed after 2 services
+[2025-11-24 19:06:31.652] [DEBUG] Job 208 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.663] [DEBUG] Queue 0: Job 201 (TypeC) completed service #1
+[2025-11-24 19:06:31.663] [DEBUG] Job 201 (TypeC) completed after 1 services
+[2025-11-24 19:06:31.679] [DEBUG] Job 209 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.710] [DEBUG] Job 210 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.732] [DEBUG] Queue 0: Starting service for Job 204 (TypeA), time=1911ms
+[2025-11-24 19:06:31.742] [DEBUG] Job 211 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.758] [DEBUG] Queue 0: Job 204 (TypeA) completed service #1
+[2025-11-24 19:06:31.758] [ERROR] Job 204 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:31.774] [DEBUG] Job 212 (TypeB) -> Queue 0
+[2025-11-24 19:06:31.782] [DEBUG] Queue 2: Starting service for Job 198 (TypeB), time=686ms
+[2025-11-24 19:06:31.799] [DEBUG] Queue 1: Starting service for Job 206 (TypeA), time=510ms
+[2025-11-24 19:06:31.805] [DEBUG] Job 213 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.808] [DEBUG] Queue 2: Job 198 (TypeB) completed service #2
+[2025-11-24 19:06:31.808] [DEBUG] Job 198 (TypeB) completed after 2 services
+[2025-11-24 19:06:31.817] [DEBUG] Queue 1: Job 206 (TypeA) completed service #1
+[2025-11-24 19:06:31.817] [DEBUG] Job 206 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.835] [DEBUG] Job 214 (TypeA) -> Queue 1
+[2025-11-24 19:06:31.865] [DEBUG] Queue 1: Starting service for Job 208 (TypeB), time=3120ms
+[2025-11-24 19:06:31.881] [DEBUG] Queue 0: Starting service for Job 209 (TypeA), time=1378ms
+[2025-11-24 19:06:31.901] [DEBUG] Job 215 (TypeB) -> Queue 1
+[2025-11-24 19:06:31.930] [DEBUG] Queue 1: Job 208 (TypeB) completed service #1
+[2025-11-24 19:06:31.930] [DEBUG] Job 208 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.931] [DEBUG] Queue 1: Starting service for Job 210 (TypeB), time=3177ms
+[2025-11-24 19:06:31.953] [DEBUG] Queue 0: Job 209 (TypeA) completed service #1
+[2025-11-24 19:06:31.953] [DEBUG] Job 209 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.953] [DEBUG] Queue 0: Starting service for Job 211 (TypeA), time=2516ms
+[2025-11-24 19:06:31.959] [DEBUG] Job 216 (TypeA) -> Queue 0
+[2025-11-24 19:06:31.992] [DEBUG] Queue 1: Job 210 (TypeB) completed service #1
+[2025-11-24 19:06:31.992] [DEBUG] Job 210 (TypeB) completed after 1 services
+[2025-11-24 19:06:31.996] [DEBUG] Queue 0: Job 211 (TypeA) completed service #1
+[2025-11-24 19:06:31.996] [DEBUG] Job 211 (TypeA) completed after 1 services
+[2025-11-24 19:06:31.997] [DEBUG] Queue 0: Starting service for Job 212 (TypeB), time=1500ms
+[2025-11-24 19:06:32.001] [DEBUG] Job 217 (TypeB) -> Queue 0
+[2025-11-24 19:06:32.015] [DEBUG] Queue 1: Starting service for Job 213 (TypeB), time=2669ms
+[2025-11-24 19:06:32.025] [DEBUG] Queue 0: Job 212 (TypeB) completed service #1
+[2025-11-24 19:06:32.025] [DEBUG] Job 212 (TypeB) completed after 1 services
+[2025-11-24 19:06:32.034] [DEBUG] Job 218 (TypeA) -> Queue 1
+[2025-11-24 19:06:32.052] [DEBUG] Queue 1: Job 213 (TypeB) completed service #1
+[2025-11-24 19:06:32.052] [DEBUG] Job 213 (TypeB) completed after 1 services
+[2025-11-24 19:06:32.052] [DEBUG] Queue 1: Starting service for Job 214 (TypeA), time=7232ms
+[2025-11-24 19:06:32.072] [ERROR] Job 219 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.099] [DEBUG] Job 220 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.135] [DEBUG] Job 221 (TypeC) -> Queue 1
+[2025-11-24 19:06:32.164] [DEBUG] Queue 0: Starting service for Job 216 (TypeA), time=1943ms
+[2025-11-24 19:06:32.168] [DEBUG] Queue 1: Job 214 (TypeA) completed service #1
+[2025-11-24 19:06:32.168] [ERROR] Job 214 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:32.169] [DEBUG] Queue 1: Starting service for Job 215 (TypeB), time=2739ms
+[2025-11-24 19:06:32.173] [ERROR] Job 222 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.195] [DEBUG] Queue 0: Job 216 (TypeA) completed service #1
+[2025-11-24 19:06:32.195] [DEBUG] Job 216 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.201] [DEBUG] Job 223 (TypeA) -> Queue 1
+[2025-11-24 19:06:32.214] [DEBUG] Queue 0: Starting service for Job 217 (TypeB), time=1500ms
+[2025-11-24 19:06:32.217] [DEBUG] Queue 1: Job 215 (TypeB) completed service #1
+[2025-11-24 19:06:32.217] [DEBUG] Job 215 (TypeB) completed after 1 services
+[2025-11-24 19:06:32.247] [ERROR] Job 224 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.252] [DEBUG] Queue 1: Starting service for Job 218 (TypeA), time=522ms
+[2025-11-24 19:06:32.255] [DEBUG] Queue 0: Job 217 (TypeB) completed service #1
+[2025-11-24 19:06:32.255] [DEBUG] Job 217 (TypeB) completed after 1 services
+[2025-11-24 19:06:32.278] [DEBUG] Job 225 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.279] [DEBUG] Queue 1: Job 218 (TypeA) completed service #1
+[2025-11-24 19:06:32.279] [INFO] Job 218 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:32.314] [DEBUG] Queue 0: Starting service for Job 220 (TypeA), time=2690ms
+[2025-11-24 19:06:32.318] [DEBUG] Job 226 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.347] [DEBUG] Queue 1: Starting service for Job 221 (TypeC), time=2982ms
+[2025-11-24 19:06:32.381] [DEBUG] Queue 0: Job 220 (TypeA) completed service #1
+[2025-11-24 19:06:32.381] [ERROR] Job 220 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:32.466] [ERROR] Job 227 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.472] [DEBUG] Queue 1: Job 221 (TypeC) completed service #1
+[2025-11-24 19:06:32.473] [DEBUG] Job 221 (TypeC) completed after 1 services
+[2025-11-24 19:06:32.473] [DEBUG] Queue 1: Starting service for Job 223 (TypeA), time=887ms
+[2025-11-24 19:06:32.480] [DEBUG] Queue 0: Starting service for Job 225 (TypeA), time=2222ms
+[2025-11-24 19:06:32.480] [DEBUG] Queue 2: Starting service for Job 218 (TypeA), time=1290ms
+[2025-11-24 19:06:32.499] [ERROR] Job 228 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.508] [DEBUG] Queue 1: Job 223 (TypeA) completed service #1
+[2025-11-24 19:06:32.508] [DEBUG] Job 223 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.511] [DEBUG] Queue 2: Job 218 (TypeA) completed service #2
+[2025-11-24 19:06:32.511] [DEBUG] Job 218 (TypeA) completed after 2 services
+[2025-11-24 19:06:32.534] [DEBUG] Queue 0: Job 225 (TypeA) completed service #1
+[2025-11-24 19:06:32.534] [DEBUG] Job 225 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.534] [DEBUG] Queue 0: Starting service for Job 226 (TypeA), time=1684ms
+[2025-11-24 19:06:32.538] [DEBUG] Job 229 (TypeB) -> Queue 0
+[2025-11-24 19:06:32.578] [DEBUG] Queue 0: Job 226 (TypeA) completed service #1
+[2025-11-24 19:06:32.578] [DEBUG] Job 226 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.583] [ERROR] Job 230 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.615] [DEBUG] Job 231 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.648] [ERROR] Job 232 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.682] [DEBUG] Job 233 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.717] [DEBUG] Job 234 (TypeC) -> Queue 1
+[2025-11-24 19:06:32.747] [DEBUG] Queue 0: Starting service for Job 229 (TypeB), time=1500ms
+[2025-11-24 19:06:32.751] [DEBUG] Job 235 (TypeB) -> Queue 1
+[2025-11-24 19:06:32.781] [DEBUG] Queue 0: Job 229 (TypeB) completed service #1
+[2025-11-24 19:06:32.781] [ERROR] Job 229 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:32.785] [DEBUG] Job 236 (TypeC) -> Queue 1
+[2025-11-24 19:06:32.828] [DEBUG] Job 237 (TypeC) -> Queue 1
+[2025-11-24 19:06:32.829] [DEBUG] Queue 0: Starting service for Job 231 (TypeA), time=1174ms
+[2025-11-24 19:06:32.859] [DEBUG] Job 238 (TypeC) -> Queue 1
+[2025-11-24 19:06:32.863] [DEBUG] Queue 0: Job 231 (TypeA) completed service #1
+[2025-11-24 19:06:32.864] [DEBUG] Job 231 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.880] [ERROR] Job 239 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.896] [DEBUG] Queue 0: Starting service for Job 233 (TypeA), time=2551ms
+[2025-11-24 19:06:32.914] [DEBUG] Job 240 (TypeA) -> Queue 0
+[2025-11-24 19:06:32.929] [DEBUG] Queue 1: Starting service for Job 234 (TypeC), time=3096ms
+[2025-11-24 19:06:32.947] [DEBUG] Queue 0: Job 233 (TypeA) completed service #1
+[2025-11-24 19:06:32.947] [DEBUG] Job 233 (TypeA) completed after 1 services
+[2025-11-24 19:06:32.950] [ERROR] Job 241 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:32.981] [DEBUG] Queue 1: Job 234 (TypeC) completed service #1
+[2025-11-24 19:06:32.981] [DEBUG] Job 234 (TypeC) completed after 1 services
+[2025-11-24 19:06:32.981] [DEBUG] Queue 1: Starting service for Job 235 (TypeB), time=3442ms
+[2025-11-24 19:06:32.984] [ERROR] Job 242 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:33.010] [DEBUG] Job 243 (TypeB) -> Queue 1
+[2025-11-24 19:06:33.049] [DEBUG] Queue 1: Job 235 (TypeB) completed service #1
+[2025-11-24 19:06:33.049] [DEBUG] Job 235 (TypeB) completed after 1 services
+[2025-11-24 19:06:33.049] [DEBUG] Queue 1: Starting service for Job 236 (TypeC), time=3481ms
+[2025-11-24 19:06:33.054] [DEBUG] Job 244 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.095] [DEBUG] Job 245 (TypeA) -> Queue 1
+[2025-11-24 19:06:33.100] [DEBUG] Queue 1: Job 236 (TypeC) completed service #1
+[2025-11-24 19:06:33.100] [DEBUG] Job 236 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.100] [DEBUG] Queue 1: Starting service for Job 237 (TypeC), time=2229ms
+[2025-11-24 19:06:33.116] [DEBUG] Job 246 (TypeA) -> Queue 1
+[2025-11-24 19:06:33.129] [DEBUG] Queue 0: Starting service for Job 240 (TypeA), time=2397ms
+[2025-11-24 19:06:33.146] [DEBUG] Queue 1: Job 237 (TypeC) completed service #1
+[2025-11-24 19:06:33.146] [DEBUG] Job 237 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.147] [DEBUG] Queue 1: Starting service for Job 238 (TypeC), time=2229ms
+[2025-11-24 19:06:33.151] [DEBUG] Job 247 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.179] [DEBUG] Queue 0: Job 240 (TypeA) completed service #1
+[2025-11-24 19:06:33.180] [DEBUG] Job 240 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.183] [ERROR] Job 248 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:33.197] [DEBUG] Queue 1: Job 238 (TypeC) completed service #1
+[2025-11-24 19:06:33.197] [DEBUG] Job 238 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.214] [DEBUG] Job 249 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.228] [DEBUG] Queue 1: Starting service for Job 243 (TypeB), time=2197ms
+[2025-11-24 19:06:33.248] [DEBUG] Job 250 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.261] [DEBUG] Queue 0: Starting service for Job 244 (TypeA), time=1281ms
+[2025-11-24 19:06:33.279] [DEBUG] Queue 1: Job 243 (TypeB) completed service #1
+[2025-11-24 19:06:33.279] [DEBUG] Job 243 (TypeB) completed after 1 services
+[2025-11-24 19:06:33.287] [DEBUG] Job 251 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.290] [DEBUG] Queue 0: Job 244 (TypeA) completed service #1
+[2025-11-24 19:06:33.290] [DEBUG] Job 244 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.312] [DEBUG] Queue 1: Starting service for Job 245 (TypeA), time=38ms
+[2025-11-24 19:06:33.327] [DEBUG] Job 252 (TypeB) -> Queue 0
+[2025-11-24 19:06:33.333] [DEBUG] Queue 1: Job 245 (TypeA) completed service #1
+[2025-11-24 19:06:33.333] [DEBUG] Job 245 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.333] [DEBUG] Queue 1: Starting service for Job 246 (TypeA), time=5074ms
+[2025-11-24 19:06:33.358] [DEBUG] Job 253 (TypeB) -> Queue 1
+[2025-11-24 19:06:33.362] [DEBUG] Queue 0: Starting service for Job 247 (TypeA), time=1795ms
+[2025-11-24 19:06:33.380] [DEBUG] Job 254 (TypeB) -> Queue 1
+[2025-11-24 19:06:33.382] [DEBUG] Queue 0: Job 247 (TypeA) completed service #1
+[2025-11-24 19:06:33.382] [ERROR] Job 247 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:33.413] [DEBUG] Queue 1: Job 246 (TypeA) completed service #1
+[2025-11-24 19:06:33.413] [INFO] Job 246 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 19:06:33.418] [DEBUG] Job 255 (TypeC) -> Queue 0
+[2025-11-24 19:06:33.427] [DEBUG] Queue 0: Starting service for Job 249 (TypeA), time=2385ms
+[2025-11-24 19:06:33.446] [DEBUG] Job 256 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.479] [DEBUG] Queue 0: Job 249 (TypeA) completed service #1
+[2025-11-24 19:06:33.479] [DEBUG] Job 249 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.479] [DEBUG] Queue 0: Starting service for Job 250 (TypeA), time=2167ms
+[2025-11-24 19:06:33.483] [ERROR] Job 257 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:33.505] [DEBUG] Queue 0: Job 250 (TypeA) completed service #1
+[2025-11-24 19:06:33.505] [DEBUG] Job 250 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.506] [DEBUG] Queue 0: Starting service for Job 251 (TypeA), time=2696ms
+[2025-11-24 19:06:33.510] [DEBUG] Job 258 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.547] [DEBUG] Job 259 (TypeA) -> Queue 1
+[2025-11-24 19:06:33.561] [DEBUG] Queue 1: Starting service for Job 253 (TypeB), time=3028ms
+[2025-11-24 19:06:33.564] [DEBUG] Queue 0: Job 251 (TypeA) completed service #1
+[2025-11-24 19:06:33.564] [DEBUG] Job 251 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.564] [DEBUG] Queue 0: Starting service for Job 252 (TypeB), time=1500ms
+[2025-11-24 19:06:33.569] [DEBUG] Job 260 (TypeC) -> Queue 0
+[2025-11-24 19:06:33.598] [DEBUG] Queue 1: Job 253 (TypeB) completed service #1
+[2025-11-24 19:06:33.598] [DEBUG] Job 253 (TypeB) completed after 1 services
+[2025-11-24 19:06:33.598] [DEBUG] Queue 1: Starting service for Job 254 (TypeB), time=1516ms
+[2025-11-24 19:06:33.602] [DEBUG] Queue 0: Job 252 (TypeB) completed service #1
+[2025-11-24 19:06:33.602] [DEBUG] Job 252 (TypeB) completed after 1 services
+[2025-11-24 19:06:33.606] [DEBUG] Job 261 (TypeC) -> Queue 0
+[2025-11-24 19:06:33.627] [DEBUG] Queue 2: Starting service for Job 246 (TypeA), time=1675ms
+[2025-11-24 19:06:33.627] [DEBUG] Queue 0: Starting service for Job 255 (TypeC), time=3436ms
+[2025-11-24 19:06:33.631] [DEBUG] Queue 1: Job 254 (TypeB) completed service #1
+[2025-11-24 19:06:33.631] [DEBUG] Job 254 (TypeB) completed after 1 services
+[2025-11-24 19:06:33.634] [ERROR] Job 262 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:33.645] [DEBUG] Queue 2: Job 246 (TypeA) completed service #2
+[2025-11-24 19:06:33.645] [DEBUG] Job 246 (TypeA) completed after 2 services
+[2025-11-24 19:06:33.665] [DEBUG] Job 263 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.681] [DEBUG] Queue 0: Job 255 (TypeC) completed service #1
+[2025-11-24 19:06:33.681] [DEBUG] Job 255 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.682] [DEBUG] Queue 0: Starting service for Job 256 (TypeA), time=1690ms
+[2025-11-24 19:06:33.698] [DEBUG] Job 264 (TypeA) -> Queue 1
+[2025-11-24 19:06:33.746] [DEBUG] Queue 0: Job 256 (TypeA) completed service #1
+[2025-11-24 19:06:33.746] [DEBUG] Job 256 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.746] [DEBUG] Queue 0: Starting service for Job 258 (TypeA), time=2212ms
+[2025-11-24 19:06:33.760] [DEBUG] Queue 1: Starting service for Job 259 (TypeA), time=458ms
+[2025-11-24 19:06:33.784] [DEBUG] Job 265 (TypeC) -> Queue 0
+[2025-11-24 19:06:33.830] [DEBUG] Queue 0: Job 258 (TypeA) completed service #1
+[2025-11-24 19:06:33.830] [ERROR] Job 258 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:33.831] [DEBUG] Queue 0: Starting service for Job 260 (TypeC), time=2295ms
+[2025-11-24 19:06:33.835] [DEBUG] Queue 1: Job 259 (TypeA) completed service #1
+[2025-11-24 19:06:33.835] [ERROR] Job 259 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:33.838] [DEBUG] Job 266 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.867] [DEBUG] Queue 0: Job 260 (TypeC) completed service #1
+[2025-11-24 19:06:33.867] [DEBUG] Job 260 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.867] [DEBUG] Queue 0: Starting service for Job 261 (TypeC), time=3291ms
+[2025-11-24 19:06:33.895] [ERROR] Job 267 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:33.910] [DEBUG] Queue 1: Starting service for Job 264 (TypeA), time=3186ms
+[2025-11-24 19:06:33.926] [DEBUG] Queue 0: Job 261 (TypeC) completed service #1
+[2025-11-24 19:06:33.926] [DEBUG] Job 261 (TypeC) completed after 1 services
+[2025-11-24 19:06:33.926] [DEBUG] Queue 0: Starting service for Job 263 (TypeA), time=2463ms
+[2025-11-24 19:06:33.930] [DEBUG] Job 268 (TypeC) -> Queue 0
+[2025-11-24 19:06:33.959] [DEBUG] Job 269 (TypeA) -> Queue 0
+[2025-11-24 19:06:33.977] [DEBUG] Queue 1: Job 264 (TypeA) completed service #1
+[2025-11-24 19:06:33.977] [DEBUG] Job 264 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.979] [DEBUG] Queue 0: Job 263 (TypeA) completed service #1
+[2025-11-24 19:06:33.979] [DEBUG] Job 263 (TypeA) completed after 1 services
+[2025-11-24 19:06:33.992] [DEBUG] Queue 0: Starting service for Job 265 (TypeC), time=2958ms
+[2025-11-24 19:06:33.996] [DEBUG] Job 270 (TypeB) -> Queue 0
+[2025-11-24 19:06:34.027] [ERROR] Job 271 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.043] [DEBUG] Queue 0: Job 265 (TypeC) completed service #1
+[2025-11-24 19:06:34.043] [DEBUG] Job 265 (TypeC) completed after 1 services
+[2025-11-24 19:06:34.059] [DEBUG] Queue 0: Starting service for Job 266 (TypeA), time=1400ms
+[2025-11-24 19:06:34.064] [DEBUG] Job 272 (TypeC) -> Queue 0
+[2025-11-24 19:06:34.085] [DEBUG] Queue 0: Job 266 (TypeA) completed service #1
+[2025-11-24 19:06:34.085] [DEBUG] Job 266 (TypeA) completed after 1 services
+[2025-11-24 19:06:34.088] [DEBUG] Job 273 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.114] [DEBUG] Job 274 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.141] [DEBUG] Queue 0: Starting service for Job 268 (TypeC), time=2155ms
+[2025-11-24 19:06:34.161] [DEBUG] Job 275 (TypeC) -> Queue 1
+[2025-11-24 19:06:34.176] [DEBUG] Queue 0: Job 268 (TypeC) completed service #1
+[2025-11-24 19:06:34.176] [DEBUG] Job 268 (TypeC) completed after 1 services
+[2025-11-24 19:06:34.176] [DEBUG] Queue 0: Starting service for Job 269 (TypeA), time=1906ms
+[2025-11-24 19:06:34.195] [ERROR] Job 276 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.207] [DEBUG] Queue 0: Job 269 (TypeA) completed service #1
+[2025-11-24 19:06:34.207] [DEBUG] Job 269 (TypeA) completed after 1 services
+[2025-11-24 19:06:34.210] [DEBUG] Queue 0: Starting service for Job 270 (TypeB), time=1500ms
+[2025-11-24 19:06:34.224] [DEBUG] Job 277 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.239] [DEBUG] Queue 0: Job 270 (TypeB) completed service #1
+[2025-11-24 19:06:34.239] [ERROR] Job 270 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:34.260] [DEBUG] Job 278 (TypeA) -> Queue 0
+[2025-11-24 19:06:34.275] [DEBUG] Queue 0: Starting service for Job 272 (TypeC), time=2949ms
+[2025-11-24 19:06:34.286] [ERROR] Job 279 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.293] [DEBUG] Queue 1: Starting service for Job 273 (TypeB), time=1937ms
+[2025-11-24 19:06:34.318] [DEBUG] Queue 0: Job 272 (TypeC) completed service #1
+[2025-11-24 19:06:34.318] [DEBUG] Job 272 (TypeC) completed after 1 services
+[2025-11-24 19:06:34.321] [DEBUG] Job 280 (TypeB) -> Queue 0
+[2025-11-24 19:06:34.327] [DEBUG] Queue 1: Job 273 (TypeB) completed service #1
+[2025-11-24 19:06:34.327] [INFO] Job 273 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:34.327] [DEBUG] Queue 1: Starting service for Job 274 (TypeB), time=2294ms
+[2025-11-24 19:06:34.350] [DEBUG] Job 281 (TypeA) -> Queue 1
+[2025-11-24 19:06:34.377] [DEBUG] Queue 1: Job 274 (TypeB) completed service #1
+[2025-11-24 19:06:34.377] [DEBUG] Job 274 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.378] [DEBUG] Queue 1: Starting service for Job 275 (TypeC), time=2840ms
+[2025-11-24 19:06:34.380] [DEBUG] Job 282 (TypeA) -> Queue 1
+[2025-11-24 19:06:34.414] [DEBUG] Queue 1: Job 275 (TypeC) completed service #1
+[2025-11-24 19:06:34.414] [DEBUG] Job 275 (TypeC) completed after 1 services
+[2025-11-24 19:06:34.417] [DEBUG] Job 283 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.424] [DEBUG] Queue 1: Starting service for Job 277 (TypeB), time=3473ms
+[2025-11-24 19:06:34.441] [ERROR] Job 284 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.474] [DEBUG] Queue 0: Starting service for Job 278 (TypeA), time=2401ms
+[2025-11-24 19:06:34.476] [DEBUG] Queue 1: Job 277 (TypeB) completed service #1
+[2025-11-24 19:06:34.476] [DEBUG] Job 277 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.481] [DEBUG] Job 285 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.509] [DEBUG] Job 286 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.528] [DEBUG] Queue 0: Job 278 (TypeA) completed service #1
+[2025-11-24 19:06:34.528] [DEBUG] Job 278 (TypeA) completed after 1 services
+[2025-11-24 19:06:34.528] [DEBUG] Queue 0: Starting service for Job 280 (TypeB), time=1500ms
+[2025-11-24 19:06:34.540] [DEBUG] Job 287 (TypeA) -> Queue 0
+[2025-11-24 19:06:34.541] [DEBUG] Queue 2: Starting service for Job 273 (TypeB), time=550ms
+[2025-11-24 19:06:34.556] [DEBUG] Queue 0: Job 280 (TypeB) completed service #1
+[2025-11-24 19:06:34.556] [DEBUG] Job 280 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.559] [DEBUG] Queue 1: Starting service for Job 281 (TypeA), time=1296ms
+[2025-11-24 19:06:34.567] [DEBUG] Job 288 (TypeA) -> Queue 0
+[2025-11-24 19:06:34.569] [DEBUG] Queue 2: Job 273 (TypeB) completed service #2
+[2025-11-24 19:06:34.569] [DEBUG] Job 273 (TypeB) completed after 2 services
+[2025-11-24 19:06:34.587] [DEBUG] Queue 1: Job 281 (TypeA) completed service #1
+[2025-11-24 19:06:34.587] [DEBUG] Job 281 (TypeA) completed after 1 services
+[2025-11-24 19:06:34.591] [DEBUG] Queue 1: Starting service for Job 282 (TypeA), time=5106ms
+[2025-11-24 19:06:34.608] [DEBUG] Job 289 (TypeC) -> Queue 0
+[2025-11-24 19:06:34.629] [ERROR] Job 290 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.667] [DEBUG] Queue 1: Job 282 (TypeA) completed service #1
+[2025-11-24 19:06:34.667] [ERROR] Job 282 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:34.667] [DEBUG] Queue 1: Starting service for Job 283 (TypeB), time=4164ms
+[2025-11-24 19:06:34.674] [DEBUG] Job 291 (TypeA) -> Queue 0
+[2025-11-24 19:06:34.710] [DEBUG] Job 292 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.743] [DEBUG] Queue 0: Starting service for Job 287 (TypeA), time=2171ms
+[2025-11-24 19:06:34.747] [DEBUG] Queue 1: Job 283 (TypeB) completed service #1
+[2025-11-24 19:06:34.747] [DEBUG] Job 283 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.747] [DEBUG] Queue 1: Starting service for Job 285 (TypeB), time=2461ms
+[2025-11-24 19:06:34.749] [ERROR] Job 293 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.781] [DEBUG] Job 294 (TypeC) -> Queue 1
+[2025-11-24 19:06:34.794] [DEBUG] Queue 0: Job 287 (TypeA) completed service #1
+[2025-11-24 19:06:34.794] [ERROR] Job 287 (TypeA) REJECTED: No path defined from Queue 0 to Queue 2
+[2025-11-24 19:06:34.795] [DEBUG] Queue 0: Starting service for Job 288 (TypeA), time=2934ms
+[2025-11-24 19:06:34.798] [DEBUG] Queue 1: Job 285 (TypeB) completed service #1
+[2025-11-24 19:06:34.798] [DEBUG] Job 285 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.798] [DEBUG] Queue 1: Starting service for Job 286 (TypeB), time=4151ms
+[2025-11-24 19:06:34.802] [DEBUG] Job 295 (TypeA) -> Queue 1
+[2025-11-24 19:06:34.840] [DEBUG] Queue 0: Job 288 (TypeA) completed service #1
+[2025-11-24 19:06:34.840] [DEBUG] Job 288 (TypeA) completed after 1 services
+[2025-11-24 19:06:34.840] [DEBUG] Queue 0: Starting service for Job 289 (TypeC), time=2565ms
+[2025-11-24 19:06:34.849] [DEBUG] Job 296 (TypeC) -> Queue 1
+[2025-11-24 19:06:34.852] [DEBUG] Queue 1: Job 286 (TypeB) completed service #1
+[2025-11-24 19:06:34.852] [DEBUG] Job 286 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.886] [DEBUG] Queue 0: Job 289 (TypeC) completed service #1
+[2025-11-24 19:06:34.886] [DEBUG] Job 289 (TypeC) completed after 1 services
+[2025-11-24 19:06:34.889] [DEBUG] Job 297 (TypeB) -> Queue 1
+[2025-11-24 19:06:34.892] [DEBUG] Queue 0: Starting service for Job 291 (TypeA), time=2074ms
+[2025-11-24 19:06:34.917] [DEBUG] Job 298 (TypeC) -> Queue 1
+[2025-11-24 19:06:34.919] [DEBUG] Queue 0: Job 291 (TypeA) completed service #1
+[2025-11-24 19:06:34.919] [ERROR] Job 291 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:34.923] [DEBUG] Queue 1: Starting service for Job 292 (TypeB), time=2520ms
+[2025-11-24 19:06:34.949] [DEBUG] Job 299 (TypeA) -> Queue 0
+[2025-11-24 19:06:34.960] [DEBUG] Queue 1: Job 292 (TypeB) completed service #1
+[2025-11-24 19:06:34.960] [DEBUG] Job 292 (TypeB) completed after 1 services
+[2025-11-24 19:06:34.974] [ERROR] Job 300 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:34.990] [DEBUG] Queue 1: Starting service for Job 294 (TypeC), time=3209ms
+[2025-11-24 19:06:35.011] [DEBUG] Job 301 (TypeB) -> Queue 0
+[2025-11-24 19:06:35.042] [DEBUG] Job 302 (TypeC) -> Queue 0
+[2025-11-24 19:06:35.059] [DEBUG] Queue 1: Job 294 (TypeC) completed service #1
+[2025-11-24 19:06:35.059] [DEBUG] Job 294 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.059] [DEBUG] Queue 1: Starting service for Job 295 (TypeA), time=6070ms
+[2025-11-24 19:06:35.073] [DEBUG] Job 303 (TypeB) -> Queue 0
+[2025-11-24 19:06:35.103] [ERROR] Job 304 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:35.135] [DEBUG] Job 305 (TypeA) -> Queue 1
+[2025-11-24 19:06:35.148] [DEBUG] Queue 1: Job 295 (TypeA) completed service #1
+[2025-11-24 19:06:35.148] [DEBUG] Job 295 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.148] [DEBUG] Queue 1: Starting service for Job 296 (TypeC), time=2740ms
+[2025-11-24 19:06:35.156] [DEBUG] Queue 0: Starting service for Job 299 (TypeA), time=2007ms
+[2025-11-24 19:06:35.164] [DEBUG] Job 306 (TypeB) -> Queue 1
+[2025-11-24 19:06:35.177] [DEBUG] Queue 0: Job 299 (TypeA) completed service #1
+[2025-11-24 19:06:35.177] [DEBUG] Job 299 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.197] [DEBUG] Queue 1: Job 296 (TypeC) completed service #1
+[2025-11-24 19:06:35.197] [DEBUG] Job 296 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.197] [DEBUG] Queue 1: Starting service for Job 297 (TypeB), time=1899ms
+[2025-11-24 19:06:35.200] [DEBUG] Job 307 (TypeB) -> Queue 1
+[2025-11-24 19:06:35.223] [DEBUG] Queue 0: Starting service for Job 301 (TypeB), time=1500ms
+[2025-11-24 19:06:35.227] [DEBUG] Queue 1: Job 297 (TypeB) completed service #1
+[2025-11-24 19:06:35.227] [DEBUG] Job 297 (TypeB) completed after 1 services
+[2025-11-24 19:06:35.227] [DEBUG] Queue 1: Starting service for Job 298 (TypeC), time=3409ms
+[2025-11-24 19:06:35.232] [DEBUG] Job 308 (TypeB) -> Queue 1
+[2025-11-24 19:06:35.259] [DEBUG] Queue 0: Job 301 (TypeB) completed service #1
+[2025-11-24 19:06:35.259] [DEBUG] Job 301 (TypeB) completed after 1 services
+[2025-11-24 19:06:35.259] [DEBUG] Queue 0: Starting service for Job 302 (TypeC), time=1622ms
+[2025-11-24 19:06:35.262] [DEBUG] Job 309 (TypeA) -> Queue 0
+[2025-11-24 19:06:35.293] [DEBUG] Queue 1: Job 298 (TypeC) completed service #1
+[2025-11-24 19:06:35.293] [DEBUG] Job 298 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.296] [DEBUG] Queue 0: Job 302 (TypeC) completed service #1
+[2025-11-24 19:06:35.296] [DEBUG] Job 302 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.297] [DEBUG] Queue 0: Starting service for Job 303 (TypeB), time=1500ms
+[2025-11-24 19:06:35.300] [DEBUG] Job 310 (TypeB) -> Queue 0
+[2025-11-24 19:06:35.324] [DEBUG] Queue 0: Job 303 (TypeB) completed service #1
+[2025-11-24 19:06:35.324] [DEBUG] Job 303 (TypeB) completed after 1 services
+[2025-11-24 19:06:35.333] [DEBUG] Job 311 (TypeC) -> Queue 0
+[2025-11-24 19:06:35.339] [DEBUG] Queue 1: Starting service for Job 305 (TypeA), time=4514ms
+[2025-11-24 19:06:35.372] [DEBUG] Job 312 (TypeC) -> Queue 0
+[2025-11-24 19:06:35.401] [DEBUG] Job 313 (TypeB) -> Queue 0
+[2025-11-24 19:06:35.414] [DEBUG] Queue 1: Job 305 (TypeA) completed service #1
+[2025-11-24 19:06:35.414] [DEBUG] Job 305 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.415] [DEBUG] Queue 1: Starting service for Job 306 (TypeB), time=2892ms
+[2025-11-24 19:06:35.433] [DEBUG] Job 314 (TypeC) -> Queue 0
+[2025-11-24 19:06:35.462] [DEBUG] Queue 1: Job 306 (TypeB) completed service #1
+[2025-11-24 19:06:35.462] [INFO] Job 306 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:35.463] [DEBUG] Queue 1: Starting service for Job 307 (TypeB), time=2975ms
+[2025-11-24 19:06:35.466] [ERROR] Job 315 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:35.472] [DEBUG] Queue 0: Starting service for Job 309 (TypeA), time=1552ms
+[2025-11-24 19:06:35.491] [DEBUG] Job 316 (TypeC) -> Queue 1
+[2025-11-24 19:06:35.541] [DEBUG] Queue 1: Job 307 (TypeB) completed service #1
+[2025-11-24 19:06:35.541] [DEBUG] Job 307 (TypeB) completed after 1 services
+[2025-11-24 19:06:35.541] [DEBUG] Queue 1: Starting service for Job 308 (TypeB), time=2906ms
+[2025-11-24 19:06:35.555] [DEBUG] Queue 0: Job 309 (TypeA) completed service #1
+[2025-11-24 19:06:35.555] [DEBUG] Job 309 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.555] [DEBUG] Queue 0: Starting service for Job 310 (TypeB), time=1500ms
+[2025-11-24 19:06:35.595] [DEBUG] Job 317 (TypeA) -> Queue 1
+[2025-11-24 19:06:35.595] [DEBUG] Queue 1: Job 308 (TypeB) completed service #1
+[2025-11-24 19:06:35.595] [INFO] Job 308 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:35.598] [DEBUG] Queue 0: Job 310 (TypeB) completed service #1
+[2025-11-24 19:06:35.598] [ERROR] Job 310 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:35.599] [DEBUG] Queue 0: Starting service for Job 311 (TypeC), time=3126ms
+[2025-11-24 19:06:35.649] [DEBUG] Queue 0: Job 311 (TypeC) completed service #1
+[2025-11-24 19:06:35.649] [DEBUG] Job 311 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.650] [DEBUG] Queue 0: Starting service for Job 312 (TypeC), time=2370ms
+[2025-11-24 19:06:35.653] [DEBUG] Job 318 (TypeA) -> Queue 1
+[2025-11-24 19:06:35.671] [DEBUG] Queue 2: Starting service for Job 306 (TypeB), time=2118ms
+[2025-11-24 19:06:35.681] [DEBUG] Job 319 (TypeA) -> Queue 0
+[2025-11-24 19:06:35.691] [DEBUG] Queue 0: Job 312 (TypeC) completed service #1
+[2025-11-24 19:06:35.691] [DEBUG] Job 312 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.691] [DEBUG] Queue 0: Starting service for Job 313 (TypeB), time=1500ms
+[2025-11-24 19:06:35.711] [DEBUG] Queue 2: Job 306 (TypeB) completed service #2
+[2025-11-24 19:06:35.711] [DEBUG] Job 306 (TypeB) completed after 2 services
+[2025-11-24 19:06:35.714] [DEBUG] Job 320 (TypeC) -> Queue 1
+[2025-11-24 19:06:35.721] [DEBUG] Queue 1: Starting service for Job 316 (TypeC), time=2879ms
+[2025-11-24 19:06:35.724] [DEBUG] Queue 0: Job 313 (TypeB) completed service #1
+[2025-11-24 19:06:35.724] [ERROR] Job 313 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:35.724] [DEBUG] Queue 0: Starting service for Job 314 (TypeC), time=3030ms
+[2025-11-24 19:06:35.739] [ERROR] Job 321 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:35.755] [DEBUG] Queue 1: Job 316 (TypeC) completed service #1
+[2025-11-24 19:06:35.755] [DEBUG] Job 316 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.773] [DEBUG] Queue 0: Job 314 (TypeC) completed service #1
+[2025-11-24 19:06:35.773] [DEBUG] Job 314 (TypeC) completed after 1 services
+[2025-11-24 19:06:35.775] [ERROR] Job 322 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:35.804] [DEBUG] Queue 1: Starting service for Job 317 (TypeA), time=8235ms
+[2025-11-24 19:06:35.804] [DEBUG] Queue 2: Starting service for Job 308 (TypeB), time=3051ms
+[2025-11-24 19:06:35.807] [DEBUG] Job 323 (TypeC) -> Queue 0
+[2025-11-24 19:06:35.841] [DEBUG] Job 324 (TypeC) -> Queue 1
+[2025-11-24 19:06:35.847] [DEBUG] Queue 2: Job 308 (TypeB) completed service #2
+[2025-11-24 19:06:35.847] [DEBUG] Job 308 (TypeB) completed after 2 services
+[2025-11-24 19:06:35.870] [DEBUG] Job 325 (TypeB) -> Queue 1
+[2025-11-24 19:06:35.886] [DEBUG] Queue 0: Starting service for Job 319 (TypeA), time=1645ms
+[2025-11-24 19:06:35.900] [DEBUG] Job 326 (TypeA) -> Queue 0
+[2025-11-24 19:06:35.914] [DEBUG] Queue 0: Job 319 (TypeA) completed service #1
+[2025-11-24 19:06:35.914] [DEBUG] Job 319 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.938] [DEBUG] Queue 1: Job 317 (TypeA) completed service #1
+[2025-11-24 19:06:35.938] [ERROR] Job 317 (TypeA) REJECTED: No path defined from Queue 1 to Queue 0
+[2025-11-24 19:06:35.938] [DEBUG] Queue 1: Starting service for Job 318 (TypeA), time=1338ms
+[2025-11-24 19:06:35.942] [DEBUG] Job 327 (TypeA) -> Queue 1
+[2025-11-24 19:06:35.973] [DEBUG] Queue 1: Job 318 (TypeA) completed service #1
+[2025-11-24 19:06:35.973] [DEBUG] Job 318 (TypeA) completed after 1 services
+[2025-11-24 19:06:35.973] [DEBUG] Queue 1: Starting service for Job 320 (TypeC), time=2934ms
+[2025-11-24 19:06:35.976] [ERROR] Job 328 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.005] [ERROR] Job 329 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.020] [DEBUG] Queue 0: Starting service for Job 323 (TypeC), time=2207ms
+[2025-11-24 19:06:36.022] [DEBUG] Queue 1: Job 320 (TypeC) completed service #1
+[2025-11-24 19:06:36.022] [DEBUG] Job 320 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.037] [DEBUG] Job 330 (TypeC) -> Queue 0
+[2025-11-24 19:06:36.053] [DEBUG] Queue 1: Starting service for Job 324 (TypeC), time=2726ms
+[2025-11-24 19:06:36.071] [DEBUG] Queue 0: Job 323 (TypeC) completed service #1
+[2025-11-24 19:06:36.071] [DEBUG] Job 323 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.073] [ERROR] Job 331 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.104] [DEBUG] Queue 1: Job 324 (TypeC) completed service #1
+[2025-11-24 19:06:36.104] [DEBUG] Job 324 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.104] [DEBUG] Queue 1: Starting service for Job 325 (TypeB), time=1883ms
+[2025-11-24 19:06:36.104] [DEBUG] Queue 0: Starting service for Job 326 (TypeA), time=1791ms
+[2025-11-24 19:06:36.109] [DEBUG] Job 332 (TypeB) -> Queue 0
+[2025-11-24 19:06:36.133] [DEBUG] Queue 1: Job 325 (TypeB) completed service #1
+[2025-11-24 19:06:36.133] [DEBUG] Job 325 (TypeB) completed after 1 services
+[2025-11-24 19:06:36.138] [DEBUG] Queue 0: Job 326 (TypeA) completed service #1
+[2025-11-24 19:06:36.138] [DEBUG] Job 326 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.141] [DEBUG] Job 333 (TypeC) -> Queue 0
+[2025-11-24 19:06:36.153] [DEBUG] Queue 1: Starting service for Job 327 (TypeA), time=263ms
+[2025-11-24 19:06:36.164] [DEBUG] Job 334 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.178] [DEBUG] Queue 1: Job 327 (TypeA) completed service #1
+[2025-11-24 19:06:36.178] [DEBUG] Job 327 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.212] [DEBUG] Job 335 (TypeC) -> Queue 1
+[2025-11-24 19:06:36.239] [ERROR] Job 336 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.253] [DEBUG] Queue 0: Starting service for Job 330 (TypeC), time=1892ms
+[2025-11-24 19:06:36.276] [DEBUG] Job 337 (TypeA) -> Queue 1
+[2025-11-24 19:06:36.281] [DEBUG] Queue 0: Job 330 (TypeC) completed service #1
+[2025-11-24 19:06:36.281] [DEBUG] Job 330 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.306] [ERROR] Job 338 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.321] [DEBUG] Queue 0: Starting service for Job 332 (TypeB), time=1500ms
+[2025-11-24 19:06:36.333] [DEBUG] Job 339 (TypeB) -> Queue 1
+[2025-11-24 19:06:36.351] [DEBUG] Queue 0: Job 332 (TypeB) completed service #1
+[2025-11-24 19:06:36.351] [ERROR] Job 332 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:36.355] [DEBUG] Queue 0: Starting service for Job 333 (TypeC), time=2953ms
+[2025-11-24 19:06:36.385] [DEBUG] Job 340 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.400] [DEBUG] Queue 0: Job 333 (TypeC) completed service #1
+[2025-11-24 19:06:36.400] [DEBUG] Job 333 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.401] [DEBUG] Queue 0: Starting service for Job 334 (TypeA), time=2020ms
+[2025-11-24 19:06:36.412] [ERROR] Job 341 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.422] [DEBUG] Queue 1: Starting service for Job 335 (TypeC), time=3932ms
+[2025-11-24 19:06:36.426] [DEBUG] Queue 0: Job 334 (TypeA) completed service #1
+[2025-11-24 19:06:36.426] [DEBUG] Job 334 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.448] [DEBUG] Job 342 (TypeB) -> Queue 1
+[2025-11-24 19:06:36.478] [DEBUG] Queue 1: Job 335 (TypeC) completed service #1
+[2025-11-24 19:06:36.478] [DEBUG] Job 335 (TypeC) completed after 1 services
+[2025-11-24 19:06:36.485] [DEBUG] Job 343 (TypeB) -> Queue 1
+[2025-11-24 19:06:36.486] [DEBUG] Queue 1: Starting service for Job 337 (TypeA), time=1626ms
+[2025-11-24 19:06:36.505] [ERROR] Job 344 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.509] [DEBUG] Queue 1: Job 337 (TypeA) completed service #1
+[2025-11-24 19:06:36.509] [DEBUG] Job 337 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.538] [DEBUG] Job 345 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.552] [DEBUG] Queue 1: Starting service for Job 339 (TypeB), time=1998ms
+[2025-11-24 19:06:36.570] [ERROR] Job 346 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.587] [DEBUG] Queue 0: Starting service for Job 340 (TypeA), time=2436ms
+[2025-11-24 19:06:36.590] [DEBUG] Queue 1: Job 339 (TypeB) completed service #1
+[2025-11-24 19:06:36.590] [DEBUG] Job 339 (TypeB) completed after 1 services
+[2025-11-24 19:06:36.605] [ERROR] Job 347 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.634] [DEBUG] Queue 0: Job 340 (TypeA) completed service #1
+[2025-11-24 19:06:36.634] [DEBUG] Job 340 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.640] [DEBUG] Job 348 (TypeB) -> Queue 0
+[2025-11-24 19:06:36.653] [DEBUG] Queue 1: Starting service for Job 342 (TypeB), time=2062ms
+[2025-11-24 19:06:36.665] [DEBUG] Job 349 (TypeB) -> Queue 1
+[2025-11-24 19:06:36.680] [DEBUG] Queue 1: Job 342 (TypeB) completed service #1
+[2025-11-24 19:06:36.680] [DEBUG] Job 342 (TypeB) completed after 1 services
+[2025-11-24 19:06:36.701] [DEBUG] Job 350 (TypeA) -> Queue 1
+[2025-11-24 19:06:36.702] [DEBUG] Queue 1: Starting service for Job 343 (TypeB), time=3065ms
+[2025-11-24 19:06:36.726] [ERROR] Job 351 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.743] [DEBUG] Queue 1: Job 343 (TypeB) completed service #1
+[2025-11-24 19:06:36.743] [DEBUG] Job 343 (TypeB) completed after 1 services
+[2025-11-24 19:06:36.753] [DEBUG] Queue 0: Starting service for Job 345 (TypeA), time=1777ms
+[2025-11-24 19:06:36.759] [DEBUG] Job 352 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.807] [DEBUG] Queue 0: Job 345 (TypeA) completed service #1
+[2025-11-24 19:06:36.807] [DEBUG] Job 345 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.819] [ERROR] Job 353 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:36.855] [DEBUG] Queue 0: Starting service for Job 348 (TypeB), time=1500ms
+[2025-11-24 19:06:36.866] [DEBUG] Job 354 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.869] [DEBUG] Queue 1: Starting service for Job 349 (TypeB), time=3059ms
+[2025-11-24 19:06:36.887] [DEBUG] Queue 0: Job 348 (TypeB) completed service #1
+[2025-11-24 19:06:36.887] [ERROR] Job 348 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:36.900] [DEBUG] Job 355 (TypeB) -> Queue 1
+[2025-11-24 19:06:36.913] [DEBUG] Queue 1: Job 349 (TypeB) completed service #1
+[2025-11-24 19:06:36.913] [DEBUG] Job 349 (TypeB) completed after 1 services
+[2025-11-24 19:06:36.921] [DEBUG] Queue 1: Starting service for Job 350 (TypeA), time=1412ms
+[2025-11-24 19:06:36.946] [DEBUG] Job 356 (TypeA) -> Queue 0
+[2025-11-24 19:06:36.950] [DEBUG] Queue 1: Job 350 (TypeA) completed service #1
+[2025-11-24 19:06:36.950] [DEBUG] Job 350 (TypeA) completed after 1 services
+[2025-11-24 19:06:36.968] [DEBUG] Queue 0: Starting service for Job 352 (TypeA), time=2356ms
+[2025-11-24 19:06:36.977] [DEBUG] Job 357 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.023] [DEBUG] Queue 0: Job 352 (TypeA) completed service #1
+[2025-11-24 19:06:37.023] [DEBUG] Job 352 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.038] [DEBUG] Job 358 (TypeC) -> Queue 1
+[2025-11-24 19:06:37.085] [DEBUG] Queue 0: Starting service for Job 354 (TypeA), time=2243ms
+[2025-11-24 19:06:37.089] [DEBUG] Job 359 (TypeB) -> Queue 0
+[2025-11-24 19:06:37.115] [DEBUG] Job 360 (TypeB) -> Queue 0
+[2025-11-24 19:06:37.120] [DEBUG] Queue 1: Starting service for Job 355 (TypeB), time=1743ms
+[2025-11-24 19:06:37.130] [DEBUG] Queue 0: Job 354 (TypeA) completed service #1
+[2025-11-24 19:06:37.131] [ERROR] Job 354 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:37.148] [DEBUG] Job 361 (TypeC) -> Queue 1
+[2025-11-24 19:06:37.155] [DEBUG] Queue 0: Starting service for Job 356 (TypeA), time=2260ms
+[2025-11-24 19:06:37.160] [DEBUG] Queue 1: Job 355 (TypeB) completed service #1
+[2025-11-24 19:06:37.160] [DEBUG] Job 355 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.180] [DEBUG] Job 362 (TypeC) -> Queue 0
+[2025-11-24 19:06:37.195] [DEBUG] Queue 0: Job 356 (TypeA) completed service #1
+[2025-11-24 19:06:37.195] [ERROR] Job 356 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:37.195] [DEBUG] Queue 0: Starting service for Job 357 (TypeA), time=2172ms
+[2025-11-24 19:06:37.208] [DEBUG] Job 363 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.239] [DEBUG] Queue 0: Job 357 (TypeA) completed service #1
+[2025-11-24 19:06:37.239] [DEBUG] Job 357 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.245] [DEBUG] Job 364 (TypeA) -> Queue 1
+[2025-11-24 19:06:37.253] [DEBUG] Queue 1: Starting service for Job 358 (TypeC), time=3117ms
+[2025-11-24 19:06:37.271] [DEBUG] Job 365 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.286] [DEBUG] Queue 1: Job 358 (TypeC) completed service #1
+[2025-11-24 19:06:37.287] [DEBUG] Job 358 (TypeC) completed after 1 services
+[2025-11-24 19:06:37.301] [DEBUG] Queue 0: Starting service for Job 359 (TypeB), time=1500ms
+[2025-11-24 19:06:37.308] [DEBUG] Job 366 (TypeC) -> Queue 0
+[2025-11-24 19:06:37.335] [DEBUG] Queue 0: Job 359 (TypeB) completed service #1
+[2025-11-24 19:06:37.335] [DEBUG] Job 359 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.336] [DEBUG] Queue 0: Starting service for Job 360 (TypeB), time=1500ms
+[2025-11-24 19:06:37.340] [ERROR] Job 367 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.351] [DEBUG] Queue 1: Starting service for Job 361 (TypeC), time=3380ms
+[2025-11-24 19:06:37.365] [DEBUG] Queue 0: Job 360 (TypeB) completed service #1
+[2025-11-24 19:06:37.365] [DEBUG] Job 360 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.376] [DEBUG] Job 368 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.385] [DEBUG] Queue 0: Starting service for Job 362 (TypeC), time=3340ms
+[2025-11-24 19:06:37.400] [DEBUG] Job 369 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.414] [DEBUG] Queue 1: Job 361 (TypeC) completed service #1
+[2025-11-24 19:06:37.414] [DEBUG] Job 361 (TypeC) completed after 1 services
+[2025-11-24 19:06:37.428] [ERROR] Job 370 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.443] [DEBUG] Queue 0: Job 362 (TypeC) completed service #1
+[2025-11-24 19:06:37.443] [DEBUG] Job 362 (TypeC) completed after 1 services
+[2025-11-24 19:06:37.443] [DEBUG] Queue 0: Starting service for Job 363 (TypeA), time=2395ms
+[2025-11-24 19:06:37.450] [DEBUG] Queue 1: Starting service for Job 364 (TypeA), time=5514ms
+[2025-11-24 19:06:37.458] [DEBUG] Job 371 (TypeB) -> Queue 0
+[2025-11-24 19:06:37.489] [DEBUG] Queue 0: Job 363 (TypeA) completed service #1
+[2025-11-24 19:06:37.489] [DEBUG] Job 363 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.491] [ERROR] Job 372 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.516] [DEBUG] Queue 0: Starting service for Job 366 (TypeC), time=2370ms
+[2025-11-24 19:06:37.521] [DEBUG] Job 373 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.536] [DEBUG] Queue 1: Job 364 (TypeA) completed service #1
+[2025-11-24 19:06:37.536] [DEBUG] Job 364 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.537] [DEBUG] Queue 1: Starting service for Job 365 (TypeB), time=2021ms
+[2025-11-24 19:06:37.552] [DEBUG] Queue 0: Job 366 (TypeC) completed service #1
+[2025-11-24 19:06:37.552] [DEBUG] Job 366 (TypeC) completed after 1 services
+[2025-11-24 19:06:37.555] [DEBUG] Job 374 (TypeB) -> Queue 0
+[2025-11-24 19:06:37.570] [DEBUG] Queue 1: Job 365 (TypeB) completed service #1
+[2025-11-24 19:06:37.570] [INFO] Job 365 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:37.582] [DEBUG] Queue 1: Starting service for Job 368 (TypeB), time=2842ms
+[2025-11-24 19:06:37.584] [DEBUG] Job 375 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.616] [DEBUG] Job 376 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.631] [DEBUG] Queue 1: Job 368 (TypeB) completed service #1
+[2025-11-24 19:06:37.632] [DEBUG] Job 368 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.632] [DEBUG] Queue 1: Starting service for Job 369 (TypeB), time=1980ms
+[2025-11-24 19:06:37.650] [DEBUG] Job 377 (TypeB) -> Queue 1
+[2025-11-24 19:06:37.660] [DEBUG] Queue 1: Job 369 (TypeB) completed service #1
+[2025-11-24 19:06:37.660] [DEBUG] Job 369 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.666] [DEBUG] Queue 0: Starting service for Job 371 (TypeB), time=1500ms
+[2025-11-24 19:06:37.682] [ERROR] Job 378 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.700] [DEBUG] Queue 0: Job 371 (TypeB) completed service #1
+[2025-11-24 19:06:37.700] [ERROR] Job 371 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:37.717] [DEBUG] Job 379 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.731] [DEBUG] Queue 1: Starting service for Job 373 (TypeB), time=1298ms
+[2025-11-24 19:06:37.739] [DEBUG] Job 380 (TypeC) -> Queue 1
+[2025-11-24 19:06:37.765] [DEBUG] Queue 0: Starting service for Job 374 (TypeB), time=1500ms
+[2025-11-24 19:06:37.767] [DEBUG] Queue 1: Job 373 (TypeB) completed service #1
+[2025-11-24 19:06:37.767] [INFO] Job 373 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:37.781] [DEBUG] Queue 2: Starting service for Job 365 (TypeB), time=3448ms
+[2025-11-24 19:06:37.784] [DEBUG] Job 381 (TypeB) -> Queue 0
+[2025-11-24 19:06:37.786] [DEBUG] Queue 0: Job 374 (TypeB) completed service #1
+[2025-11-24 19:06:37.786] [DEBUG] Job 374 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.798] [DEBUG] Queue 1: Starting service for Job 375 (TypeB), time=2442ms
+[2025-11-24 19:06:37.801] [ERROR] Job 382 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.831] [DEBUG] Queue 0: Starting service for Job 376 (TypeA), time=1277ms
+[2025-11-24 19:06:37.834] [DEBUG] Queue 2: Job 365 (TypeB) completed service #2
+[2025-11-24 19:06:37.834] [DEBUG] Job 365 (TypeB) completed after 2 services
+[2025-11-24 19:06:37.836] [DEBUG] Queue 1: Job 375 (TypeB) completed service #1
+[2025-11-24 19:06:37.837] [DEBUG] Job 375 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.839] [DEBUG] Job 383 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.848] [DEBUG] Queue 0: Job 376 (TypeA) completed service #1
+[2025-11-24 19:06:37.848] [DEBUG] Job 376 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.866] [DEBUG] Queue 1: Starting service for Job 377 (TypeB), time=3693ms
+[2025-11-24 19:06:37.869] [ERROR] Job 384 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:37.897] [DEBUG] Job 385 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.925] [DEBUG] Queue 1: Job 377 (TypeB) completed service #1
+[2025-11-24 19:06:37.926] [DEBUG] Job 377 (TypeB) completed after 1 services
+[2025-11-24 19:06:37.929] [DEBUG] Job 386 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.932] [DEBUG] Queue 0: Starting service for Job 379 (TypeA), time=1166ms
+[2025-11-24 19:06:37.948] [DEBUG] Queue 1: Starting service for Job 380 (TypeC), time=3824ms
+[2025-11-24 19:06:37.958] [DEBUG] Job 387 (TypeC) -> Queue 0
+[2025-11-24 19:06:37.960] [DEBUG] Queue 0: Job 379 (TypeA) completed service #1
+[2025-11-24 19:06:37.960] [DEBUG] Job 379 (TypeA) completed after 1 services
+[2025-11-24 19:06:37.983] [DEBUG] Queue 2: Starting service for Job 373 (TypeB), time=1053ms
+[2025-11-24 19:06:37.990] [DEBUG] Job 388 (TypeA) -> Queue 0
+[2025-11-24 19:06:37.998] [DEBUG] Queue 0: Starting service for Job 381 (TypeB), time=1500ms
+[2025-11-24 19:06:38.005] [DEBUG] Queue 1: Job 380 (TypeC) completed service #1
+[2025-11-24 19:06:38.005] [DEBUG] Job 380 (TypeC) completed after 1 services
+[2025-11-24 19:06:38.008] [DEBUG] Queue 2: Job 373 (TypeB) completed service #2
+[2025-11-24 19:06:38.008] [DEBUG] Job 373 (TypeB) completed after 2 services
+[2025-11-24 19:06:38.019] [ERROR] Job 389 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.026] [DEBUG] Queue 0: Job 381 (TypeB) completed service #1
+[2025-11-24 19:06:38.026] [DEBUG] Job 381 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.048] [DEBUG] Queue 0: Starting service for Job 383 (TypeA), time=1782ms
+[2025-11-24 19:06:38.068] [DEBUG] Job 390 (TypeC) -> Queue 1
+[2025-11-24 19:06:38.070] [DEBUG] Queue 0: Job 383 (TypeA) completed service #1
+[2025-11-24 19:06:38.070] [DEBUG] Job 383 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.098] [ERROR] Job 391 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.114] [DEBUG] Queue 0: Starting service for Job 385 (TypeA), time=2376ms
+[2025-11-24 19:06:38.134] [DEBUG] Job 392 (TypeB) -> Queue 0
+[2025-11-24 19:06:38.183] [DEBUG] Queue 0: Job 385 (TypeA) completed service #1
+[2025-11-24 19:06:38.183] [DEBUG] Job 385 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.183] [DEBUG] Queue 0: Starting service for Job 386 (TypeA), time=2152ms
+[2025-11-24 19:06:38.212] [DEBUG] Job 393 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.283] [DEBUG] Queue 1: Starting service for Job 390 (TypeC), time=3017ms
+[2025-11-24 19:06:38.308] [DEBUG] Queue 0: Job 386 (TypeA) completed service #1
+[2025-11-24 19:06:38.308] [DEBUG] Job 386 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.308] [DEBUG] Queue 0: Starting service for Job 387 (TypeC), time=1964ms
+[2025-11-24 19:06:38.316] [DEBUG] Job 394 (TypeB) -> Queue 1
+[2025-11-24 19:06:38.324] [DEBUG] Queue 1: Job 390 (TypeC) completed service #1
+[2025-11-24 19:06:38.324] [DEBUG] Job 390 (TypeC) completed after 1 services
+[2025-11-24 19:06:38.340] [DEBUG] Queue 0: Job 387 (TypeC) completed service #1
+[2025-11-24 19:06:38.340] [DEBUG] Job 387 (TypeC) completed after 1 services
+[2025-11-24 19:06:38.340] [DEBUG] Queue 0: Starting service for Job 388 (TypeA), time=1463ms
+[2025-11-24 19:06:38.351] [ERROR] Job 395 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.365] [DEBUG] Queue 0: Job 388 (TypeA) completed service #1
+[2025-11-24 19:06:38.365] [DEBUG] Job 388 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.365] [DEBUG] Queue 0: Starting service for Job 392 (TypeB), time=1500ms
+[2025-11-24 19:06:38.387] [DEBUG] Job 396 (TypeB) -> Queue 1
+[2025-11-24 19:06:38.401] [DEBUG] Queue 0: Job 392 (TypeB) completed service #1
+[2025-11-24 19:06:38.401] [DEBUG] Job 392 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.416] [DEBUG] Queue 0: Starting service for Job 393 (TypeA), time=1831ms
+[2025-11-24 19:06:38.422] [DEBUG] Job 397 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.442] [DEBUG] Queue 0: Job 393 (TypeA) completed service #1
+[2025-11-24 19:06:38.442] [ERROR] Job 393 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:38.451] [DEBUG] Job 398 (TypeB) -> Queue 1
+[2025-11-24 19:06:38.477] [ERROR] Job 399 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.505] [DEBUG] Job 400 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.532] [DEBUG] Queue 1: Starting service for Job 394 (TypeB), time=3271ms
+[2025-11-24 19:06:38.539] [DEBUG] Job 401 (TypeB) -> Queue 0
+[2025-11-24 19:06:38.569] [DEBUG] Job 402 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.609] [DEBUG] Queue 1: Job 394 (TypeB) completed service #1
+[2025-11-24 19:06:38.609] [INFO] Job 394 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:38.611] [DEBUG] Queue 1: Starting service for Job 396 (TypeB), time=2112ms
+[2025-11-24 19:06:38.629] [DEBUG] Queue 0: Starting service for Job 397 (TypeA), time=1846ms
+[2025-11-24 19:06:38.632] [ERROR] Job 403 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.638] [DEBUG] Queue 1: Job 396 (TypeB) completed service #1
+[2025-11-24 19:06:38.638] [DEBUG] Job 396 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.664] [DEBUG] Queue 1: Starting service for Job 398 (TypeB), time=2231ms
+[2025-11-24 19:06:38.666] [DEBUG] Queue 0: Job 397 (TypeA) completed service #1
+[2025-11-24 19:06:38.666] [DEBUG] Job 397 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.669] [DEBUG] Job 404 (TypeA) -> Queue 1
+[2025-11-24 19:06:38.691] [ERROR] Job 405 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.708] [DEBUG] Queue 1: Job 398 (TypeB) completed service #1
+[2025-11-24 19:06:38.708] [DEBUG] Job 398 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.716] [DEBUG] Queue 0: Starting service for Job 400 (TypeA), time=2209ms
+[2025-11-24 19:06:38.725] [DEBUG] Job 406 (TypeB) -> Queue 1
+[2025-11-24 19:06:38.754] [DEBUG] Queue 0: Job 400 (TypeA) completed service #1
+[2025-11-24 19:06:38.754] [DEBUG] Job 400 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.754] [DEBUG] Queue 0: Starting service for Job 401 (TypeB), time=1500ms
+[2025-11-24 19:06:38.758] [DEBUG] Job 407 (TypeA) -> Queue 1
+[2025-11-24 19:06:38.787] [DEBUG] Queue 0: Job 401 (TypeB) completed service #1
+[2025-11-24 19:06:38.787] [DEBUG] Job 401 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.787] [DEBUG] Queue 0: Starting service for Job 402 (TypeA), time=2506ms
+[2025-11-24 19:06:38.791] [DEBUG] Job 408 (TypeC) -> Queue 0
+[2025-11-24 19:06:38.812] [DEBUG] Queue 2: Starting service for Job 394 (TypeB), time=3047ms
+[2025-11-24 19:06:38.818] [DEBUG] Job 409 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.833] [DEBUG] Queue 0: Job 402 (TypeA) completed service #1
+[2025-11-24 19:06:38.833] [DEBUG] Job 402 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.848] [DEBUG] Queue 2: Job 394 (TypeB) completed service #2
+[2025-11-24 19:06:38.848] [INFO] Job 394 (TypeB): Queue 2 -> Queue 0
+[2025-11-24 19:06:38.852] [DEBUG] Job 410 (TypeA) -> Queue 0
+[2025-11-24 19:06:38.884] [DEBUG] Queue 1: Starting service for Job 404 (TypeA), time=227ms
+[2025-11-24 19:06:38.947] [DEBUG] Job 411 (TypeB) -> Queue 0
+[2025-11-24 19:06:38.954] [DEBUG] Queue 1: Job 404 (TypeA) completed service #1
+[2025-11-24 19:06:38.954] [DEBUG] Job 404 (TypeA) completed after 1 services
+[2025-11-24 19:06:38.954] [DEBUG] Queue 1: Starting service for Job 406 (TypeB), time=2164ms
+[2025-11-24 19:06:38.974] [ERROR] Job 412 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:38.993] [DEBUG] Queue 1: Job 406 (TypeB) completed service #1
+[2025-11-24 19:06:38.993] [DEBUG] Job 406 (TypeB) completed after 1 services
+[2025-11-24 19:06:38.994] [DEBUG] Queue 1: Starting service for Job 407 (TypeA), time=8046ms
+[2025-11-24 19:06:39.000] [DEBUG] Queue 0: Starting service for Job 408 (TypeC), time=2332ms
+[2025-11-24 19:06:39.006] [DEBUG] Job 413 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.036] [DEBUG] Queue 0: Job 408 (TypeC) completed service #1
+[2025-11-24 19:06:39.036] [DEBUG] Job 408 (TypeC) completed after 1 services
+[2025-11-24 19:06:39.037] [DEBUG] Queue 0: Starting service for Job 409 (TypeA), time=1507ms
+[2025-11-24 19:06:39.044] [DEBUG] Job 414 (TypeA) -> Queue 1
+[2025-11-24 19:06:39.067] [DEBUG] Queue 0: Job 409 (TypeA) completed service #1
+[2025-11-24 19:06:39.067] [DEBUG] Job 409 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.068] [DEBUG] Queue 0: Starting service for Job 394 (TypeB), time=1500ms
+[2025-11-24 19:06:39.084] [ERROR] Job 415 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.098] [DEBUG] Queue 0: Job 394 (TypeB) completed service #3
+[2025-11-24 19:06:39.098] [ERROR] Job 394 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:39.098] [DEBUG] Queue 0: Starting service for Job 410 (TypeA), time=2395ms
+[2025-11-24 19:06:39.115] [DEBUG] Queue 1: Job 407 (TypeA) completed service #1
+[2025-11-24 19:06:39.115] [DEBUG] Job 407 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.118] [ERROR] Job 416 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.147] [DEBUG] Queue 0: Job 410 (TypeA) completed service #1
+[2025-11-24 19:06:39.147] [DEBUG] Job 410 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.151] [DEBUG] Job 417 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.161] [DEBUG] Queue 0: Starting service for Job 411 (TypeB), time=1500ms
+[2025-11-24 19:06:39.180] [ERROR] Job 418 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.201] [DEBUG] Queue 0: Job 411 (TypeB) completed service #1
+[2025-11-24 19:06:39.201] [ERROR] Job 411 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:39.208] [DEBUG] Job 419 (TypeA) -> Queue 0
+[2025-11-24 19:06:39.211] [DEBUG] Queue 1: Starting service for Job 413 (TypeB), time=2967ms
+[2025-11-24 19:06:39.244] [DEBUG] Job 420 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.254] [DEBUG] Queue 1: Job 413 (TypeB) completed service #1
+[2025-11-24 19:06:39.254] [INFO] Job 413 (TypeB): Queue 1 -> Queue 2
+[2025-11-24 19:06:39.262] [DEBUG] Queue 1: Starting service for Job 414 (TypeA), time=2604ms
+[2025-11-24 19:06:39.287] [DEBUG] Job 421 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.314] [DEBUG] Queue 1: Job 414 (TypeA) completed service #1
+[2025-11-24 19:06:39.314] [DEBUG] Job 414 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.334] [ERROR] Job 422 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.361] [DEBUG] Queue 1: Starting service for Job 417 (TypeB), time=2665ms
+[2025-11-24 19:06:39.380] [DEBUG] Job 423 (TypeA) -> Queue 0
+[2025-11-24 19:06:39.395] [DEBUG] Queue 1: Job 417 (TypeB) completed service #1
+[2025-11-24 19:06:39.395] [DEBUG] Job 417 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.411] [DEBUG] Queue 0: Starting service for Job 419 (TypeA), time=3303ms
+[2025-11-24 19:06:39.414] [DEBUG] Job 424 (TypeC) -> Queue 1
+[2025-11-24 19:06:39.447] [DEBUG] Job 425 (TypeB) -> Queue 0
+[2025-11-24 19:06:39.461] [DEBUG] Queue 1: Starting service for Job 420 (TypeB), time=2263ms
+[2025-11-24 19:06:39.461] [DEBUG] Queue 2: Starting service for Job 413 (TypeB), time=1209ms
+[2025-11-24 19:06:39.478] [DEBUG] Queue 0: Job 419 (TypeA) completed service #1
+[2025-11-24 19:06:39.478] [DEBUG] Job 419 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.481] [DEBUG] Job 426 (TypeC) -> Queue 1
+[2025-11-24 19:06:39.495] [DEBUG] Queue 2: Job 413 (TypeB) completed service #2
+[2025-11-24 19:06:39.495] [DEBUG] Job 413 (TypeB) completed after 2 services
+[2025-11-24 19:06:39.513] [DEBUG] Queue 1: Job 420 (TypeB) completed service #1
+[2025-11-24 19:06:39.513] [DEBUG] Job 420 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.513] [DEBUG] Queue 1: Starting service for Job 421 (TypeB), time=2175ms
+[2025-11-24 19:06:39.516] [DEBUG] Job 427 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.538] [DEBUG] Job 428 (TypeA) -> Queue 0
+[2025-11-24 19:06:39.561] [DEBUG] Queue 1: Job 421 (TypeB) completed service #1
+[2025-11-24 19:06:39.561] [DEBUG] Job 421 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.573] [DEBUG] Job 429 (TypeB) -> Queue 0
+[2025-11-24 19:06:39.593] [DEBUG] Queue 0: Starting service for Job 423 (TypeA), time=1907ms
+[2025-11-24 19:06:39.606] [DEBUG] Job 430 (TypeB) -> Queue 1
+[2025-11-24 19:06:39.621] [DEBUG] Queue 0: Job 423 (TypeA) completed service #1
+[2025-11-24 19:06:39.621] [DEBUG] Job 423 (TypeA) completed after 1 services
+[2025-11-24 19:06:39.627] [DEBUG] Queue 1: Starting service for Job 424 (TypeC), time=3164ms
+[2025-11-24 19:06:39.629] [ERROR] Job 431 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.660] [DEBUG] Queue 0: Starting service for Job 425 (TypeB), time=1500ms
+[2025-11-24 19:06:39.664] [DEBUG] Queue 1: Job 424 (TypeC) completed service #1
+[2025-11-24 19:06:39.664] [DEBUG] Job 424 (TypeC) completed after 1 services
+[2025-11-24 19:06:39.669] [ERROR] Job 432 (TypeC) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.692] [DEBUG] Queue 0: Job 425 (TypeB) completed service #1
+[2025-11-24 19:06:39.692] [ERROR] Job 425 (TypeB) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:39.697] [DEBUG] Queue 1: Starting service for Job 426 (TypeC), time=2089ms
+[2025-11-24 19:06:39.699] [ERROR] Job 433 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.743] [DEBUG] Queue 0: Starting service for Job 428 (TypeA), time=2218ms
+[2025-11-24 19:06:39.746] [DEBUG] Queue 1: Job 426 (TypeC) completed service #1
+[2025-11-24 19:06:39.746] [DEBUG] Job 426 (TypeC) completed after 1 services
+[2025-11-24 19:06:39.746] [DEBUG] Queue 1: Starting service for Job 427 (TypeB), time=323ms
+[2025-11-24 19:06:39.762] [DEBUG] Job 434 (TypeC) -> Queue 0
+[2025-11-24 19:06:39.770] [DEBUG] Queue 1: Job 427 (TypeB) completed service #1
+[2025-11-24 19:06:39.770] [DEBUG] Job 427 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.785] [DEBUG] Queue 0: Job 428 (TypeA) completed service #1
+[2025-11-24 19:06:39.785] [ERROR] Job 428 (TypeA) REJECTED: No path defined from Queue 0 to Queue 1
+[2025-11-24 19:06:39.785] [DEBUG] Queue 0: Starting service for Job 429 (TypeB), time=1500ms
+[2025-11-24 19:06:39.789] [DEBUG] Job 435 (TypeB) -> Queue 0
+[2025-11-24 19:06:39.811] [DEBUG] Queue 1: Starting service for Job 430 (TypeB), time=3487ms
+[2025-11-24 19:06:39.818] [DEBUG] Queue 0: Job 429 (TypeB) completed service #1
+[2025-11-24 19:06:39.818] [DEBUG] Job 429 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.824] [DEBUG] Job 436 (TypeA) -> Queue 0
+[2025-11-24 19:06:39.848] [ERROR] Job 437 (TypeA) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.863] [DEBUG] Queue 1: Job 430 (TypeB) completed service #1
+[2025-11-24 19:06:39.863] [DEBUG] Job 430 (TypeB) completed after 1 services
+[2025-11-24 19:06:39.880] [DEBUG] Job 438 (TypeA) -> Queue 0
+[2025-11-24 19:06:39.912] [DEBUG] Job 439 (TypeC) -> Queue 0
+[2025-11-24 19:06:39.943] [ERROR] Job 440 (TypeB) REJECTED: No path defined from Input to Queue 2
+[2025-11-24 19:06:39.975] [DEBUG] Queue 0: Starting service for Job 434 (TypeC), time=3112ms
+[2025-11-24 19:06:39.978] [DEBUG] Job 441 (TypeB) -> Queue 1
+[2025-11-24 19:06:40.011] [DEBUG] Job 442 (TypeA) -> Queue 0
+[2025-11-24 19:06:40.270] [INFO] Application closing
+[2025-11-24 19:06:40.270] [INFO] Stopping. Created=462, Completed=287
+[2025-11-24 19:06:40.288] [INFO] Saved view config to Inputs\view_config.json

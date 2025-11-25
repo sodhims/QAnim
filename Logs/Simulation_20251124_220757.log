@@ -1,0 +1,124 @@
+[2025-11-24 22:07:57.476] [INFO] Simulation logger initialized
+[2025-11-24 22:07:57.477] [INFO] Application started
+[2025-11-24 22:07:57.512] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:07:57.513] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:07:57.516] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:07:57.516] [INFO] Initializing QueueSystem...
+[2025-11-24 22:07:57.519] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:07:57.519] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:07:57.525] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:07:57.526] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:07:57.526] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:07:57.526] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:07:57.530] [INFO] Initialized with 3 queues
+[2025-11-24 22:07:57.554] [INFO] Dashboard server started at http://localhost:5000
+[2025-11-24 22:07:57.554] [INFO] Dashboard enabled at http://localhost:5000
+[2025-11-24 22:08:00.291] [INFO] Reload config button clicked
+[2025-11-24 22:08:00.292] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:08:00.292] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:08:00.292] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:00.293] [INFO] Resetting...
+[2025-11-24 22:08:00.293] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:00.295] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:00.300] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:00.301] [INFO] Initialized with 3 queues
+[2025-11-24 22:08:04.032] [INFO] Load layout button clicked
+[2025-11-24 22:08:06.285] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:08:06.289] [INFO] Layout enabled with scale 1
+[2025-11-24 22:08:06.289] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:06.289] [INFO] Resetting...
+[2025-11-24 22:08:06.289] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:06.289] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:06.299] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:06.302] [INFO] Initialized with 3 queues
+[2025-11-24 22:08:06.302] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:08:23.900] [INFO] Saved simulation config to Inputs\Inputs
+[2025-11-24 22:08:23.900] [INFO] Queue disciplines saved
+[2025-11-24 22:08:28.005] [INFO] Reload config button clicked
+[2025-11-24 22:08:28.006] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:08:28.007] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:08:28.007] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:28.007] [INFO] Resetting...
+[2025-11-24 22:08:28.007] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:28.007] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:28.010] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:28.011] [INFO] Initialized with 3 queues
+[2025-11-24 22:08:31.577] [INFO] Load layout button clicked
+[2025-11-24 22:08:33.574] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:08:33.574] [INFO] Layout enabled with scale 1
+[2025-11-24 22:08:33.574] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:33.574] [INFO] Resetting...
+[2025-11-24 22:08:33.574] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:33.574] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:33.575] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:33.575] [INFO] Initialized with 3 queues
+[2025-11-24 22:08:33.576] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:08:48.631] [INFO] Saved simulation config to Inputs\Inputs
+[2025-11-24 22:08:48.631] [INFO] Queue disciplines saved
+[2025-11-24 22:08:55.907] [INFO] Reload config button clicked
+[2025-11-24 22:08:55.908] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:08:55.908] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:08:55.908] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:55.908] [INFO] Resetting...
+[2025-11-24 22:08:55.908] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:55.908] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:55.911] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:55.911] [INFO] Initialized with 3 queues
+[2025-11-24 22:08:59.900] [INFO] Reload config button clicked
+[2025-11-24 22:08:59.901] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:08:59.901] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:08:59.901] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:08:59.901] [INFO] Resetting...
+[2025-11-24 22:08:59.901] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:08:59.901] [INFO] Initializing QueueSystem...
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:08:59.903] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:08:59.903] [INFO] Initialized with 3 queues
+[2025-11-24 22:09:02.608] [INFO] Load layout button clicked
+[2025-11-24 22:09:04.402] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:09:04.402] [INFO] Layout enabled with scale 1
+[2025-11-24 22:09:04.402] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:09:04.402] [INFO] Resetting...
+[2025-11-24 22:09:04.402] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:09:04.402] [INFO] Initializing QueueSystem...
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:09:04.403] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:09:04.403] [INFO] Initialized with 3 queues
+[2025-11-24 22:09:04.404] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:12:40.318] [INFO] Application closing
+[2025-11-24 22:12:40.318] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:12:40.328] [INFO] Dashboard server stopped
+[2025-11-24 22:12:40.333] [INFO] Saved view config to Inputs\view_config.json

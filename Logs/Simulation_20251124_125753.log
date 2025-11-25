@@ -1,0 +1,16 @@
+[2025-11-24 12:57:53.594] [INFO] Simulation logger initialized
+[2025-11-24 12:57:53.595] [INFO] Application started
+[2025-11-24 12:57:53.620] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 12:57:53.621] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 12:57:53.624] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 12:57:53.624] [INFO] Initializing QueueSystem...
+[2025-11-24 12:57:53.626] [INFO] Initialized with 3 queues
+[2025-11-24 12:57:56.338] [INFO] Start button clicked
+[2025-11-24 12:57:56.339] [INFO] Starting simulation...
+[2025-11-24 12:57:56.833] [DEBUG] Job 1 (TypeC) -> Queue 1
+[2025-11-24 12:57:57.620] [DEBUG] Job 2 (TypeB) -> Queue 2
+[2025-11-24 12:57:58.220] [DEBUG] Job 3 (TypeA) -> Queue 0
+[2025-11-24 12:57:58.564] [INFO] Pause button clicked
+[2025-11-24 12:57:58.564] [INFO] Pausing simulation...
+[2025-11-24 12:58:05.143] [INFO] Stop button clicked
+[2025-11-24 12:58:05.143] [INFO] Stopping. Created=25, Completed=0

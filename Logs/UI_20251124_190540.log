@@ -1,0 +1,16 @@
+[2025-11-24 19:05:40.312] [INFO] UI logger initialized
+[2025-11-24 19:05:40.377] [INFO] Config watcher started on C:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 19:06:00.642] [INFO] Opening JSON Editor
+[2025-11-24 19:06:00.675] [INFO] JsonEditorWindow constructor starting
+[2025-11-24 19:06:00.719] [INFO] Inputs folder: C:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 19:06:00.720] [INFO] JsonEditorWindow constructor completed
+[2025-11-24 19:06:00.892] [INFO] JsonEditorWindow loaded, loading default file
+[2025-11-24 19:06:00.892] [INFO] LoadFile: C:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 19:06:00.914] [INFO] File loaded successfully: C:\Users\sodhi\source\repos\QAnim\Inputs\simulation_config.json
+[2025-11-24 19:06:04.288] [INFO] FileSelector changed to: view_config.json
+[2025-11-24 19:06:04.289] [INFO] LoadFile: C:\Users\sodhi\source\repos\QAnim\Inputs\view_config.json
+[2025-11-24 19:06:04.305] [INFO] File loaded successfully: C:\Users\sodhi\source\repos\QAnim\Inputs\view_config.json
+[2025-11-24 19:06:16.428] [INFO] SaveFile: C:\Users\sodhi\source\repos\QAnim\Inputs\view_config.json
+[2025-11-24 19:06:16.430] [INFO] File saved: C:\Users\sodhi\source\repos\QAnim\Inputs\view_config.json
+[2025-11-24 19:06:16.438] [INFO] Config file changed: view_config.json
+[2025-11-24 19:06:18.874] [INFO] JSON Editor closed

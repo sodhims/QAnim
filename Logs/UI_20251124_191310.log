@@ -1,0 +1,12 @@
+[2025-11-24 19:13:10.511] [INFO] UI logger initialized
+[2025-11-24 19:13:10.626] [INFO] Config watcher started on C:\Users\sodhi\source\repos\QAnim\Inputs
+[2025-11-24 19:13:26.169] [INFO] Opening Parts Editor
+[2025-11-24 19:13:26.365] [ERROR] Parts Editor crashed: 'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '119' and line position '37'.
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at QueueAnimation.UI.PartsEditorWindow.InitializeComponent() in C:\Users\sodhi\source\repos\QAnim\UI\PartsEditorWindow.xaml:line 1
+   at QueueAnimation.UI.PartsEditorWindow..ctor(SimulationConfig config, Action`1 onSave) in C:\Users\sodhi\source\repos\QAnim\UI\PartsEditorWindow.xaml.cs:line 26
+   at QueueAnimation.UI.MainWindow.PartsEditor_Click(Object sender, RoutedEventArgs e) in C:\Users\sodhi\source\repos\QAnim\UI\MainWindow.xaml.cs:line 397

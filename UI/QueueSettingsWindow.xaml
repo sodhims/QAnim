@@ -1,0 +1,107 @@
+<Window x:Class="QueueAnimation.UI.QueueSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Queue Settings" Height="600" Width="800"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,15">
+            <TextBlock Text="Queue Disciplines" FontSize="20" FontWeight="Bold"/>
+            <TextBlock Text="Configure the processing discipline for each queue" 
+                       Foreground="Gray" Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <!-- Queue List -->
+        <DataGrid x:Name="QueuesGrid" Grid.Row="1"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  HeadersVisibility="Column"
+                  GridLinesVisibility="All"
+                  Background="White"
+                  AlternatingRowBackground="#F8F8F8">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Queue ID" Binding="{Binding Id}" IsReadOnly="True" Width="80"/>
+                <DataGridTextColumn Header="Queue Name" Binding="{Binding Name}" Width="150"/>
+                <DataGridTextColumn Header="Servers" Binding="{Binding NumberOfServers}" Width="80">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="HorizontalAlignment" Value="Center"/>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTemplateColumn Header="Discipline" Width="180">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Discipline}" Margin="2"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                    <DataGridTemplateColumn.CellEditingTemplate>
+                        <DataTemplate>
+                            <ComboBox SelectedValue="{Binding Discipline, UpdateSourceTrigger=PropertyChanged}">
+                                <ComboBoxItem Content="FCFS" ToolTip="First Come First Served"/>
+                                <ComboBoxItem Content="LCFS" ToolTip="Last Come First Served"/>
+                                <ComboBoxItem Content="SIRO" ToolTip="Service In Random Order"/>
+                                <ComboBoxItem Content="Priority" ToolTip="Highest Priority First"/>
+                                <ComboBoxItem Content="SPT" ToolTip="Shortest Processing Time"/>
+                                <ComboBoxItem Content="EDD" ToolTip="Earliest Due Date"/>
+                                <ComboBoxItem Content="CriticalRatio" ToolTip="Critical Ratio = (Due Date - Now) / Remaining Time"/>
+                            </ComboBox>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellEditingTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTextColumn Header="Description" Binding="{Binding DisciplineDescription}" 
+                                    IsReadOnly="True" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Discipline Info Panel -->
+        <Border Grid.Row="1" Background="#FFF9E6" BorderBrush="#FFD966" BorderThickness="1" 
+                CornerRadius="5" Padding="15" Margin="0,10,0,0" VerticalAlignment="Bottom">
+            <StackPanel>
+                <TextBlock Text="Queue Discipline Information" FontWeight="Bold" Margin="0,0,0,10"/>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">FCFS:</Run> First Come First Served - processes jobs in arrival order
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">LCFS:</Run> Last Come First Served - processes most recent arrivals first (stack/LIFO)
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">SIRO:</Run> Service In Random Order - picks jobs randomly
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">Priority:</Run> Processes higher priority jobs first (configure priority in Parts Editor)
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">SPT:</Run> Shortest Processing Time - minimizes average wait time
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">EDD:</Run> Earliest Due Date - processes jobs with earliest due dates first
+                </TextBlock>
+                
+                <TextBlock TextWrapping="Wrap" Margin="0,3">
+                    <Run FontWeight="SemiBold">Critical Ratio:</Run> CR = (Due Date - Now) / Remaining Time. Lower CR = more urgent
+                </TextBlock>
+            </StackPanel>
+        </Border>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button Content="Save" Width="80" Height="30" Margin="0,0,10,0" Click="Save_Click"
+                    Background="#4CAF50" Foreground="White" BorderThickness="0"/>
+            <Button Content="Cancel" Width="80" Height="30" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

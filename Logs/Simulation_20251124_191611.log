@@ -1,0 +1,33 @@
+[2025-11-24 19:16:11.943] [INFO] Simulation logger initialized
+[2025-11-24 19:16:11.943] [INFO] Application started
+[2025-11-24 19:16:11.974] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 19:16:11.976] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 19:16:11.979] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:16:11.979] [INFO] Initializing QueueSystem...
+[2025-11-24 19:16:11.983] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:16:11.983] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:16:12.028] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:16:12.029] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:16:12.029] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:16:12.029] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:16:12.031] [INFO] Initialized with 3 queues
+[2025-11-24 19:17:50.383] [INFO] Saved simulation config to Inputs\simulation_config.json
+[2025-11-24 19:17:50.383] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:17:50.384] [INFO] Resetting...
+[2025-11-24 19:17:50.384] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 19:17:50.385] [INFO] Initializing QueueSystem...
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeC at Queue 0: Uniform(1500, 3500)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeC at Queue 1: Uniform(2000, 4000)
+[2025-11-24 19:17:50.387] [INFO] Service time for TypeC at Queue 2: Uniform(1000, 3000)
+[2025-11-24 19:17:50.388] [INFO] Initialized with 3 queues
+[2025-11-24 19:17:50.389] [INFO] Parts configuration updated and simulation reloaded
+[2025-11-24 19:17:50.389] [INFO] Parts configuration saved
+[2025-11-24 19:17:52.955] [INFO] Application closing
+[2025-11-24 19:17:52.955] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 19:17:52.959] [INFO] Saved view config to Inputs\view_config.json

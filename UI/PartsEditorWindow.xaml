@@ -1,0 +1,316 @@
+<Window x:Class="QueueAnimation.UI.PartsEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Parts Editor" Height="700" Width="950"
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Toolbar -->
+        <ToolBar Grid.Row="0" Margin="0,0,0,10">
+            <Button x:Name="AddPartButton" Content="➕ Add Part" Click="AddPart_Click" Padding="10,5"/>
+            <Button x:Name="DeletePartButton" Content="🗑️ Delete Part" Click="DeletePart_Click" Padding="10,5"/>
+            <Separator/>
+            <Button x:Name="SaveButton" Content="💾 Save" Click="Save_Click" Padding="10,5"/>
+            <Button x:Name="ReloadButton" Content="🔄 Reload" Click="Reload_Click" Padding="10,5"/>
+            <Separator/>
+            <TextBlock Text="Future: " VerticalAlignment="Center" Foreground="Gray"/>
+            <Button Content="🗄️ Load from DB" IsEnabled="False" Padding="10,5" ToolTip="Coming soon: Load from PostgreSQL"/>
+            <Button Content="📤 Save to DB" IsEnabled="False" Padding="10,5" ToolTip="Coming soon: Save to PostgreSQL"/>
+        </ToolBar>
+        
+        <!-- Main Content -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="5"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            
+            <!-- Parts List -->
+            <Border Grid.Column="0" BorderBrush="#CCC" BorderThickness="1" CornerRadius="5">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    
+                    <TextBlock Text="Parts" FontWeight="Bold" FontSize="14" Margin="10,8" Background="#F0F0F0" Padding="5"/>
+                    
+                    <ListBox x:Name="PartsListBox" Grid.Row="1" 
+                             SelectionChanged="PartsListBox_SelectionChanged"
+                             Margin="5">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <Rectangle Width="16" Height="16" Fill="{Binding ColorBrush}" 
+                                               Stroke="Black" StrokeThickness="1" Margin="0,0,8,0"/>
+                                    <TextBlock Text="{Binding Name}" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Grid>
+            </Border>
+            
+            <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Stretch" Background="Transparent"/>
+            
+            <!-- Part Details -->
+            <Border Grid.Column="2" BorderBrush="#CCC" BorderThickness="1" CornerRadius="5" Margin="5,0,0,0">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel x:Name="DetailsPanel" Margin="15" Visibility="Collapsed">
+                        
+                        <!-- Basic Info -->
+                        <TextBlock Text="Part Information" FontWeight="Bold" FontSize="14" Margin="0,0,0,10"/>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="150"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            
+                            <TextBlock Text="Name:" Grid.Row="0" VerticalAlignment="Center" Margin="0,5"/>
+                            <TextBox x:Name="PartNameTextBox" Grid.Row="0" Grid.Column="1" 
+                                     Width="200" HorizontalAlignment="Left" Margin="0,5"
+                                     TextChanged="PartProperty_Changed"/>
+                            
+                            <TextBlock Text="Color:" Grid.Row="1" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <TextBox x:Name="PartColorTextBox" Width="100" 
+                                         TextChanged="PartColor_Changed"/>
+                                <Rectangle x:Name="PartColorPreview" Width="24" Height="24" 
+                                           Stroke="Black" StrokeThickness="1" Margin="10,0,0,0"/>
+                                <Button Content="Pick..." Click="PickColor_Click" Margin="10,0,0,0" Padding="10,2"/>
+                            </StackPanel>
+                            
+                            <TextBlock Text="Spawn Probability:" Grid.Row="2" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <TextBox x:Name="SpawnProbTextBox" Width="80" 
+                                         TextChanged="PartProperty_Changed"/>
+                                <TextBlock Text="(0.0 - 1.0)" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                            </StackPanel>
+                            
+                            <TextBlock Text="Priority:" Grid.Row="3" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <TextBox x:Name="PriorityTextBox" Width="80" 
+                                         TextChanged="PartProperty_Changed"/>
+                                <TextBlock Text="(higher = more important)" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                            </StackPanel>
+                            
+                            <TextBlock Text="Due Date:" Grid.Row="4" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="4" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <TextBox x:Name="DueDateTextBox" Width="100" 
+                                         TextChanged="PartProperty_Changed"/>
+                                <TextBlock Text="ms from creation (0 = no due date)" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                            </StackPanel>
+                            
+                            <TextBlock Text="Expected Proc Time:" Grid.Row="5" VerticalAlignment="Center" Margin="0,5"/>
+                            <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+                                <TextBox x:Name="ExpectedProcTimeTextBox" Width="100" 
+                                         TextChanged="PartProperty_Changed"/>
+                                <TextBlock Text="ms (for Critical Ratio, 0 = auto)" Foreground="Gray" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                            </StackPanel>
+                        </Grid>
+                        
+                        <Separator Margin="0,15"/>
+                        
+                        <!-- Service Times per Queue -->
+                        <TextBlock Text="Processing Times by Queue" FontWeight="Bold" FontSize="14" Margin="0,10,0,10"/>
+                        <TextBlock Text="Define processing time distribution for this part at each queue:" 
+                                   Foreground="Gray" Margin="0,0,0,10"/>
+                        
+                        <DataGrid x:Name="ServiceTimesGrid" AutoGenerateColumns="False" 
+                                  CanUserAddRows="False" CanUserDeleteRows="False"
+                                  HeadersVisibility="Column" GridLinesVisibility="All"
+                                  Background="White" AlternatingRowBackground="#F8F8F8"
+                                  MaxHeight="180" Margin="0,0,0,10"
+                                  CellEditEnding="ServiceTimesGrid_CellEditEnding"
+                                  SelectionChanged="TimesGrid_SelectionChanged">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Queue" Binding="{Binding QueueName}" IsReadOnly="True" Width="90"/>
+                                <DataGridTemplateColumn Header="Distribution" Width="110">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding DistributionType}" Margin="2"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <ComboBox SelectedValue="{Binding DistributionType, UpdateSourceTrigger=PropertyChanged}"
+                                                      ItemsSource="{Binding DistributionOptions, RelativeSource={RelativeSource AncestorType=Window}}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param1" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param1Display}" Margin="2" 
+                                                       Foreground="{Binding Param1Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param1, UpdateSourceTrigger=PropertyChanged}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param2" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param2Display}" Margin="2"
+                                                       Foreground="{Binding Param2Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param2, UpdateSourceTrigger=PropertyChanged}"
+                                                     IsEnabled="{Binding UsesParam2}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param3" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param3Display}" Margin="2"
+                                                       Foreground="{Binding Param3Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param3, UpdateSourceTrigger=PropertyChanged}"
+                                                     IsEnabled="{Binding UsesParam3}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTextColumn Header="Description" Binding="{Binding Description}" IsReadOnly="True" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        
+                        <!-- Setup Times per Queue -->
+                        <TextBlock Text="Setup Times by Queue" FontWeight="Bold" FontSize="14" Margin="0,10,0,10"/>
+                        <TextBlock Text="Setup time added when switching TO this part type (0 = no setup):" 
+                                   Foreground="Gray" Margin="0,0,0,10"/>
+                        
+                        <DataGrid x:Name="SetupTimesGrid" AutoGenerateColumns="False" 
+                                  CanUserAddRows="False" CanUserDeleteRows="False"
+                                  HeadersVisibility="Column" GridLinesVisibility="All"
+                                  Background="White" AlternatingRowBackground="#FFF8F0"
+                                  MaxHeight="180" Margin="0,0,0,10"
+                                  CellEditEnding="SetupTimesGrid_CellEditEnding">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Queue" Binding="{Binding QueueName}" IsReadOnly="True" Width="90"/>
+                                <DataGridTemplateColumn Header="Distribution" Width="110">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding DistributionType}" Margin="2"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <ComboBox SelectedValue="{Binding DistributionType, UpdateSourceTrigger=PropertyChanged}"
+                                                      ItemsSource="{Binding DistributionOptions, RelativeSource={RelativeSource AncestorType=Window}}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param1" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param1Display}" Margin="2" 
+                                                       Foreground="{Binding Param1Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param1, UpdateSourceTrigger=PropertyChanged}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param2" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param2Display}" Margin="2"
+                                                       Foreground="{Binding Param2Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param2, UpdateSourceTrigger=PropertyChanged}"
+                                                     IsEnabled="{Binding UsesParam2}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTemplateColumn Header="Param3" Width="80">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <TextBlock Text="{Binding Param3Display}" Margin="2"
+                                                       Foreground="{Binding Param3Foreground}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                    <DataGridTemplateColumn.CellEditingTemplate>
+                                        <DataTemplate>
+                                            <TextBox Text="{Binding Param3, UpdateSourceTrigger=PropertyChanged}"
+                                                     IsEnabled="{Binding UsesParam3}"/>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellEditingTemplate>
+                                </DataGridTemplateColumn>
+                                <DataGridTextColumn Header="Description" Binding="{Binding Description}" IsReadOnly="True" Width="*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        
+                        <Separator Margin="0,15"/>
+                        
+                        <!-- Initial Queue Probabilities -->
+                        <TextBlock Text="Initial Queue Assignment" FontWeight="Bold" FontSize="14" Margin="0,10,0,10"/>
+                        <TextBlock Text="Probability of assigning new parts to each queue (must sum to 1.0):" 
+                                   Foreground="Gray" Margin="0,0,0,10"/>
+                        
+                        <DataGrid x:Name="InitialQueueGrid" AutoGenerateColumns="False" 
+                                  CanUserAddRows="False" CanUserDeleteRows="False"
+                                  HeadersVisibility="Column" GridLinesVisibility="All"
+                                  Background="White" AlternatingRowBackground="#F8F8F8"
+                                  MaxHeight="150" Margin="0,0,0,5"
+                                  CellEditEnding="InitialQueueGrid_CellEditEnding">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Queue" Binding="{Binding QueueName}" IsReadOnly="True" Width="150"/>
+                                <DataGridTextColumn Header="Probability" Binding="{Binding Probability, UpdateSourceTrigger=PropertyChanged}" Width="100"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        <TextBlock x:Name="InitialProbSumText" Text="Sum: 0.00" Foreground="Gray" Margin="0,0,0,10"/>
+                        
+                        <Separator Margin="0,15"/>
+                        
+                        <!-- Routing Probabilities Matrix -->
+                        <TextBlock Text="Transition Matrix" FontWeight="Bold" FontSize="14" Margin="0,10,0,10"/>
+                        <TextBlock Text="Rows = From Queue, Columns = To Queue (row sums should = 1.0):" 
+                                   Foreground="Gray" Margin="0,0,0,10"/>
+                        
+                        <Border BorderBrush="#CCC" BorderThickness="1" Background="White" 
+                                HorizontalAlignment="Left" Margin="0,0,0,5">
+                            <Grid x:Name="RoutingMatrixGrid">
+                                <!-- Will be populated dynamically -->
+                            </Grid>
+                        </Border>
+                        <TextBlock x:Name="RoutingSumText" Text="" Foreground="Gray" TextWrapping="Wrap"/>
+                        
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+        
+        <!-- Status Bar -->
+        <Border Grid.Row="2" Background="#F0F0F0" Padding="10,8" Margin="0,10,0,0" CornerRadius="3">
+            <TextBlock x:Name="StatusText" Text="Ready" FontSize="12"/>
+        </Border>
+    </Grid>
+</Window>

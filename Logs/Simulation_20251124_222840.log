@@ -1,0 +1,27 @@
+[2025-11-24 22:28:40.087] [INFO] Simulation logger initialized
+[2025-11-24 22:28:40.088] [INFO] Application started
+[2025-11-24 22:28:40.113] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:28:40.118] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:28:40.118] [INFO] Loaded config with queues:
+[2025-11-24 22:28:40.118] [INFO]   Queue 0: 'Assembly Station' (2 servers, FCFS)
+[2025-11-24 22:28:40.118] [INFO]   Queue 1: 'Inspection Area' (3 servers, FCFS)
+[2025-11-24 22:28:40.118] [INFO]   Queue 2: 'Packaging Line' (1 servers, FCFS)
+[2025-11-24 22:28:40.124] [INFO] Layout enabled with scale 1
+[2025-11-24 22:28:40.125] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:28:40.125] [INFO] Initializing QueueSystem...
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:28:40.128] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:28:40.133] [INFO] Creating queue 0 with name: 'Assembly Station'
+[2025-11-24 22:28:40.133] [INFO] Creating queue 1 with name: 'Inspection Area'
+[2025-11-24 22:28:40.133] [INFO] Creating queue 2 with name: 'Packaging Line'
+[2025-11-24 22:28:40.134] [INFO] Initialized with 3 queues
+[2025-11-24 22:28:40.154] [INFO] Dashboard server started at http://localhost:5000
+[2025-11-24 22:28:40.154] [INFO] Dashboard enabled at http://localhost:5000
+[2025-11-24 22:32:22.523] [INFO] Application closing
+[2025-11-24 22:32:22.524] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:32:22.535] [INFO] Dashboard server stopped
+[2025-11-24 22:32:22.551] [INFO] Saved view config to Inputs\view_config.json

@@ -1,0 +1,31 @@
+[2025-11-24 19:13:10.511] [INFO] Simulation logger initialized
+[2025-11-24 19:13:10.512] [INFO] Application started
+[2025-11-24 19:13:10.545] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 19:13:10.547] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 19:13:10.550] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:13:10.550] [INFO] Initializing QueueSystem...
+[2025-11-24 19:13:10.554] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:13:10.554] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:13:10.600] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:13:10.600] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:13:10.600] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:13:10.600] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:13:10.607] [INFO] Initialized with 3 queues
+[2025-11-24 19:13:17.172] [INFO] Load layout button clicked
+[2025-11-24 19:13:20.043] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\Layout\layout_config.json
+[2025-11-24 19:13:20.049] [INFO] Layout enabled with scale 1
+[2025-11-24 19:13:20.049] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 19:13:20.050] [INFO] Resetting...
+[2025-11-24 19:13:20.050] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 19:13:20.051] [INFO] Initializing QueueSystem...
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeA at Queue 0: Normal(μ=2000, σ=500)
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000)
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeA at Queue 2: Uniform(1000, 2500)
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeB at Queue 0: Constant(1500)
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeB at Queue 1: Normal(μ=2500, σ=800)
+[2025-11-24 19:13:20.054] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000)
+[2025-11-24 19:13:20.058] [INFO] Initialized with 3 queues
+[2025-11-24 19:13:20.059] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\Layout\layout_config.json
+[2025-11-24 19:13:37.799] [INFO] Application closing
+[2025-11-24 19:13:37.799] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 19:13:37.813] [INFO] Saved view config to Inputs\view_config.json

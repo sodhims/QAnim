@@ -1,0 +1,112 @@
+{
+  "AnimationSpeed": 1,
+  "CircleRadius": 8,
+  "Spacing": 20,
+  "CategoryColors": {
+    "TypeA": "#FF4444",
+    "TypeB": "#44FF44",
+    "TypeC": "#4444FF"
+  },
+  "Layout": {
+    "Enabled": true,
+    "Scale": 1,
+    "InputBuffer": {
+      "X": 50,
+      "Y": 50,
+      "Width": 180,
+      "Height": 35,
+      "LabelOffsetX": -90,
+      "LabelOffsetY": 0
+    },
+    "ExitPoint": {
+      "X": 590,
+      "Y": 290,
+      "Width": null,
+      "Height": null,
+      "LabelOffsetX": -90,
+      "LabelOffsetY": 0
+    },
+    "QueuePositions": {
+      "0": {
+        "X": 120,
+        "Y": 240,
+        "Width": 100,
+        "Height": 30,
+        "LabelOffsetX": -90,
+        "LabelOffsetY": 0
+      },
+      "1": {
+        "X": 480,
+        "Y": 150,
+        "Width": 100,
+        "Height": 30,
+        "LabelOffsetX": -90,
+        "LabelOffsetY": 0
+      },
+      "2": {
+        "X": 370,
+        "Y": 380,
+        "Width": 100,
+        "Height": 30,
+        "LabelOffsetX": -90,
+        "LabelOffsetY": 0
+      },
+      "3": {
+        "X": 140,
+        "Y": 420,
+        "Width": 100,
+        "Height": 30,
+        "LabelOffsetX": -90,
+        "LabelOffsetY": 0
+      }
+    },
+    "Paths": [
+      {
+        "From": "input",
+        "To": "0",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "input",
+        "To": "1",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "1",
+        "To": "2",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "1",
+        "To": "exit",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "0",
+        "To": "exit",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "2",
+        "To": "exit",
+        "Waypoints": [],
+        "Color": null
+      },
+      {
+        "From": "2",
+        "To": "0",
+        "Waypoints": [],
+        "Color": null
+      }
+    ],
+    "ShowPaths": true,
+    "PathColor": "#AAAAAA",
+    "PathThickness": 2
+  },
+  "LayoutEditorPath": "C:\\Users\\sodhi\\source\\repos\\LayoutEditor\\bin\\Release\\net8.0-windows\\LayoutEditor.exe"
+}

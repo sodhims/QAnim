@@ -1,0 +1,80 @@
+[2025-11-24 22:19:35.797] [INFO] Simulation logger initialized
+[2025-11-24 22:19:35.799] [INFO] Application started
+[2025-11-24 22:19:35.835] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:19:35.837] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:19:35.837] [INFO] Loaded config with queues:
+[2025-11-24 22:19:35.837] [INFO]   Queue 0: 'Assembly Station' (2 servers, FCFS)
+[2025-11-24 22:19:35.837] [INFO]   Queue 1: 'Inspection Area' (3 servers, FCFS)
+[2025-11-24 22:19:35.837] [INFO]   Queue 2: 'Packaging Line' (1 servers, FCFS)
+[2025-11-24 22:19:35.846] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:19:35.847] [INFO] Initializing QueueSystem...
+[2025-11-24 22:19:35.850] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:19:35.850] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:19:35.851] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:19:35.851] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:19:35.851] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:19:35.851] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:19:35.853] [INFO] Initialized with 3 queues
+[2025-11-24 22:19:35.877] [INFO] Dashboard server started at http://localhost:5000
+[2025-11-24 22:19:35.877] [INFO] Dashboard enabled at http://localhost:5000
+[2025-11-24 22:19:38.056] [INFO] Load layout button clicked
+[2025-11-24 22:19:39.763] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:19:39.767] [INFO] Layout enabled with scale 1
+[2025-11-24 22:19:39.767] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:19:39.767] [INFO] Resetting...
+[2025-11-24 22:19:39.768] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:19:39.768] [INFO] Initializing QueueSystem...
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:19:39.770] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:19:39.772] [INFO] Creating queue 0 with name: 'Assembly Station'
+[2025-11-24 22:19:39.773] [INFO] Creating queue 1 with name: 'Inspection Area'
+[2025-11-24 22:19:39.773] [INFO] Creating queue 2 with name: 'Packaging Line'
+[2025-11-24 22:19:39.773] [INFO] Initialized with 3 queues
+[2025-11-24 22:19:39.773] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:20:00.109] [INFO] Saved simulation config to Inputs\Inputs
+[2025-11-24 22:20:00.109] [INFO] Queue settings saved
+[2025-11-24 22:20:04.271] [INFO] Keyboard shortcut pressed: Ctrl+R
+[2025-11-24 22:20:04.272] [INFO] Reload config button clicked
+[2025-11-24 22:20:04.273] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 22:20:04.274] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 22:20:04.274] [INFO] Loaded config with queues:
+[2025-11-24 22:20:04.274] [INFO]   Queue 0: 'Assembly Station' (2 servers, FCFS)
+[2025-11-24 22:20:04.274] [INFO]   Queue 1: 'Inspection Area' (3 servers, FCFS)
+[2025-11-24 22:20:04.274] [INFO]   Queue 2: 'Packaging Line' (1 servers, FCFS)
+[2025-11-24 22:20:04.274] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:20:04.274] [INFO] Resetting...
+[2025-11-24 22:20:04.274] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:20:04.274] [INFO] Initializing QueueSystem...
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:20:04.277] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:20:04.278] [INFO] Initialized with 3 queues
+[2025-11-24 22:20:08.426] [INFO] Load layout button clicked
+[2025-11-24 22:20:10.847] [INFO] Loaded layout config from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:20:10.847] [INFO] Layout enabled with scale 1
+[2025-11-24 22:20:10.847] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 22:20:10.847] [INFO] Resetting...
+[2025-11-24 22:20:10.847] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:20:10.847] [INFO] Initializing QueueSystem...
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeA at Queue 0: N(μ=2000, σ=500) ms
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeA at Queue 1: Exp(mean=3000) ms
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeA at Queue 2: U(1000, 2500) ms
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeB at Queue 0: Constant(1500 ms)
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeB at Queue 1: N(μ=2500, σ=800) ms
+[2025-11-24 22:20:10.848] [INFO] Service time for TypeB at Queue 2: Exp(mean=2000) ms
+[2025-11-24 22:20:10.849] [INFO] Creating queue 0 with name: 'Assembly Station'
+[2025-11-24 22:20:10.849] [INFO] Creating queue 1 with name: 'Inspection Area'
+[2025-11-24 22:20:10.849] [INFO] Creating queue 2 with name: 'Packaging Line'
+[2025-11-24 22:20:10.849] [INFO] Initialized with 3 queues
+[2025-11-24 22:20:10.849] [INFO] Layout loaded from C:\Users\sodhi\source\repos\QAnim\QAnim\Layout\layout_config.json
+[2025-11-24 22:20:15.906] [INFO] Application closing
+[2025-11-24 22:20:15.906] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 22:20:15.909] [INFO] Dashboard server stopped
+[2025-11-24 22:20:15.912] [INFO] Saved view config to Inputs\view_config.json

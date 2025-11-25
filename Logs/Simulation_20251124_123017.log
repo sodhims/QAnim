@@ -1,0 +1,293 @@
+[2025-11-24 12:30:17.962] [INFO] Simulation logger initialized
+[2025-11-24 12:30:17.962] [INFO] Application started
+[2025-11-24 12:30:18.010] [INFO] Loaded simulation config from Inputs\simulation_config.json
+[2025-11-24 12:30:18.031] [INFO] Loaded view config from Inputs\view_config.json
+[2025-11-24 12:30:18.036] [INFO] Config loaded: 3 queues, 3 job categories
+[2025-11-24 12:30:18.036] [INFO] Initializing QueueSystem...
+[2025-11-24 12:30:18.040] [INFO] Initialized with 3 queues
+[2025-11-24 12:30:24.810] [INFO] Reset button clicked
+[2025-11-24 12:30:24.811] [INFO] Resetting...
+[2025-11-24 12:30:24.813] [INFO] Stopping. Created=0, Completed=0
+[2025-11-24 12:30:24.814] [INFO] Initializing QueueSystem...
+[2025-11-24 12:30:24.818] [INFO] Initialized with 3 queues
+[2025-11-24 12:30:33.208] [INFO] Start button clicked
+[2025-11-24 12:30:33.208] [INFO] Starting simulation...
+[2025-11-24 12:30:33.869] [DEBUG] Job 1 (TypeB) -> Queue 1
+[2025-11-24 12:30:34.755] [DEBUG] Job 2 (TypeA) -> Queue 0
+[2025-11-24 12:30:35.763] [DEBUG] Job 3 (TypeC) -> Queue 1
+[2025-11-24 12:30:36.541] [DEBUG] Job 4 (TypeC) -> Queue 0
+[2025-11-24 12:30:36.906] [DEBUG] Job 5 (TypeA) -> Queue 0
+[2025-11-24 12:30:37.273] [DEBUG] Queue 0: Job 2 (TypeA) completed service #1
+[2025-11-24 12:30:37.274] [DEBUG] Job 2 (TypeA) completed after 1 services
+[2025-11-24 12:30:37.527] [DEBUG] Job 6 (TypeA) -> Queue 0
+[2025-11-24 12:30:37.643] [DEBUG] Queue 1: Job 1 (TypeB) completed service #1
+[2025-11-24 12:30:37.643] [DEBUG] Job 1 (TypeB) completed after 1 services
+[2025-11-24 12:30:38.170] [DEBUG] Job 7 (TypeA) -> Queue 2
+[2025-11-24 12:30:38.921] [DEBUG] Queue 0: Job 4 (TypeC) completed service #1
+[2025-11-24 12:30:38.921] [DEBUG] Job 4 (TypeC) completed after 1 services
+[2025-11-24 12:30:38.969] [DEBUG] Job 8 (TypeA) -> Queue 1
+[2025-11-24 12:30:39.722] [DEBUG] Job 9 (TypeA) -> Queue 2
+[2025-11-24 12:30:40.370] [DEBUG] Queue 1: Job 3 (TypeC) completed service #1
+[2025-11-24 12:30:40.370] [DEBUG] Job 3 (TypeC) completed after 1 services
+[2025-11-24 12:30:40.455] [DEBUG] Job 10 (TypeB) -> Queue 2
+[2025-11-24 12:30:41.183] [DEBUG] Queue 0: Job 5 (TypeA) completed service #1
+[2025-11-24 12:30:41.183] [DEBUG] Job 5 (TypeA) completed after 1 services
+[2025-11-24 12:30:41.428] [DEBUG] Queue 2: Job 7 (TypeA) completed service #1
+[2025-11-24 12:30:41.428] [DEBUG] Job 7 (TypeA) completed after 1 services
+[2025-11-24 12:30:41.487] [DEBUG] Job 11 (TypeA) -> Queue 2
+[2025-11-24 12:30:42.116] [DEBUG] Job 12 (TypeC) -> Queue 1
+[2025-11-24 12:30:42.265] [DEBUG] Job 13 (TypeA) -> Queue 2
+[2025-11-24 12:30:42.573] [DEBUG] Job 14 (TypeC) -> Queue 1
+[2025-11-24 12:30:42.872] [DEBUG] Job 15 (TypeA) -> Queue 2
+[2025-11-24 12:30:43.093] [DEBUG] Job 16 (TypeC) -> Queue 0
+[2025-11-24 12:30:43.203] [DEBUG] Queue 2: Job 9 (TypeA) completed service #1
+[2025-11-24 12:30:43.203] [DEBUG] Job 9 (TypeA) completed after 1 services
+[2025-11-24 12:30:43.445] [DEBUG] Job 17 (TypeA) -> Queue 0
+[2025-11-24 12:30:43.477] [DEBUG] Queue 0: Job 6 (TypeA) completed service #1
+[2025-11-24 12:30:43.477] [DEBUG] Job 6 (TypeA) completed after 1 services
+[2025-11-24 12:30:43.725] [DEBUG] Job 18 (TypeB) -> Queue 2
+[2025-11-24 12:30:43.974] [DEBUG] Job 19 (TypeB) -> Queue 1
+[2025-11-24 12:30:44.020] [DEBUG] Queue 1: Job 8 (TypeA) completed service #1
+[2025-11-24 12:30:44.020] [INFO] Job 8 (TypeA): Queue 1 -> Queue 0
+[2025-11-24 12:30:44.272] [DEBUG] Job 20 (TypeA) -> Queue 1
+[2025-11-24 12:30:44.344] [DEBUG] Queue 2: Job 10 (TypeB) completed service #1
+[2025-11-24 12:30:44.344] [DEBUG] Job 10 (TypeB) completed after 1 services
+[2025-11-24 12:30:44.444] [DEBUG] Queue 0: Job 16 (TypeC) completed service #1
+[2025-11-24 12:30:44.444] [DEBUG] Job 16 (TypeC) completed after 1 services
+[2025-11-24 12:30:44.547] [DEBUG] Job 21 (TypeC) -> Queue 1
+[2025-11-24 12:30:44.903] [DEBUG] Job 22 (TypeB) -> Queue 1
+[2025-11-24 12:30:45.089] [DEBUG] Job 23 (TypeB) -> Queue 2
+[2025-11-24 12:30:45.159] [DEBUG] Queue 2: Job 11 (TypeA) completed service #1
+[2025-11-24 12:30:45.159] [DEBUG] Job 11 (TypeA) completed after 1 services
+[2025-11-24 12:30:45.193] [DEBUG] Queue 1: Job 12 (TypeC) completed service #1
+[2025-11-24 12:30:45.193] [DEBUG] Job 12 (TypeC) completed after 1 services
+[2025-11-24 12:30:45.342] [DEBUG] Job 24 (TypeC) -> Queue 1
+[2025-11-24 12:30:45.665] [DEBUG] Job 25 (TypeB) -> Queue 1
+[2025-11-24 12:30:45.742] [DEBUG] Queue 0: Job 17 (TypeA) completed service #1
+[2025-11-24 12:30:45.742] [DEBUG] Job 17 (TypeA) completed after 1 services
+[2025-11-24 12:30:45.906] [DEBUG] Job 26 (TypeC) -> Queue 2
+[2025-11-24 12:30:46.199] [DEBUG] Job 27 (TypeA) -> Queue 0
+[2025-11-24 12:30:46.205] [DEBUG] Queue 2: Job 13 (TypeA) completed service #1
+[2025-11-24 12:30:46.205] [DEBUG] Job 13 (TypeA) completed after 1 services
+[2025-11-24 12:30:46.321] [DEBUG] Queue 1: Job 14 (TypeC) completed service #1
+[2025-11-24 12:30:46.321] [DEBUG] Job 14 (TypeC) completed after 1 services
+[2025-11-24 12:30:46.408] [DEBUG] Job 28 (TypeB) -> Queue 2
+[2025-11-24 12:30:46.634] [DEBUG] Job 29 (TypeB) -> Queue 1
+[2025-11-24 12:30:46.945] [DEBUG] Queue 0: Job 8 (TypeA) completed service #2
+[2025-11-24 12:30:46.945] [DEBUG] Job 8 (TypeA) completed after 2 services
+[2025-11-24 12:30:46.988] [DEBUG] Job 30 (TypeB) -> Queue 0
+[2025-11-24 12:30:47.263] [DEBUG] Queue 1: Job 19 (TypeB) completed service #1
+[2025-11-24 12:30:47.264] [DEBUG] Job 19 (TypeB) completed after 1 services
+[2025-11-24 12:30:47.317] [DEBUG] Job 31 (TypeA) -> Queue 0
+[2025-11-24 12:30:47.371] [DEBUG] Queue 2: Job 15 (TypeA) completed service #1
+[2025-11-24 12:30:47.371] [DEBUG] Job 15 (TypeA) completed after 1 services
+[2025-11-24 12:30:47.666] [DEBUG] Job 32 (TypeA) -> Queue 2
+[2025-11-24 12:30:47.912] [DEBUG] Job 33 (TypeC) -> Queue 2
+[2025-11-24 12:30:48.034] [DEBUG] Queue 2: Job 18 (TypeB) completed service #1
+[2025-11-24 12:30:48.034] [DEBUG] Job 18 (TypeB) completed after 1 services
+[2025-11-24 12:30:48.127] [DEBUG] Queue 0: Job 27 (TypeA) completed service #1
+[2025-11-24 12:30:48.127] [INFO] Job 27 (TypeA): Queue 0 -> Queue 1
+[2025-11-24 12:30:48.176] [DEBUG] Job 34 (TypeA) -> Queue 0
+[2025-11-24 12:30:48.475] [DEBUG] Queue 1: Job 20 (TypeA) completed service #1
+[2025-11-24 12:30:48.475] [DEBUG] Job 20 (TypeA) completed after 1 services
+[2025-11-24 12:30:48.509] [DEBUG] Job 35 (TypeB) -> Queue 1
+[2025-11-24 12:30:48.745] [DEBUG] Queue 0: Job 30 (TypeB) completed service #1
+[2025-11-24 12:30:48.745] [INFO] Job 30 (TypeB): Queue 0 -> Queue 1
+[2025-11-24 12:30:48.780] [DEBUG] Job 36 (TypeB) -> Queue 0
+[2025-11-24 12:30:48.866] [DEBUG] Queue 2: Job 23 (TypeB) completed service #1
+[2025-11-24 12:30:48.866] [DEBUG] Job 23 (TypeB) completed after 1 services
+[2025-11-24 12:30:49.072] [DEBUG] Job 37 (TypeA) -> Queue 0
+[2025-11-24 12:30:49.294] [DEBUG] Job 38 (TypeC) -> Queue 0
+[2025-11-24 12:30:49.509] [DEBUG] Job 39 (TypeA) -> Queue 2
+[2025-11-24 12:30:49.574] [DEBUG] Queue 1: Job 21 (TypeC) completed service #1
+[2025-11-24 12:30:49.574] [DEBUG] Job 21 (TypeC) completed after 1 services
+[2025-11-24 12:30:49.694] [DEBUG] Queue 0: Job 31 (TypeA) completed service #1
+[2025-11-24 12:30:49.694] [DEBUG] Job 31 (TypeA) completed after 1 services
+[2025-11-24 12:30:49.755] [DEBUG] Queue 2: Job 26 (TypeC) completed service #1
+[2025-11-24 12:30:49.755] [DEBUG] Job 26 (TypeC) completed after 1 services
+[2025-11-24 12:30:49.898] [DEBUG] Job 40 (TypeA) -> Queue 0
+[2025-11-24 12:30:50.109] [DEBUG] Job 41 (TypeA) -> Queue 1
+[2025-11-24 12:30:50.387] [DEBUG] Queue 0: Job 34 (TypeA) completed service #1
+[2025-11-24 12:30:50.387] [INFO] Job 34 (TypeA): Queue 0 -> Queue 1
+[2025-11-24 12:30:50.496] [DEBUG] Job 42 (TypeB) -> Queue 1
+[2025-11-24 12:30:50.642] [DEBUG] Queue 2: Job 28 (TypeB) completed service #1
+[2025-11-24 12:30:50.642] [DEBUG] Job 28 (TypeB) completed after 1 services
+[2025-11-24 12:30:50.827] [DEBUG] Job 43 (TypeC) -> Queue 0
+[2025-11-24 12:30:51.009] [DEBUG] Queue 1: Job 22 (TypeB) completed service #1
+[2025-11-24 12:30:51.009] [DEBUG] Job 22 (TypeB) completed after 1 services
+[2025-11-24 12:30:51.096] [DEBUG] Queue 0: Job 36 (TypeB) completed service #1
+[2025-11-24 12:30:51.096] [INFO] Job 36 (TypeB): Queue 0 -> Queue 1
+[2025-11-24 12:30:51.243] [DEBUG] Job 44 (TypeA) -> Queue 1
+[2025-11-24 12:30:51.407] [DEBUG] Job 45 (TypeC) -> Queue 2
+[2025-11-24 12:30:51.730] [DEBUG] Queue 2: Job 32 (TypeA) completed service #1
+[2025-11-24 12:30:51.730] [DEBUG] Job 32 (TypeA) completed after 1 services
+[2025-11-24 12:30:51.766] [DEBUG] Job 46 (TypeA) -> Queue 2
+[2025-11-24 12:30:52.132] [DEBUG] Job 47 (TypeC) -> Queue 0
+[2025-11-24 12:30:52.172] [DEBUG] Queue 1: Job 24 (TypeC) completed service #1
+[2025-11-24 12:30:52.172] [DEBUG] Job 24 (TypeC) completed after 1 services
+[2025-11-24 12:30:52.224] [DEBUG] Queue 0: Job 37 (TypeA) completed service #1
+[2025-11-24 12:30:52.224] [INFO] Job 37 (TypeA): Queue 0 -> Queue 2
+[2025-11-24 12:30:52.387] [DEBUG] Queue 2: Job 33 (TypeC) completed service #1
+[2025-11-24 12:30:52.387] [DEBUG] Job 33 (TypeC) completed after 1 services
+[2025-11-24 12:30:52.398] [DEBUG] Job 48 (TypeB) -> Queue 2
+[2025-11-24 12:30:52.604] [DEBUG] Job 49 (TypeA) -> Queue 1
+[2025-11-24 12:30:52.882] [DEBUG] Job 50 (TypeC) -> Queue 0
+[2025-11-24 12:30:53.197] [DEBUG] Queue 0: Job 38 (TypeC) completed service #1
+[2025-11-24 12:30:53.197] [DEBUG] Job 38 (TypeC) completed after 1 services
+[2025-11-24 12:30:53.202] [DEBUG] Job 51 (TypeC) -> Queue 0
+[2025-11-24 12:30:53.531] [DEBUG] Queue 2: Job 39 (TypeA) completed service #1
+[2025-11-24 12:30:53.531] [DEBUG] Job 39 (TypeA) completed after 1 services
+[2025-11-24 12:30:53.563] [DEBUG] Job 52 (TypeC) -> Queue 1
+[2025-11-24 12:30:53.717] [DEBUG] Queue 1: Job 25 (TypeB) completed service #1
+[2025-11-24 12:30:53.717] [DEBUG] Job 25 (TypeB) completed after 1 services
+[2025-11-24 12:30:53.963] [DEBUG] Job 53 (TypeB) -> Queue 2
+[2025-11-24 12:30:54.364] [DEBUG] Queue 0: Job 40 (TypeA) completed service #1
+[2025-11-24 12:30:54.364] [INFO] Job 40 (TypeA): Queue 0 -> Queue 2
+[2025-11-24 12:30:54.375] [DEBUG] Job 54 (TypeB) -> Queue 2
+[2025-11-24 12:30:54.666] [DEBUG] Queue 2: Job 45 (TypeC) completed service #1
+[2025-11-24 12:30:54.666] [DEBUG] Job 45 (TypeC) completed after 1 services
+[2025-11-24 12:30:54.713] [DEBUG] Job 55 (TypeA) -> Queue 0
+[2025-11-24 12:30:54.750] [DEBUG] Queue 1: Job 29 (TypeB) completed service #1
+[2025-11-24 12:30:54.751] [DEBUG] Job 29 (TypeB) completed after 1 services
+[2025-11-24 12:30:55.043] [DEBUG] Job 56 (TypeA) -> Queue 1
+[2025-11-24 12:30:55.117] [DEBUG] Queue 2: Job 46 (TypeA) completed service #1
+[2025-11-24 12:30:55.117] [DEBUG] Job 46 (TypeA) completed after 1 services
+[2025-11-24 12:30:55.422] [DEBUG] Job 57 (TypeA) -> Queue 1
+[2025-11-24 12:30:55.589] [DEBUG] Queue 0: Job 43 (TypeC) completed service #1
+[2025-11-24 12:30:55.589] [DEBUG] Job 43 (TypeC) completed after 1 services
+[2025-11-24 12:30:55.697] [DEBUG] Job 58 (TypeB) -> Queue 0
+[2025-11-24 12:30:55.823] [DEBUG] Job 59 (TypeA) -> Queue 1
+[2025-11-24 12:30:55.942] [DEBUG] Queue 1: Job 27 (TypeA) completed service #2
+[2025-11-24 12:30:55.943] [DEBUG] Job 27 (TypeA) completed after 2 services
+[2025-11-24 12:30:56.044] [DEBUG] Job 60 (TypeB) -> Queue 0
+[2025-11-24 12:30:56.143] [DEBUG] Queue 2: Job 37 (TypeA) completed service #2
+[2025-11-24 12:30:56.143] [DEBUG] Job 37 (TypeA) completed after 2 services
+[2025-11-24 12:30:56.297] [DEBUG] Job 61 (TypeC) -> Queue 0
+[2025-11-24 12:30:56.455] [DEBUG] Queue 0: Job 47 (TypeC) completed service #1
+[2025-11-24 12:30:56.455] [DEBUG] Job 47 (TypeC) completed after 1 services
+[2025-11-24 12:30:56.660] [DEBUG] Job 62 (TypeC) -> Queue 0
+[2025-11-24 12:30:56.778] [DEBUG] Queue 1: Job 35 (TypeB) completed service #1
+[2025-11-24 12:30:56.778] [DEBUG] Job 35 (TypeB) completed after 1 services
+[2025-11-24 12:30:56.783] [DEBUG] Queue 2: Job 48 (TypeB) completed service #1
+[2025-11-24 12:30:56.783] [DEBUG] Job 48 (TypeB) completed after 1 services
+[2025-11-24 12:30:56.975] [DEBUG] Job 63 (TypeA) -> Queue 0
+[2025-11-24 12:30:57.226] [DEBUG] Job 64 (TypeA) -> Queue 0
+[2025-11-24 12:30:57.273] [DEBUG] Queue 2: Job 53 (TypeB) completed service #1
+[2025-11-24 12:30:57.273] [DEBUG] Job 53 (TypeB) completed after 1 services
+[2025-11-24 12:30:57.454] [DEBUG] Queue 0: Job 50 (TypeC) completed service #1
+[2025-11-24 12:30:57.454] [DEBUG] Job 50 (TypeC) completed after 1 services
+[2025-11-24 12:30:57.534] [DEBUG] Job 65 (TypeA) -> Queue 0
+[2025-11-24 12:30:57.769] [DEBUG] Queue 1: Job 30 (TypeB) completed service #2
+[2025-11-24 12:30:57.769] [DEBUG] Job 30 (TypeB) completed after 2 services
+[2025-11-24 12:30:57.889] [DEBUG] Job 66 (TypeA) -> Queue 1
+[2025-11-24 12:30:58.103] [DEBUG] Job 67 (TypeC) -> Queue 2
+[2025-11-24 12:30:58.137] [DEBUG] Queue 0: Job 51 (TypeC) completed service #1
+[2025-11-24 12:30:58.137] [DEBUG] Job 51 (TypeC) completed after 1 services
+[2025-11-24 12:30:58.228] [DEBUG] Queue 2: Job 40 (TypeA) completed service #2
+[2025-11-24 12:30:58.228] [DEBUG] Job 40 (TypeA) completed after 2 services
+[2025-11-24 12:30:58.435] [DEBUG] Job 68 (TypeB) -> Queue 2
+[2025-11-24 12:30:58.647] [DEBUG] Queue 2: Job 54 (TypeB) completed service #1
+[2025-11-24 12:30:58.647] [DEBUG] Job 54 (TypeB) completed after 1 services
+[2025-11-24 12:30:58.790] [DEBUG] Job 69 (TypeB) -> Queue 1
+[2025-11-24 12:30:59.030] [DEBUG] Queue 1: Job 41 (TypeA) completed service #1
+[2025-11-24 12:30:59.031] [DEBUG] Job 41 (TypeA) completed after 1 services
+[2025-11-24 12:30:59.087] [DEBUG] Job 70 (TypeA) -> Queue 0
+[2025-11-24 12:30:59.142] [DEBUG] Queue 0: Job 55 (TypeA) completed service #1
+[2025-11-24 12:30:59.142] [DEBUG] Job 55 (TypeA) completed after 1 services
+[2025-11-24 12:30:59.446] [DEBUG] Job 71 (TypeB) -> Queue 1
+[2025-11-24 12:30:59.485] [DEBUG] Queue 2: Job 67 (TypeC) completed service #1
+[2025-11-24 12:30:59.485] [DEBUG] Job 67 (TypeC) completed after 1 services
+[2025-11-24 12:30:59.707] [DEBUG] Job 72 (TypeC) -> Queue 1
+[2025-11-24 12:31:00.086] [DEBUG] Job 73 (TypeA) -> Queue 0
+[2025-11-24 12:31:00.136] [DEBUG] Queue 0: Job 58 (TypeB) completed service #1
+[2025-11-24 12:31:00.136] [DEBUG] Job 58 (TypeB) completed after 1 services
+[2025-11-24 12:31:00.157] [DEBUG] Queue 2: Job 68 (TypeB) completed service #1
+[2025-11-24 12:31:00.157] [INFO] Job 68 (TypeB): Queue 2 -> Queue 0
+[2025-11-24 12:31:00.252] [DEBUG] Queue 1: Job 34 (TypeA) completed service #2
+[2025-11-24 12:31:00.252] [INFO] Job 34 (TypeA): Queue 1 -> Queue 2
+[2025-11-24 12:31:00.434] [DEBUG] Job 74 (TypeA) -> Queue 1
+[2025-11-24 12:31:00.720] [DEBUG] Job 75 (TypeB) -> Queue 1
+[2025-11-24 12:31:01.067] [DEBUG] Job 76 (TypeB) -> Queue 0
+[2025-11-24 12:31:01.254] [DEBUG] Job 77 (TypeA) -> Queue 0
+[2025-11-24 12:31:01.282] [DEBUG] Queue 2: Job 34 (TypeA) completed service #3
+[2025-11-24 12:31:01.282] [DEBUG] Job 34 (TypeA) completed after 3 services
+[2025-11-24 12:31:01.407] [DEBUG] Queue 0: Job 60 (TypeB) completed service #1
+[2025-11-24 12:31:01.407] [DEBUG] Job 60 (TypeB) completed after 1 services
+[2025-11-24 12:31:01.475] [DEBUG] Job 78 (TypeA) -> Queue 1
+[2025-11-24 12:31:01.584] [DEBUG] Queue 1: Job 42 (TypeB) completed service #1
+[2025-11-24 12:31:01.584] [DEBUG] Job 42 (TypeB) completed after 1 services
+[2025-11-24 12:31:01.864] [DEBUG] Job 79 (TypeB) -> Queue 2
+[2025-11-24 12:31:02.178] [DEBUG] Job 80 (TypeA) -> Queue 0
+[2025-11-24 12:31:02.522] [DEBUG] Queue 0: Job 61 (TypeC) completed service #1
+[2025-11-24 12:31:02.522] [DEBUG] Job 61 (TypeC) completed after 1 services
+[2025-11-24 12:31:02.559] [DEBUG] Job 81 (TypeB) -> Queue 1
+[2025-11-24 12:31:02.713] [DEBUG] Job 82 (TypeA) -> Queue 0
+[2025-11-24 12:31:02.769] [DEBUG] Queue 2: Job 79 (TypeB) completed service #1
+[2025-11-24 12:31:02.769] [DEBUG] Job 79 (TypeB) completed after 1 services
+[2025-11-24 12:31:03.020] [DEBUG] Queue 1: Job 36 (TypeB) completed service #2
+[2025-11-24 12:31:03.020] [DEBUG] Job 36 (TypeB) completed after 2 services
+[2025-11-24 12:31:03.097] [DEBUG] Job 83 (TypeC) -> Queue 2
+[2025-11-24 12:31:03.374] [DEBUG] Job 84 (TypeA) -> Queue 0
+[2025-11-24 12:31:03.569] [DEBUG] Queue 0: Job 62 (TypeC) completed service #1
+[2025-11-24 12:31:03.569] [DEBUG] Job 62 (TypeC) completed after 1 services
+[2025-11-24 12:31:03.716] [DEBUG] Job 85 (TypeB) -> Queue 1
+[2025-11-24 12:31:03.757] [DEBUG] Queue 2: Job 83 (TypeC) completed service #1
+[2025-11-24 12:31:03.757] [DEBUG] Job 83 (TypeC) completed after 1 services
+[2025-11-24 12:31:04.050] [DEBUG] Queue 1: Job 44 (TypeA) completed service #1
+[2025-11-24 12:31:04.050] [DEBUG] Job 44 (TypeA) completed after 1 services
+[2025-11-24 12:31:04.062] [DEBUG] Job 86 (TypeC) -> Queue 1
+[2025-11-24 12:31:04.386] [DEBUG] Job 87 (TypeC) -> Queue 0
+[2025-11-24 12:31:04.605] [DEBUG] Job 88 (TypeA) -> Queue 0
+[2025-11-24 12:31:04.609] [DEBUG] Queue 0: Job 63 (TypeA) completed service #1
+[2025-11-24 12:31:04.609] [DEBUG] Job 63 (TypeA) completed after 1 services
+[2025-11-24 12:31:04.852] [DEBUG] Job 89 (TypeC) -> Queue 2
+[2025-11-24 12:31:04.883] [DEBUG] Queue 1: Job 49 (TypeA) completed service #1
+[2025-11-24 12:31:04.883] [INFO] Job 49 (TypeA): Queue 1 -> Queue 0
+[2025-11-24 12:31:05.057] [DEBUG] Job 90 (TypeB) -> Queue 1
+[2025-11-24 12:31:05.262] [DEBUG] Queue 0: Job 64 (TypeA) completed service #1
+[2025-11-24 12:31:05.262] [DEBUG] Job 64 (TypeA) completed after 1 services
+[2025-11-24 12:31:05.408] [DEBUG] Job 91 (TypeB) -> Queue 2
+[2025-11-24 12:31:05.604] [DEBUG] Job 92 (TypeA) -> Queue 2
+[2025-11-24 12:31:05.739] [DEBUG] Queue 1: Job 52 (TypeC) completed service #1
+[2025-11-24 12:31:05.739] [DEBUG] Job 52 (TypeC) completed after 1 services
+[2025-11-24 12:31:05.880] [DEBUG] Job 93 (TypeB) -> Queue 2
+[2025-11-24 12:31:05.952] [DEBUG] Queue 2: Job 89 (TypeC) completed service #1
+[2025-11-24 12:31:05.952] [DEBUG] Job 89 (TypeC) completed after 1 services
+[2025-11-24 12:31:06.207] [DEBUG] Job 94 (TypeA) -> Queue 1
+[2025-11-24 12:31:06.265] [DEBUG] Queue 0: Job 65 (TypeA) completed service #1
+[2025-11-24 12:31:06.265] [DEBUG] Job 65 (TypeA) completed after 1 services
+[2025-11-24 12:31:06.387] [DEBUG] Job 95 (TypeA) -> Queue 0
+[2025-11-24 12:31:06.561] [DEBUG] Queue 2: Job 91 (TypeB) completed service #1
+[2025-11-24 12:31:06.561] [DEBUG] Job 91 (TypeB) completed after 1 services
+[2025-11-24 12:31:06.607] [DEBUG] Queue 1: Job 56 (TypeA) completed service #1
+[2025-11-24 12:31:06.607] [DEBUG] Job 56 (TypeA) completed after 1 services
+[2025-11-24 12:31:06.615] [DEBUG] Job 96 (TypeB) -> Queue 1
+[2025-11-24 12:31:06.910] [DEBUG] Job 97 (TypeB) -> Queue 0
+[2025-11-24 12:31:06.969] [DEBUG] Queue 2: Job 92 (TypeA) completed service #1
+[2025-11-24 12:31:06.969] [DEBUG] Job 92 (TypeA) completed after 1 services
+[2025-11-24 12:31:07.174] [DEBUG] Job 98 (TypeB) -> Queue 0
+[2025-11-24 12:31:07.418] [DEBUG] Job 99 (TypeB) -> Queue 0
+[2025-11-24 12:31:07.529] [DEBUG] Queue 0: Job 70 (TypeA) completed service #1
+[2025-11-24 12:31:07.529] [DEBUG] Job 70 (TypeA) completed after 1 services
+[2025-11-24 12:31:07.612] [DEBUG] Queue 1: Job 57 (TypeA) completed service #1
+[2025-11-24 12:31:07.612] [DEBUG] Job 57 (TypeA) completed after 1 services
+[2025-11-24 12:31:07.689] [DEBUG] Job 100 (TypeB) -> Queue 1
+[2025-11-24 12:31:07.924] [DEBUG] Queue 2: Job 93 (TypeB) completed service #1
+[2025-11-24 12:31:07.924] [DEBUG] Job 93 (TypeB) completed after 1 services
+[2025-11-24 12:31:08.043] [DEBUG] Job 101 (TypeB) -> Queue 2
+[2025-11-24 12:31:08.284] [DEBUG] Job 102 (TypeA) -> Queue 0
+[2025-11-24 12:31:08.465] [DEBUG] Job 103 (TypeB) -> Queue 2
+[2025-11-24 12:31:08.696] [DEBUG] Job 104 (TypeA) -> Queue 0
+[2025-11-24 12:31:08.752] [DEBUG] Queue 1: Job 59 (TypeA) completed service #1
+[2025-11-24 12:31:08.752] [DEBUG] Job 59 (TypeA) completed after 1 services
+[2025-11-24 12:31:08.799] [DEBUG] Queue 0: Job 73 (TypeA) completed service #1
+[2025-11-24 12:31:08.799] [INFO] Job 73 (TypeA): Queue 0 -> Queue 1
+[2025-11-24 12:31:08.879] [DEBUG] Queue 2: Job 101 (TypeB) completed service #1
+[2025-11-24 12:31:08.879] [DEBUG] Job 101 (TypeB) completed after 1 services
+[2025-11-24 12:31:08.903] [DEBUG] Job 105 (TypeB) -> Queue 2
+[2025-11-24 12:31:09.084] [DEBUG] Job 106 (TypeC) -> Queue 2
+[2025-11-24 12:31:09.209] [INFO] Pause button clicked
+[2025-11-24 12:31:09.209] [INFO] Pausing simulation...
+[2025-11-24 12:31:14.289] [INFO] Application closing
+[2025-11-24 12:31:14.289] [INFO] Stopping. Created=204, Completed=73
+[2025-11-24 12:31:14.292] [INFO] Saved view config to Inputs\view_config.json
